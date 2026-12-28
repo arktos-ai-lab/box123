@@ -1,0 +1,109 @@
+[
+ {
+  "id": "stel-woning",
+  "nl": [
+   "Stel met koopwoning",
+   "Allebei in loondienst (60.000 en 20.000), koopwoning met hypotheek, zorgkosten en een gift."
+  ],
+  "en": [
+   "Couple with an owned home",
+   "Both employed (60.000 and 20.000), owned home with a mortgage, medical costs and a gift."
+  ]
+ },
+ {
+  "id": "stel-spaargeld",
+  "nl": [
+   "Stel met koopwoning en spaargeld",
+   "Loon 70.000 en 20.000, woning met WOZ-waarde 450.000 en hypotheek 350.000, spaargeld 250.000."
+  ],
+  "en": [
+   "Couple with a home and savings",
+   "Wages 70.000 and 20.000, home with WOZ value 450.000 and a mortgage of 350.000, savings 250.000."
+  ],
+  "walk": "LS_r12_g7_a"
+ },
+ {
+  "id": "alleenstaande-ouder",
+  "nl": [
+   "Alleenstaande ouder",
+   "Loon 60.000, één kind geboren in 2017 dat bij u woont."
+  ],
+  "en": [
+   "Single parent",
+   "Wage 60.000, one child born in 2017 who lives with you."
+  ],
+  "walk": "LS_r24_c1_child8_in_household"
+ },
+ {
+  "id": "ouder-zorgkosten",
+  "nl": [
+   "Alleenstaande ouder met zorgkosten",
+   "Loon 45.000, een kind met een handicap, kosten van arts, medicijnen en hulpmiddelen."
+  ],
+  "en": [
+   "Single parent with medical costs",
+   "Wage 45.000, a child with a disability, costs of a doctor, medicines and aids."
+  ],
+  "walk": "LS_r21_k1_child_disability_care"
+ },
+ {
+  "id": "ondernemer",
+  "nl": [
+   "Ondernemer met partner",
+   "Winst uit een eenmanszaak 50.000, partner in loondienst met 15.000."
+  ],
+  "en": [
+   "Business owner with a partner",
+   "Profit from a sole proprietorship 50.000, partner employed with 15.000."
+  ],
+  "walk": "LS_r16_i_c"
+ },
+ {
+  "id": "klussen-crypto",
+  "nl": [
+   "Klussen naast een partner in loondienst",
+   "Inkomsten uit overig werk 18.000 met 2.000 kosten, crypto 30.000 en spaargeld 20.000; partner verdient 15.000."
+  ],
+  "en": [
+   "Odd jobs, partner employed",
+   "Income from other work 18.000 with 2.000 costs, crypto 30.000 and savings 20.000; partner earns 15.000."
+  ],
+  "walk": "LS_r16_i_l"
+ },
+ {
+  "id": "gepensioneerde",
+  "nl": [
+   "Gepensioneerde met eigen huis",
+   "Geboren in 1950, pensioen 44.000, woning met WOZ-waarde 300.000 zonder hypotheek."
+  ],
+  "en": [
+   "Retired, owns a home",
+   "Born in 1950, pension 44.000, home with WOZ value 300.000 and no mortgage."
+  ],
+  "walk": "LS_r11_b_d"
+ },
+ {
+  "id": "student",
+  "nl": [
+   "Student met bijbaan",
+   "Studiefinanciering van DUO, bijbaan 8.000, spaargeld 15.000 en een schuld van 8.000."
+  ],
+  "en": [
+   "Student with a side job",
+   "Study finance from DUO, side job 8.000, savings 15.000 and a debt of 8.000."
+  ],
+  "walk": "LS_r20_t3_student_duo_b3"
+ },
+ {
+  "id": "stel-giften",
+  "nl": [
+   "Stel met giften",
+   "Stel met koopwoning en spaargeld dat periodieke giften en giften aan een goed doel aftrekt."
+  ],
+  "en": [
+   "Couple with gifts",
+   "Couple with a home and savings who deduct periodic gifts and gifts to a charity."
+  ],
+  "walk": "LS_r27_g1_couple_gifts"
+ }
+]

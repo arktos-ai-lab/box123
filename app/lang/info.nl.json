@@ -1,0 +1,52 @@
+{
+ "name": "Uitgebreide fiscale informatie",
+ "disc": "Eigen weergave, niet van de Belastingdienst.",
+ "year": "Belastingjaar",
+ "find": "Zoeken",
+ "home": "Start",
+ "back": "Naar de oefenaangifte",
+ "skip": "Naar de tekst",
+ "hero": "Alles over de inkomstenbelasting {y}",
+ "lead": "De uitgebreide uitleg van de Belastingdienst, per onderwerp, met voorbeelden en bedragen.",
+ "ask": "Waar zoekt u uitleg over?",
+ "hint": "bijvoorbeeld hypotheekrente",
+ "more": "Overige onderwerpen",
+ "years": "Een ander jaar",
+ "src": "Tekst: <a href=\"{u}\" target=\"_blank\" rel=\"noopener\">Belastingdienst, Fiscale informatie {y}</a> (CC0), opgehaald op 20 december 2026.",
+ "early": "De tekst voor 2027 is nog vroeg. Bedragen en regels kunnen nog wijzigen.",
+ "found1": "1 plek gevonden",
+ "found": "{n} plekken gevonden",
+ "none": "Niets gevonden. Probeer een ander woord.",
+ "noin": "Dit onderwerp bestaat niet in {y}.",
+ "groups": [
+  [
+   "Werk, pensioen en uitkering",
+   "Loon, reisaftrek, bijverdiensten en lijfrente."
+  ],
+  [
+   "Woning en hypotheek",
+   "Hypotheekrente, eigenwoningschuld, kopen en verkopen."
+  ],
+  [
+   "Onderneming",
+   "Winst, kosten, balans en aftrek voor ondernemers."
+  ],
+  [
+   "Sparen, beleggen en aandelen",
+   "Box 3, werkelijk rendement en aanmerkelijk belang."
+  ],
+  [
+   "Kosten die u mag aftrekken",
+   "Zorgkosten, giften, lijfrente, studie en alimentatie."
+  ],
+  [
+   "Partner en wonen in het buitenland",
+   "Wanneer bent u fiscale partners? En als u buiten Nederland woont?"
+  ],
+  [
+   "Zo berekent u de belasting",
+   "Tarieven, heffingskortingen, premies en verliezen."
+  ]
+ ],
+ "transl": "Door ons vertaald uit het Nederlands. De Nederlandse tekst is de officiële. Bedragen staan in de Nederlandse schrijfwijze: € 1.500 is duizendvijfhonderd euro, en 8,5% is achtenhalf procent."
+}

@@ -1,0 +1,521 @@
+{
+ "form": "VA2026NL",
+ "walks": 401,
+ "screens": [
+  {
+   "key": "introinvoer/introv",
+   "nav": "Introductie",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "introinvoer/intro",
+   "gate": null,
+   "walks": 401
+  },
+  {
+   "key": "aangeverinvoer/pgaang",
+   "nav": "Persoonlijke gegevens Blanco",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "aangeverinvoer/pgaangtitel",
+   "gate": null,
+   "walks": 401
+  },
+  {
+   "key": "fiscaalpartnersinvoer/fip",
+   "nav": "Partner",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "fiscaalpartnersinvoer/fiptit",
+   "gate": null,
+   "walks": 400
+  },
+  {
+   "key": "partnerinvoer/pgpart",
+   "nav": "Persoonlijke gegevens Partner",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "partnerinvoer/pgpart",
+   "gate": null,
+   "walks": 228
+  },
+  {
+   "key": "kindereninvoer/pgkind",
+   "nav": "Persoonlijke gegevens kinderen",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "kindereninvoer/pgkind",
+   "gate": null,
+   "walks": 400
+  },
+  {
+   "key": "variomaticinkomsteninvoer/inkvartitel",
+   "nav": "Inkomsten",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "variomaticinkomsteninvoer/inkvartitel",
+   "gate": null,
+   "walks": 400
+  },
+  {
+   "key": "inkomstenuitwerkinvoer/inkwerktitel",
+   "nav": "Inkomsten uit loondienst",
+   "parent": "Inkomsten",
+   "level": 1,
+   "who": "each",
+   "ih": "inkomstenuitwerkinvoer/inkwerktit",
+   "gate": {
+    "c": "inkvarwerk",
+    "v": null,
+    "right": 1
+   },
+   "walks": 373
+  },
+  {
+   "key": "pensioenenenandereuitkeringeninvoer/inkpenstitel",
+   "nav": "Pensioen en andere uitkeringen",
+   "parent": "Inkomsten",
+   "level": 1,
+   "who": "each",
+   "ih": "pensioenenenandereuitkeringeninvoer/inkpenstit",
+   "gate": {
+    "c": "inkvarpens",
+    "v": null,
+    "right": 1
+   },
+   "walks": 77
+  },
+  {
+   "key": "winstinvoer/inkwinsttitel",
+   "nav": "Winst uit onderneming",
+   "parent": "Inkomsten",
+   "level": 1,
+   "who": "each",
+   "ih": null,
+   "gate": {
+    "c": "inkvarwinst",
+    "v": null,
+    "right": 1
+   },
+   "walks": 16
+  },
+  {
+   "key": "inkomstenoverigwerkinvoer/inkovw",
+   "nav": "Inkomsten uit overig werk",
+   "parent": "Inkomsten",
+   "level": 1,
+   "who": "each",
+   "ih": "inkomstenoverigwerkinvoer/inkovw",
+   "gate": {
+    "c": "inkvarovw",
+    "v": null,
+    "right": 1
+   },
+   "walks": 53
+  },
+  {
+   "key": "inkomstentbsinvoer/inktbs",
+   "nav": "Inkomsten uit beschikbaar gestelde bezittingen",
+   "parent": "Inkomsten",
+   "level": 1,
+   "who": "each",
+   "ih": "inkomstentbsinvoer/inktbs",
+   "gate": {
+    "c": "inkvartbs",
+    "v": null,
+    "right": 1
+   },
+   "walks": 55
+  },
+  {
+   "key": "partneralimentatiesinvoer/inkalim",
+   "nav": "Partneralimentatie",
+   "parent": "Inkomsten",
+   "level": 1,
+   "who": "each",
+   "ih": "partneralimentatiesinvoer/inkalim",
+   "gate": {
+    "c": "inkvaralim",
+    "v": null,
+    "right": 1
+   },
+   "walks": 56
+  },
+  {
+   "key": "terugontvangenbedrageninvoer/inktbv",
+   "nav": "Terug te krijgen bedragen en vergoedingen",
+   "parent": "Inkomsten",
+   "level": 1,
+   "who": "each",
+   "ih": "terugontvangenbedrageninvoer/inktbv",
+   "gate": {
+    "c": "inkvartbv",
+    "v": null,
+    "right": 1
+   },
+   "walks": 51
+  },
+  {
+   "key": "woningenandereonroerendezakeninvoer/onrtitel",
+   "nav": "Woningen en andere onroerende zaken",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "woningenandereonroerendezakeninvoer/onr",
+   "gate": null,
+   "walks": 398
+  },
+  {
+   "key": "bankrekeningenbeleggingeninvoer/bnblvartitel",
+   "nav": "Bankrekeningen en andere bezittingen",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "bankrekeningenbeleggingeninvoer/bnblvar",
+   "gate": null,
+   "walks": 395
+  },
+  {
+   "key": "bankrekeningeninvoer/bnblbank",
+   "nav": "Bank- en spaarrekeningen",
+   "parent": "Bankrekeningen en andere bezittingen",
+   "level": 1,
+   "who": "g",
+   "ih": "bankrekeningeninvoer/bnblbanktit",
+   "gate": {
+    "c": "bnblvarbnk",
+    "v": null,
+    "right": null
+   },
+   "walks": 220
+  },
+  {
+   "key": "aanmerkelijkbelangeninvoer/bnblab",
+   "nav": "Aanmerkelijk belang",
+   "parent": "Bankrekeningen en andere bezittingen",
+   "level": 1,
+   "who": "g",
+   "ih": "aanmerkelijkbelangeninvoer/bnblab",
+   "gate": {
+    "c": "bnblvarab",
+    "v": null,
+    "right": 1
+   },
+   "walks": 62
+  },
+  {
+   "key": "beleggingeninvoer/bnblbelg",
+   "nav": "Beleggingen",
+   "parent": "Bankrekeningen en andere bezittingen",
+   "level": 1,
+   "who": "g",
+   "ih": "beleggingeninvoer/bnblbelgtit",
+   "gate": {
+    "c": "bnblvarbeleg",
+    "v": null,
+    "right": 1
+   },
+   "walks": 97
+  },
+  {
+   "key": "kapitaalverzekeringeninvoer/bnblkapvtit",
+   "nav": "Kapitaalverzekeringen",
+   "parent": "Bankrekeningen en andere bezittingen",
+   "level": 1,
+   "who": "g",
+   "ih": "kapitaalverzekeringeninvoer/bnblkapvtit",
+   "gate": {
+    "c": "bnblvarkap",
+    "v": null,
+    "right": 1
+   },
+   "walks": 101
+  },
+  {
+   "key": "bouwdepotsinvoer/bouwdepotkop",
+   "nav": "Bouwdepots",
+   "parent": "Bankrekeningen en andere bezittingen",
+   "level": 1,
+   "who": "g",
+   "ih": "bouwdepotsinvoer/bouwdepotkop",
+   "gate": {
+    "c": "bnblvardepot",
+    "v": null,
+    "right": 0.995
+   },
+   "walks": 58
+  },
+  {
+   "key": "cryptobezittingeninvoer/bnblcrypto",
+   "nav": "Cryptobezittingen",
+   "parent": "Bankrekeningen en andere bezittingen",
+   "level": 1,
+   "who": "g",
+   "ih": "cryptobezittingeninvoer/bnblcrypto",
+   "gate": {
+    "c": "bnblvarcrypto",
+    "v": null,
+    "right": 0.955
+   },
+   "walks": 61
+  },
+  {
+   "key": "overigebezittingeninvoer/bnblovbtitel",
+   "nav": "Andere bezittingen",
+   "parent": "Bankrekeningen en andere bezittingen",
+   "level": 1,
+   "who": "g",
+   "ih": "overigebezittingeninvoer/bnblovbezit",
+   "gate": {
+    "c": "bnblvarovbez",
+    "v": null,
+    "right": 0.955
+   },
+   "walks": 59
+  },
+  {
+   "key": "schuldeninvoer/hyptitel",
+   "nav": "Hypotheken en andere schulden",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "schuldeninvoer/hyp",
+   "gate": null,
+   "walks": 382
+  },
+  {
+   "key": "variomaticaftrekposteninvoer/aftvar",
+   "nav": "Uitgaven",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "variomaticaftrekposteninvoer/aftvartit",
+   "gate": null,
+   "walks": 379
+  },
+  {
+   "key": "uitgavenvoorlijfrenteinvoer/afttoelijf",
+   "nav": "Uitgaven voor lijfrente",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "each",
+   "ih": "uitgavenvoorlijfrenteinvoer/afttoelijf",
+   "gate": {
+    "c": "aftvarlijf",
+    "v": null,
+    "right": 1
+   },
+   "walks": 63
+  },
+  {
+   "key": "andereinkomensvoorzieningeninvoer/afttoeov",
+   "nav": "Uitgaven andere inkomens­voorzieningen",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "each",
+   "ih": "andereinkomensvoorzieningeninvoer/afttoeov",
+   "gate": {
+    "c": "aftvaruitgikv",
+    "v": null,
+    "right": 1
+   },
+   "walks": 52
+  },
+  {
+   "key": "zorgkosteninvoer/aftzorg",
+   "nav": "Zorgkosten",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "g",
+   "ih": "zorgkosteninvoer/aftzorg",
+   "gate": {
+    "c": "aftvarzorg",
+    "v": null,
+    "right": 1
+   },
+   "walks": 66
+  },
+  {
+   "key": "gifteninvoer/aftgifttitel",
+   "nav": "Giften",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "g",
+   "ih": "gifteninvoer/aftgift",
+   "gate": {
+    "c": "aftvargift",
+    "v": null,
+    "right": 1
+   },
+   "walks": 51
+  },
+  {
+   "key": "alimentatiesinvoer/aftalim",
+   "nav": "Uitgaven voor alimentatie",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "g",
+   "ih": "alimentatiesinvoer/aftalim",
+   "gate": {
+    "c": "aftvaralim",
+    "v": null,
+    "right": 1
+   },
+   "walks": 68
+  },
+  {
+   "key": "weekenduitgavegehandicapteninvoer/aftgehan",
+   "nav": "Uitgaven voor gehandicapten",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "g",
+   "ih": "weekenduitgavegehandicapteninvoer/aftgehan",
+   "gate": {
+    "c": "aftvargeha",
+    "v": null,
+    "right": 1
+   },
+   "walks": 48
+  },
+  {
+   "key": "restantpersoonsgebondenaftrekinvoer/aftvoor",
+   "nav": "Aftrekbare uitgaven van vóór 2026",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "g",
+   "ih": "restantpersoonsgebondenaftrekinvoer/aftvoor",
+   "gate": {
+    "c": "aftvarrest",
+    "v": null,
+    "right": 1
+   },
+   "walks": 47
+  },
+  {
+   "key": "variomaticaanvullendegegevensinvoer/aanvgegvar",
+   "nav": "Aanvullende vragen",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "variomaticaanvullendegegevensinvoer/aanvgegvartit",
+   "gate": null,
+   "walks": 379
+  },
+  {
+   "key": "voorlopigeaanslageninvoer/aanvgegva",
+   "nav": "Voorlopige aanslagen 2026",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "each",
+   "ih": "voorlopigeaanslageninvoer/aanvgegva",
+   "gate": {
+    "c": "aanvgegvarva",
+    "v": null,
+    "right": 1
+   },
+   "walks": 36
+  },
+  {
+   "key": "inkomstenpartnerinvoer/aanvgegink",
+   "nav": "Inkomen Partner",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "g",
+   "ih": "inkomstenpartnerinvoer/aanvgeginktit",
+   "gate": {
+    "c": "aanvgegvarink",
+    "v": null,
+    "right": 1
+   },
+   "walks": 21
+  },
+  {
+   "key": "verliesinvoer/aanvgegverlies",
+   "nav": "Verliezen uit vorige jaren",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "each",
+   "ih": null,
+   "gate": {
+    "c": "aanvgegvarverlies",
+    "v": null,
+    "right": 1
+   },
+   "walks": 36
+  },
+  {
+   "key": "afwijkendpremieinkomeninvoer/aanvgegafwpr",
+   "nav": "Niet verzekerd voor volksverzekeringen",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "each",
+   "ih": "afwijkendpremieinkomeninvoer/aanvgegafwpr",
+   "gate": {
+    "c": "aanvgegvarafwpr",
+    "v": null,
+    "right": 1
+   },
+   "walks": 53
+  },
+  {
+   "key": "nettolijfrenteinvoer/aanvgegafksanctit",
+   "nav": "Nettolijfrente of nettopensioen, afgekocht in 2025",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "each",
+   "ih": null,
+   "gate": {
+    "c": "aanvgegvarafksanc",
+    "v": null,
+    "right": 1
+   },
+   "walks": 45
+  },
+  {
+   "key": "aftrekdubbelebelastinginvoer/aanvgegbuit",
+   "nav": "Aftrek voorkoming dubbele belasting",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "g",
+   "ih": "aftrekdubbelebelastinginvoer/aanvgegbuit",
+   "gate": {
+    "c": "aanvgegvarbuit",
+    "v": null,
+    "right": 1
+   },
+   "walks": 117
+  },
+  {
+   "key": "verdeelinvoer/verdeel",
+   "nav": "Verdelen",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": null,
+   "gate": null,
+   "walks": 139
+  }
+ ],
+ "result": [
+  {
+   "key": "overzichtbelastingenpremiesuitvoer/ovzbrk",
+   "nav": "Overzicht belasting en premies",
+   "walks": 377
+  },
+  {
+   "key": "overzichtberekeninguitvoer/brktit",
+   "nav": "Inkomstenbelasting",
+   "walks": 377
+  },
+  {
+   "key": "bijdrageinkomenzorgverzekeringswetuitvoer/brkzvw",
+   "nav": "Bijdrage Zorgverzekeringswet",
+   "walks": 78
+  }
+ ]
+}

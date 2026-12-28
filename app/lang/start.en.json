@@ -1,0 +1,47 @@
+{
+ "title": "Practice return: choose a return",
+ "notbd": "Practice version, not from the Belastingdienst. You cannot file a return with it.",
+ "h1": "Choose a practice return",
+ "lead": "Start with a blank return or open a filled-in example and see how the return works.",
+ "h_ib": "Income tax return 2025",
+ "s_ib": "For people who lived in the Netherlands all year.",
+ "blank": [
+  "Fill in a blank return",
+  "Start at the first question and fill in everything yourself."
+ ],
+ "carry": [
+  "Continue your practice return",
+  "Carry on where you left off. Your answers are only on this device."
+ ],
+ "h_ex": "Example returns 2025",
+ "s_ex": "Fully filled-in returns of made-up people. They open at the overview, and you can look at and change everything.",
+ "replace": "This replaces the answers of your own practice return. Continue?",
+ "privacy": "Your answers stay on this device. Nothing is sent to us or to the Belastingdienst.",
+ "story": "The story behind this project",
+ "h_other": "Other returns 2025",
+ "s_other": "For people who lived in the Netherlands for only part of 2025, or who lived abroad.",
+ "forms": {
+  "MIG2025": [
+   "Return 2025 on emigration or immigration",
+   "For people who moved to or from the Netherlands in 2025 (M form)."
+  ],
+  "CA2025": [
+   "Return 2025 for non-resident taxpayers",
+   "For people who lived abroad and had income from the Netherlands (C form)."
+  ]
+ },
+ "h_va": "Apply for or change a provisional assessment",
+ "s_va": "With a provisional assessment you get money back or pay every month, instead of everything after the return.",
+ "va": {
+  "NL": [
+   "Provisional assessment {year}",
+   "You live in the Netherlands."
+  ],
+  "BTL": [
+   "Provisional assessment {year}, living outside the Netherlands",
+   "You do not live in the Netherlands and have income from the Netherlands."
+  ]
+ },
+ "nocalc": "You can fill in and check everything. The calculation will follow later.",
+ "busy": "You are working on this. Your answers are only on this device."
+}

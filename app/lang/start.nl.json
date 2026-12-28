@@ -1,0 +1,47 @@
+{
+ "title": "Oefenaangifte: kies een aangifte",
+ "notbd": "Oefenversie, niet van de Belastingdienst. U kunt hiermee geen aangifte doen.",
+ "h1": "Kies een oefenaangifte",
+ "lead": "Begin met een lege aangifte of open een ingevuld voorbeeld en kijk hoe de aangifte werkt.",
+ "h_ib": "Aangifte inkomstenbelasting 2025",
+ "s_ib": "Voor wie het hele jaar in Nederland woonde.",
+ "blank": [
+  "Lege aangifte invullen",
+  "Begin bij de eerste vraag en vul alles zelf in."
+ ],
+ "carry": [
+  "Verder met uw oefenaangifte",
+  "Ga verder waar u was gebleven. Uw antwoorden staan alleen op dit apparaat."
+ ],
+ "h_ex": "Voorbeeldaangiften 2025",
+ "s_ex": "Volledig ingevulde aangiften van verzonnen personen. U opent ze bij het overzicht en kunt alles bekijken en veranderen.",
+ "replace": "Dit vervangt de antwoorden van uw eigen oefenaangifte. Doorgaan?",
+ "privacy": "Uw antwoorden blijven op dit apparaat. Er gaat niets naar ons of naar de Belastingdienst.",
+ "story": "Het verhaal achter dit project",
+ "h_other": "Andere aangiften 2025",
+ "s_other": "Voor wie in 2025 maar een deel van het jaar in Nederland woonde, of in het buitenland woonde.",
+ "forms": {
+  "MIG2025": [
+   "Aangifte 2025 bij emigratie of immigratie",
+   "Voor wie in 2025 in of uit Nederland is verhuisd (M-formulier)."
+  ],
+  "CA2025": [
+   "Aangifte 2025 buitenlandse belastingplicht",
+   "Voor wie in het buitenland woonde en inkomen uit Nederland had (C-formulier)."
+  ]
+ },
+ "h_va": "Voorlopige aanslag aanvragen of wijzigen",
+ "s_va": "Met een voorlopige aanslag krijgt u elke maand geld terug of betaalt u elke maand, in plaats van alles na de aangifte.",
+ "va": {
+  "NL": [
+   "Voorlopige aanslag {year}",
+   "U woont in Nederland."
+  ],
+  "BTL": [
+   "Voorlopige aanslag {year}, buiten Nederland wonend",
+   "U woont niet in Nederland en hebt inkomen uit Nederland."
+  ]
+ },
+ "nocalc": "U kunt alles invullen en controleren. De berekening volgt later.",
+ "busy": "U bent hiermee bezig. Uw antwoorden staan alleen op dit apparaat."
+}

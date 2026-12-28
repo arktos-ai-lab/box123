@@ -1,0 +1,3262 @@
+{
+"aanvgegafksancink": {
+"shape": "one",
+"code": false
+},
+"aanvgegafwpraowper": {
+"shape": "one",
+"code": false
+},
+"aanvgegafwprdeelvink": {
+"shape": "one",
+"code": false
+},
+"aanvgegafwprmilitairper": {
+"shape": "one",
+"code": false
+},
+"aanvgegafwprniet": {
+"shape": "one",
+"code": false
+},
+"aanvgegafwprwel": {
+"shape": "one",
+"code": false
+},
+"aanvgegapvbdrg": {
+"shape": "one",
+"code": false
+},
+"aanvgegapvbtlwinst": {
+"shape": "one",
+"code": false
+},
+"aanvgegapvbx1": {
+"shape": "one",
+"code": false
+},
+"aanvgegapvbx2": {
+"shape": "one",
+"code": false
+},
+"aanvgegapvbx2w": {
+"shape": "one",
+"code": false
+},
+"aanvgegapvbx3": {
+"shape": "one",
+"code": false
+},
+"aanvgegapvcourb": {
+"shape": "one",
+"code": false
+},
+"aanvgegapveigenv": {
+"shape": "one",
+"code": false
+},
+"aanvgegapvincb": {
+"shape": "one",
+"code": false
+},
+"aanvgegapvland": {
+"shape": "one",
+"code": false
+},
+"aanvgegapvnaam": {
+"shape": "list",
+"code": false
+},
+"aanvgegapvomschr": {
+"shape": "one",
+"code": false
+},
+"aanvgegapvomschract": {
+"shape": "list",
+"code": false
+},
+"aanvgegapvrechtsv": {
+"shape": "list",
+"code": false
+},
+"aanvgegbelkortbox2bdrg": {
+"shape": "one",
+"code": false
+},
+"aanvgegbuitaangbdrg": {
+"shape": "one",
+"code": false
+},
+"aanvgegbuitbox3bdrgaang": {
+"shape": "one",
+"code": false
+},
+"aanvgegbuitpartbdrg": {
+"shape": "one",
+"code": false
+},
+"aanvgegconsink": {
+"shape": "one",
+"code": false
+},
+"aanvgeginkverzip": {
+"shape": "one",
+"code": false
+},
+"aanvgeguitvaangopm": {
+"shape": "one",
+"code": false
+},
+"aanvgeguitvpartopm": {
+"shape": "one",
+"code": false
+},
+"aanvgegvadagtek": {
+"shape": "one",
+"code": false
+},
+"aanvgegvaibbdrg": {
+"shape": "one",
+"code": false
+},
+"aanvgegvaibricht": {
+"shape": "one",
+"code": false
+},
+"aanvgegvazvwbdrg": {
+"shape": "one",
+"code": false
+},
+"aanvgegverliesbdrg": {
+"shape": "one",
+"code": false
+},
+"aanvgegverliesbox2bdrg": {
+"shape": "one",
+"code": false
+},
+"aftalimach": {
+"shape": "one",
+"code": false
+},
+"aftalimafk": {
+"shape": "one",
+"code": false
+},
+"aftalimbetverr": {
+"shape": "one",
+"code": false
+},
+"aftalimbijst": {
+"shape": "one",
+"code": false
+},
+"aftalimbsn": {
+"shape": "one",
+"code": false
+},
+"aftalimgebd": {
+"shape": "one",
+"code": false
+},
+"aftalimhui": {
+"shape": "one",
+"code": false
+},
+"aftalimink": {
+"shape": "one",
+"code": false
+},
+"aftalimovon": {
+"shape": "one",
+"code": false
+},
+"aftalimpostc": {
+"shape": "one",
+"code": false
+},
+"aftalimrentebdrg": {
+"shape": "one",
+"code": false
+},
+"aftalimsoort": {
+"shape": "one",
+"code": false
+},
+"aftalimstraat": {
+"shape": "one",
+"code": false
+},
+"aftalimvl": {
+"shape": "one",
+"code": false
+},
+"aftalimwoongeneigperc": {
+"shape": "one",
+"code": false
+},
+"aftalimwoongenhelehuur": {
+"shape": "one",
+"code": false
+},
+"aftalimwoongenwoz": {
+"shape": "one",
+"code": false
+},
+"aftalimwoonland": {
+"shape": "one",
+"code": true
+},
+"aftalimwoonpl": {
+"shape": "one",
+"code": false
+},
+"aftgehangebd": {
+"shape": "one",
+"code": false
+},
+"aftgehankm": {
+"shape": "one",
+"code": false
+},
+"aftgehannaam": {
+"shape": "one",
+"code": false
+},
+"aftgehanthuis": {
+"shape": "one",
+"code": false
+},
+"aftgehanverg": {
+"shape": "one",
+"code": false
+},
+"aftgehanvl": {
+"shape": "one",
+"code": false
+},
+"aftgiftanr": {
+"shape": "list",
+"code": false
+},
+"aftgiftnaam": {
+"shape": "list",
+"code": false
+},
+"aftgiftnaamanbi": {
+"shape": "list",
+"code": false
+},
+"aftgiftsin": {
+"shape": "list",
+"code": false
+},
+"aftgifttot": {
+"shape": "list",
+"code": false
+},
+"aftgiftvereutin": {
+"shape": "list",
+"code": false
+},
+"afttoelijfinleg": {
+"shape": "list",
+"code": false
+},
+"afttoelijfinlegvolg": {
+"shape": "list",
+"code": false
+},
+"afttoelijfjaarafgetrbedr": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarafnfor": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarafnforverpl": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarbedrzelf": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarfacta": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarfor": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarkeuze": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarloon": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarnettobedr": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarovwerk": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarpens": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarpoppp": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarpu": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarreis": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaartbs": {
+"shape": "one",
+"code": false
+},
+"afttoelijfjaarwinst": {
+"shape": "one",
+"code": false
+},
+"afttoelijfnmrekpol": {
+"shape": "list",
+"code": false
+},
+"afttoelijfomzforstak": {
+"shape": "one",
+"code": false
+},
+"afttoelijfomzstakingswinst": {
+"shape": "one",
+"code": false
+},
+"afttoelijfomzstakingswinstvlgdjr": {
+"shape": "one",
+"code": false
+},
+"afttoelijfprembedra": {
+"shape": "one",
+"code": false
+},
+"afttoelijfrekpolnr": {
+"shape": "list",
+"code": false
+},
+"afttoeovaovzbedr": {
+"shape": "one",
+"code": false
+},
+"afttoeovaovzpolsnr": {
+"shape": "one",
+"code": false
+},
+"afttoeovaovzvm": {
+"shape": "one",
+"code": false
+},
+"afttoeovinvakkbedr": {
+"shape": "one",
+"code": false
+},
+"aftvoorrest": {
+"shape": "one",
+"code": false
+},
+"aftzorgdieetnaam": {
+"shape": "one",
+"code": false
+},
+"aftzorgdieettyp": {
+"shape": "one",
+"code": false
+},
+"aftzorgdieetvergbdrg": {
+"shape": "one",
+"code": false
+},
+"aftzorggenees": {
+"shape": "one",
+"code": false
+},
+"aftzorggezinsh": {
+"shape": "one",
+"code": false
+},
+"aftzorghulpm": {
+"shape": "one",
+"code": false
+},
+"aftzorgkled": {
+"shape": "one",
+"code": false
+},
+"aftzorgmedic": {
+"shape": "one",
+"code": false
+},
+"aftzorgreisk": {
+"shape": "one",
+"code": false
+},
+"aftzorgverv": {
+"shape": "one",
+"code": false
+},
+"b": {
+"shape": "one",
+"code": false
+},
+"bankrktiban": {
+"shape": "list",
+"code": false
+},
+"bankrktland": {
+"shape": "list",
+"code": true
+},
+"bankrktproduct": {
+"shape": "list",
+"code": false
+},
+"bankrktwrde": {
+"shape": "list",
+"code": false
+},
+"bdrg": {
+"shape": "one",
+"code": false
+},
+"bnblabaandaant": {
+"shape": "one",
+"code": false
+},
+"bnblabaandnaam": {
+"shape": "one",
+"code": false
+},
+"bnblabaandsrt": {
+"shape": "one",
+"code": false
+},
+"bnblabaft": {
+"shape": "one",
+"code": false
+},
+"bnblabbuitbel": {
+"shape": "one",
+"code": false
+},
+"bnblabdivbel": {
+"shape": "one",
+"code": false
+},
+"bnblabdivbijverk": {
+"shape": "one",
+"code": false
+},
+"bnblabdoorschlijst": {
+"shape": "one",
+"code": false
+},
+"bnblabexclenbegpartditjrbdrg": {
+"shape": "one",
+"code": false
+},
+"bnblabexclenfictdiv": {
+"shape": "one",
+"code": false
+},
+"bnblabexclenimmigrschuld": {
+"shape": "one",
+"code": false
+},
+"bnblabexclenschuldaang": {
+"shape": "one",
+"code": false
+},
+"bnblabexclenschuldews": {
+"shape": "one",
+"code": false
+},
+"bnblabexclenschuldpart": {
+"shape": "one",
+"code": false
+},
+"bnblabexclenverbpersews": {
+"shape": "one",
+"code": false
+},
+"bnblabexclenverbpersnaam": {
+"shape": "one",
+"code": false
+},
+"bnblabexclenverbpersschuldbdrg": {
+"shape": "one",
+"code": false
+},
+"bnblabland": {
+"shape": "one",
+"code": true
+},
+"bnblabopbv": {
+"shape": "one",
+"code": false
+},
+"bnblabreg": {
+"shape": "one",
+"code": false
+},
+"bnblabvpbv": {
+"shape": "one",
+"code": false
+},
+"bnblbankkoers": {
+"shape": "list",
+"code": false
+},
+"bnblbankrktbron": {
+"shape": "list",
+"code": false
+},
+"bnblbankrktiban": {
+"shape": "list",
+"code": false
+},
+"bnblbankrktland": {
+"shape": "list",
+"code": true
+},
+"bnblbankrktproduct": {
+"shape": "list",
+"code": false
+},
+"bnblbankrktrente": {
+"shape": "list",
+"code": false
+},
+"bnblbankrktuwdl": {
+"shape": "one",
+"code": false
+},
+"bnblbankrktwrde": {
+"shape": "list",
+"code": false
+},
+"bnblbelgaankoop": {
+"shape": "list",
+"code": false
+},
+"bnblbelgdividend": {
+"shape": "list",
+"code": false
+},
+"bnblbelgrktbuitbel": {
+"shape": "list",
+"code": false
+},
+"bnblbelgrktoms": {
+"shape": "list",
+"code": false
+},
+"bnblbelgrktregelbtl": {
+"shape": "list",
+"code": false
+},
+"bnblbelgrktregeldiv": {
+"shape": "list",
+"code": false
+},
+"bnblbelgrktregelland": {
+"shape": "list",
+"code": true
+},
+"bnblbelgrktreknr": {
+"shape": "list",
+"code": false
+},
+"bnblbelgrktwrde": {
+"shape": "list",
+"code": false
+},
+"bnblbelgrktwrde3112": {
+"shape": "list",
+"code": false
+},
+"bnblbelgverkoop": {
+"shape": "list",
+"code": false
+},
+"bnblcontantbdrg": {
+"shape": "list",
+"code": false
+},
+"bnblcontantkoers": {
+"shape": "list",
+"code": false
+},
+"bnblcontantland": {
+"shape": "list",
+"code": true
+},
+"bnblcontantoms": {
+"shape": "list",
+"code": false
+},
+"bnblcryptoaankoop": {
+"shape": "list",
+"code": false
+},
+"bnblcryptooms": {
+"shape": "list",
+"code": false
+},
+"bnblcryptoopbr": {
+"shape": "list",
+"code": false
+},
+"bnblcryptoverkoop": {
+"shape": "list",
+"code": false
+},
+"bnblcryptowrde0101": {
+"shape": "list",
+"code": false
+},
+"bnblcryptowrde3112": {
+"shape": "list",
+"code": false
+},
+"bnblkapvbedruitk": {
+"shape": "list",
+"code": false
+},
+"bnblkapvbedruitkdatum": {
+"shape": "list",
+"code": false
+},
+"bnblkapvdatumvervvrijst": {
+"shape": "list",
+"code": false
+},
+"bnblkapvdeelews": {
+"shape": "list",
+"code": false
+},
+"bnblkapvdubvrijst": {
+"shape": "one",
+"code": false
+},
+"bnblkapvnr": {
+"shape": "list",
+"code": false
+},
+"bnblkapvoms": {
+"shape": "list",
+"code": false
+},
+"bnblkapvprem": {
+"shape": "list",
+"code": false
+},
+"bnblkapvuitvbedr": {
+"shape": "list",
+"code": false
+},
+"bnblkapvvrijstlalleaang": {
+"shape": "one",
+"code": false
+},
+"bnblkapvvrijstlallepart": {
+"shape": "one",
+"code": false
+},
+"bnblkapvvrijstoverlkew": {
+"shape": "one",
+"code": false
+},
+"bnblkapvwaarde": {
+"shape": "list",
+"code": false
+},
+"bnblkapvwie": {
+"shape": "one",
+"code": false
+},
+"bnblkapvwrd2001": {
+"shape": "list",
+"code": false
+},
+"bnblovbaank": {
+"shape": "one",
+"code": false
+},
+"bnblovboms": {
+"shape": "one",
+"code": false
+},
+"bnblovbopbr": {
+"shape": "one",
+"code": false
+},
+"bnblovbovbe": {
+"shape": "one",
+"code": false
+},
+"bnblovbroybronbdrg": {
+"shape": "one",
+"code": false
+},
+"bnblovbroybronland": {
+"shape": "one",
+"code": true
+},
+"bnblovbroybronoms": {
+"shape": "one",
+"code": false
+},
+"bnblovbverk": {
+"shape": "one",
+"code": false
+},
+"bnblovbvvdbbdrg": {
+"shape": "one",
+"code": false
+},
+"bnblovbvvdbland": {
+"shape": "one",
+"code": true
+},
+"bnblovbvvdbom": {
+"shape": "one",
+"code": false
+},
+"bnblovbwrd3112": {
+"shape": "one",
+"code": false
+},
+"bnblprdepotnr": {
+"shape": "list",
+"code": false
+},
+"bnblprdepotoms": {
+"shape": "list",
+"code": false
+},
+"bnblprdepotrente": {
+"shape": "list",
+"code": false
+},
+"bnblprdepotwrd0101": {
+"shape": "list",
+"code": false
+},
+"bnblpuoms": {
+"shape": "list",
+"code": false
+},
+"bnblpuwrd0101": {
+"shape": "list",
+"code": false
+},
+"bnblpuwrd3112": {
+"shape": "list",
+"code": false
+},
+"bnblpuwrdbetpr": {
+"shape": "list",
+"code": false
+},
+"bnblpuwrduitk": {
+"shape": "list",
+"code": false
+},
+"bnbluitgeldaflos": {
+"shape": "list",
+"code": false
+},
+"bnbluitgeldoms": {
+"shape": "list",
+"code": false
+},
+"bnbluitgeldrente": {
+"shape": "list",
+"code": false
+},
+"bnbluitgeldverlen": {
+"shape": "list",
+"code": false
+},
+"bnbluitgeldwrd0101": {
+"shape": "list",
+"code": false
+},
+"bnbluitgeldwrd3112": {
+"shape": "list",
+"code": false
+},
+"bouwdepotannovk": {
+"shape": "list",
+"code": false
+},
+"bouwdepotbeg": {
+"shape": "list",
+"code": false
+},
+"bouwdepotdeel": {
+"shape": "list",
+"code": false
+},
+"bouwdepoteind": {
+"shape": "list",
+"code": false
+},
+"bouwdepotnr": {
+"shape": "list",
+"code": false
+},
+"bouwdepotoms": {
+"shape": "list",
+"code": false
+},
+"bouwdepotovk": {
+"shape": "list",
+"code": false
+},
+"bouwdepotowrrente": {
+"shape": "list",
+"code": false
+},
+"bouwdepotrente": {
+"shape": "list",
+"code": false
+},
+"bouwdepotsoort": {
+"shape": "list",
+"code": false
+},
+"bouwdepotstop": {
+"shape": "list",
+"code": false
+},
+"e": {
+"shape": "one",
+"code": false
+},
+"fipawbzdat": {
+"shape": "one",
+"code": false
+},
+"fipdaec": {
+"shape": "one",
+"code": false
+},
+"fipdagetr": {
+"shape": "one",
+"code": false
+},
+"fipdatoverl": {
+"shape": "one",
+"code": false
+},
+"fipinawbzdat": {
+"shape": "one",
+"code": false
+},
+"fipkies2": {
+"shape": "one",
+"code": false
+},
+"fipnaam": {
+"shape": "one",
+"code": false
+},
+"fipoverldat": {
+"shape": "one",
+"code": false
+},
+"fippartbsn": {
+"shape": "one",
+"code": false
+},
+"fipwoonland": {
+"shape": "one",
+"code": true
+},
+"hypbedrdlander": {
+"shape": "one",
+"code": false
+},
+"hypbedrdlhfdvblf": {
+"shape": "one",
+"code": false
+},
+"hypbedrnaam": {
+"shape": "one",
+"code": false
+},
+"hypbedrtotaal": {
+"shape": "one",
+"code": false
+},
+"hypbijzsitjr1wrd": {
+"shape": "one",
+"code": false
+},
+"hypbijzsitjr2wrd": {
+"shape": "one",
+"code": false
+},
+"hypdlhfd": {
+"shape": "list",
+"code": false
+},
+"hypdlrente": {
+"shape": "list",
+"code": false
+},
+"hypdlwrde0101": {
+"shape": "list",
+"code": false
+},
+"hypdlwrde3112": {
+"shape": "list",
+"code": false
+},
+"hypdoelbijleen2": {
+"shape": "one",
+"code": false
+},
+"hypdoelfinkosand": {
+"shape": "one",
+"code": false
+},
+"hypdoelfinkosbem": {
+"shape": "one",
+"code": false
+},
+"hypdoelfinkosbtldeel": {
+"shape": "one",
+"code": false
+},
+"hypdoelfinkosnhg": {
+"shape": "one",
+"code": false
+},
+"hypdoelfinkosnot": {
+"shape": "one",
+"code": false
+},
+"hypdoelfinkostax": {
+"shape": "one",
+"code": false
+},
+"hypnaam": {
+"shape": "list",
+"code": false
+},
+"hypondverbbdrg": {
+"shape": "one",
+"code": false
+},
+"hypovkdat": {
+"shape": "list",
+"code": false
+},
+"hypovkhfd": {
+"shape": "list",
+"code": false
+},
+"hypowreuro": {
+"shape": "one",
+"code": false
+},
+"hypowrkoers": {
+"shape": "one",
+"code": false
+},
+"hypowrkoerskwijtbdrg": {
+"shape": "one",
+"code": false
+},
+"hypowrrente": {
+"shape": "list",
+"code": false
+},
+"hypowrsoort": {
+"shape": "one",
+"code": false
+},
+"hypreknr": {
+"shape": "list",
+"code": false
+},
+"hyprente": {
+"shape": "list",
+"code": false
+},
+"hyprentebnlper": {
+"shape": "list",
+"code": false
+},
+"hyprentebtlper": {
+"shape": "list",
+"code": false
+},
+"hyprestlen": {
+"shape": "one",
+"code": false
+},
+"hypschuldrestdatum": {
+"shape": "one",
+"code": false
+},
+"hypspecachtnaam": {
+"shape": "list",
+"code": false
+},
+"hypspecafl": {
+"shape": "list",
+"code": false
+},
+"hypspecaflwijze": {
+"shape": "list",
+"code": false
+},
+"hypspecbsn": {
+"shape": "list",
+"code": false
+},
+"hypspeceindval": {
+"shape": "one",
+"code": false
+},
+"hypspechoofdeuro": {
+"shape": "list",
+"code": false
+},
+"hypspechoofdval": {
+"shape": "one",
+"code": false
+},
+"hypspechuis": {
+"shape": "list",
+"code": false
+},
+"hypspecland": {
+"shape": "list",
+"code": true
+},
+"hypspecplaats": {
+"shape": "list",
+"code": false
+},
+"hypspecpost": {
+"shape": "list",
+"code": false
+},
+"hypspecrente": {
+"shape": "list",
+"code": false
+},
+"hypspecrsin": {
+"shape": "one",
+"code": false
+},
+"hypspecstart": {
+"shape": "list",
+"code": false
+},
+"hypspecstraat": {
+"shape": "list",
+"code": false
+},
+"hypspecval": {
+"shape": "list",
+"code": true
+},
+"hypspecvrl": {
+"shape": "list",
+"code": false
+},
+"hypstartjaar": {
+"shape": "list",
+"code": false
+},
+"hypverd0101ander": {
+"shape": "list",
+"code": false
+},
+"hypverd0101hfdvblf": {
+"shape": "list",
+"code": false
+},
+"hypverd3112ander": {
+"shape": "list",
+"code": false
+},
+"hypverd3112hfdvblf": {
+"shape": "list",
+"code": false
+},
+"hypverdhfdrenteander": {
+"shape": "list",
+"code": false
+},
+"hypverdhfdrentebtlperander": {
+"shape": "list",
+"code": false
+},
+"hypverdhfdrentebtlperhfdvblf": {
+"shape": "list",
+"code": false
+},
+"hypverdhfdrentehfdvblf": {
+"shape": "list",
+"code": false
+},
+"hypverkews": {
+"shape": "one",
+"code": false
+},
+"hypwrde0101": {
+"shape": "list",
+"code": false
+},
+"hypwrde3112": {
+"shape": "list",
+"code": false
+},
+"inkalimafko": {
+"shape": "one",
+"code": false
+},
+"inkalimink": {
+"shape": "one",
+"code": false
+},
+"inkalimoms": {
+"shape": "one",
+"code": false
+},
+"inkalimrente": {
+"shape": "one",
+"code": false
+},
+"inkalimwoongeneigperc": {
+"shape": "one",
+"code": false
+},
+"inkalimwoongenwoz": {
+"shape": "one",
+"code": false
+},
+"inkovwaf": {
+"shape": "one",
+"code": false
+},
+"inkovwafoms": {
+"shape": "one",
+"code": false
+},
+"inkovwafvast1": {
+"shape": "one",
+"code": false
+},
+"inkovwafvast2": {
+"shape": "one",
+"code": false
+},
+"inkovwafvast3": {
+"shape": "one",
+"code": false
+},
+"inkovwafvastkm": {
+"shape": "one",
+"code": false
+},
+"inkovwbb": {
+"shape": "one",
+"code": false
+},
+"inkovwbelastdeel": {
+"shape": "one",
+"code": false
+},
+"inkovwink": {
+"shape": "one",
+"code": false
+},
+"inkovwinkoms": {
+"shape": "one",
+"code": false
+},
+"inkovwkanssb": {
+"shape": "one",
+"code": false
+},
+"inkovwland": {
+"shape": "one",
+"code": false
+},
+"inkovwlh": {
+"shape": "one",
+"code": false
+},
+"inkovwonromsch": {
+"shape": "one",
+"code": false
+},
+"inkovwonrwrd0101": {
+"shape": "one",
+"code": false
+},
+"inkovwonrwrd3112": {
+"shape": "one",
+"code": false
+},
+"inkovwroybdrg": {
+"shape": "one",
+"code": false
+},
+"inkovwschomsch": {
+"shape": "one",
+"code": false
+},
+"inkovwschwrd0101": {
+"shape": "one",
+"code": false
+},
+"inkovwschwrd3112": {
+"shape": "one",
+"code": false
+},
+"inkovwzakb0101": {
+"shape": "one",
+"code": false
+},
+"inkovwzakb3112": {
+"shape": "one",
+"code": false
+},
+"inkovwzakbomsch": {
+"shape": "one",
+"code": false
+},
+"inkpensarbafko": {
+"shape": "one",
+"code": false
+},
+"inkpensarbink": {
+"shape": "one",
+"code": false
+},
+"inkpensarblh": {
+"shape": "one",
+"code": false
+},
+"inkpensarboms": {
+"shape": "one",
+"code": false
+},
+"inkpensarbrev": {
+"shape": "one",
+"code": false
+},
+"inkpenseuorg": {
+"shape": "list",
+"code": false
+},
+"inkpenseuvp": {
+"shape": "list",
+"code": false
+},
+"inkpensland": {
+"shape": "list",
+"code": true
+},
+"inkpenslijfafko": {
+"shape": "list",
+"code": false
+},
+"inkpenslijfbuib": {
+"shape": "list",
+"code": false
+},
+"inkpenslijfink": {
+"shape": "one",
+"code": false
+},
+"inkpenslijfinklh": {
+"shape": "one",
+"code": false
+},
+"inkpenslijfoms": {
+"shape": "one",
+"code": false
+},
+"inkpenslijfrev": {
+"shape": "one",
+"code": false
+},
+"inkpensovpuafko": {
+"shape": "list",
+"code": false
+},
+"inkpensovpurevr": {
+"shape": "one",
+"code": false
+},
+"inkpenspensbuib": {
+"shape": "list",
+"code": false
+},
+"inkpenspensink": {
+"shape": "one",
+"code": false
+},
+"inkpenspenslh": {
+"shape": "one",
+"code": false
+},
+"inkpenspensoms": {
+"shape": "one",
+"code": false
+},
+"inkpenspensrev": {
+"shape": "list",
+"code": false
+},
+"inkpenspuitkafko": {
+"shape": "list",
+"code": false
+},
+"inkpenspuitkarbk": {
+"shape": "list",
+"code": false
+},
+"inkpenspuitkbuib": {
+"shape": "list",
+"code": false
+},
+"inkpenspuitkink": {
+"shape": "one",
+"code": false
+},
+"inkpenspuitklh": {
+"shape": "one",
+"code": false
+},
+"inkpenspuitkoms": {
+"shape": "one",
+"code": false
+},
+"inkpensrev": {
+"shape": "list",
+"code": false
+},
+"inkpenssoort": {
+"shape": "list",
+"code": false
+},
+"inkpensuitkafko": {
+"shape": "one",
+"code": false
+},
+"inkpensuitkbuib": {
+"shape": "list",
+"code": false
+},
+"inkpensuitkontslagnietbel": {
+"shape": "list",
+"code": false
+},
+"inkpensuitkzwofwazo": {
+"shape": "list",
+"code": false
+},
+"inkpensuitkzwww": {
+"shape": "one",
+"code": false
+},
+"inkpensuitkzwwwtijd": {
+"shape": "one",
+"code": false
+},
+"inktbsaftbdrg": {
+"shape": "one",
+"code": false
+},
+"inktbsaftoms": {
+"shape": "one",
+"code": false
+},
+"inktbsinkbdrg": {
+"shape": "one",
+"code": false
+},
+"inktbsinkoms": {
+"shape": "one",
+"code": false
+},
+"inktbsland": {
+"shape": "one",
+"code": false
+},
+"inktbsonromsch": {
+"shape": "one",
+"code": false
+},
+"inktbsonrwrd0101": {
+"shape": "one",
+"code": false
+},
+"inktbsonrwrd3112": {
+"shape": "one",
+"code": false
+},
+"inktbsschomsch": {
+"shape": "one",
+"code": false
+},
+"inktbsschwrd0101": {
+"shape": "one",
+"code": false
+},
+"inktbsschwrd3112": {
+"shape": "one",
+"code": false
+},
+"inktbszakomsch": {
+"shape": "one",
+"code": false
+},
+"inktbszakwrd0101": {
+"shape": "one",
+"code": false
+},
+"inktbszakwrd3112": {
+"shape": "one",
+"code": false
+},
+"inktbvali": {
+"shape": "one",
+"code": false
+},
+"inktbvaov": {
+"shape": "one",
+"code": false
+},
+"inktbvgift": {
+"shape": "one",
+"code": false
+},
+"inktbvkdurf": {
+"shape": "one",
+"code": false
+},
+"inktbvlijf": {
+"shape": "one",
+"code": false
+},
+"inktbvmonu": {
+"shape": "one",
+"code": false
+},
+"inktbvstud": {
+"shape": "one",
+"code": false
+},
+"inktbvzorgk": {
+"shape": "one",
+"code": false
+},
+"inkwerkbelastdeel": {
+"shape": "dict",
+"code": false
+},
+"inkwerkbtlbbingb": {
+"shape": "dict",
+"code": false
+},
+"inkwerkbtlbel": {
+"shape": "dict",
+"code": false
+},
+"inkwerkbtllhbdrg": {
+"shape": "dict",
+"code": false
+},
+"inkwerkbtllohnsteuer": {
+"shape": "dict",
+"code": false
+},
+"inkwerkbtlloon": {
+"shape": "dict",
+"code": false
+},
+"inkwerkintorgloon": {
+"shape": "dict",
+"code": false
+},
+"inkwerkintorgloonh": {
+"shape": "dict",
+"code": false
+},
+"inkwerkintorgphloon": {
+"shape": "dict",
+"code": false
+},
+"inkwerkland": {
+"shape": "dict",
+"code": false
+},
+"inkwerklandamb": {
+"shape": "dict",
+"code": false
+},
+"inkwerknlarbk": {
+"shape": "list",
+"code": false
+},
+"inkwerknlfooi": {
+"shape": "list",
+"code": false
+},
+"inkwerknlloon": {
+"shape": "list",
+"code": false
+},
+"inkwerknlloonh": {
+"shape": "list",
+"code": false
+},
+"inkwerknlwg": {
+"shape": "list",
+"code": false
+},
+"inkwerkreisdjaar": {
+"shape": "dict",
+"code": false
+},
+"inkwerkreisdpw": {
+"shape": "list",
+"code": false
+},
+"inkwerkreiskm": {
+"shape": "list",
+"code": false
+},
+"inkwerkreisplaats": {
+"shape": "list",
+"code": false
+},
+"inkwerkreisverg": {
+"shape": "list",
+"code": false
+},
+"inkwerkreisvergov": {
+"shape": "list",
+"code": false
+},
+"inkwerkreisvergwoonwerk": {
+"shape": "dict",
+"code": false
+},
+"inkwerkreisvergwoonwerkdl": {
+"shape": "list",
+"code": false
+},
+"inkwerksoort": {
+"shape": "list",
+"code": false
+},
+"inkwerkwg": {
+"shape": "list",
+"code": false
+},
+"onrzaakaank": {
+"shape": "one",
+"code": false
+},
+"onrzaakbijhfd": {
+"shape": "one",
+"code": false
+},
+"onrzaakbtlschuld": {
+"shape": "one",
+"code": false
+},
+"onrzaakdathfd": {
+"shape": "one",
+"code": false
+},
+"onrzaakdathfdpart": {
+"shape": "one",
+"code": false
+},
+"onrzaakerfbegin": {
+"shape": "one",
+"code": false
+},
+"onrzaakerfcan": {
+"shape": "one",
+"code": false
+},
+"onrzaakgem": {
+"shape": "one",
+"code": false
+},
+"onrzaakhuis": {
+"shape": "one",
+"code": false
+},
+"onrzaakhuuropbr": {
+"shape": "one",
+"code": false
+},
+"onrzaakhuurpachtopbr": {
+"shape": "one",
+"code": false
+},
+"onrzaakinvwevbnl": {
+"shape": "one",
+"code": false
+},
+"onrzaakinvwoz": {
+"shape": "one",
+"code": false
+},
+"onrzaakland": {
+"shape": "one",
+"code": true
+},
+"onrzaakpachtontvbegin": {
+"shape": "one",
+"code": false
+},
+"onrzaakpachtopbr": {
+"shape": "one",
+"code": false
+},
+"onrzaakpc": {
+"shape": "one",
+"code": false
+},
+"onrzaakpereigdeel": {
+"shape": "list",
+"code": false
+},
+"onrzaakpereigdeelpart": {
+"shape": "one",
+"code": false
+},
+"onrzaakpereigeind": {
+"shape": "one",
+"code": false
+},
+"onrzaakpereigeindpart": {
+"shape": "one",
+"code": false
+},
+"onrzaakpereind": {
+"shape": "one",
+"code": false
+},
+"onrzaakpereindpart": {
+"shape": "one",
+"code": false
+},
+"onrzaakpersit": {
+"shape": "one",
+"code": false
+},
+"onrzaakpersitpart": {
+"shape": "one",
+"code": false
+},
+"onrzaaksitaangstartdat": {
+"shape": "one",
+"code": false
+},
+"onrzaaksitpartstartdat": {
+"shape": "one",
+"code": false
+},
+"onrzaaktbsbdrg": {
+"shape": "one",
+"code": false
+},
+"onrzaaktbswevdeel": {
+"shape": "one",
+"code": false
+},
+"onrzaaktijdvhwijze": {
+"shape": "one",
+"code": false
+},
+"onrzaaktijverhpartbedr": {
+"shape": "one",
+"code": false
+},
+"onrzaaktijverhpartnacht": {
+"shape": "one",
+"code": false
+},
+"onrzaaktijvhkstbedr": {
+"shape": "one",
+"code": false
+},
+"onrzaaktijvhkstoms": {
+"shape": "one",
+"code": false
+},
+"onrzaaktijvhpartoms": {
+"shape": "one",
+"code": false
+},
+"onrzaaktijvhplatbedr": {
+"shape": "one",
+"code": false
+},
+"onrzaaktijvhplatnacht": {
+"shape": "one",
+"code": false
+},
+"onrzaaktijvhplatoms": {
+"shape": "one",
+"code": false
+},
+"onrzaaktoev": {
+"shape": "one",
+"code": false
+},
+"onrzaakverdat": {
+"shape": "one",
+"code": false
+},
+"onrzaakverdatpart": {
+"shape": "one",
+"code": false
+},
+"onrzaakverk": {
+"shape": "one",
+"code": false
+},
+"onrzaakwev": {
+"shape": "one",
+"code": false
+},
+"onrzaakwoz": {
+"shape": "one",
+"code": false
+},
+"onrzaakwrdbeginwev": {
+"shape": "one",
+"code": false
+},
+"onrzaakwrdeindwev": {
+"shape": "one",
+"code": false
+},
+"onrzaakwrdeindwonwev": {
+"shape": "one",
+"code": false
+},
+"onrzaakwrdeindwoz": {
+"shape": "one",
+"code": false
+},
+"onzaakrinvbedrag": {
+"shape": "one",
+"code": false
+},
+"pgaangbecon": {
+"shape": "one",
+"code": false
+},
+"pgaanggebd": {
+"shape": "one",
+"code": false
+},
+"pgaangoverldat": {
+"shape": "one",
+"code": false
+},
+"pgaangtweedewoonl": {
+"shape": "one",
+"code": true
+},
+"pgaangwoonland": {
+"shape": "one",
+"code": true
+},
+"pgkindbsn": {
+"shape": "list",
+"code": false
+},
+"pgkindgebd": {
+"shape": "list",
+"code": false
+},
+"pgkindnaam": {
+"shape": "list",
+"code": false
+},
+"pgpartgebd": {
+"shape": "one",
+"code": false
+},
+"verdeelafvoaang": {
+"shape": "one",
+"code": false
+},
+"verdeelafvopart": {
+"shape": "one",
+"code": false
+},
+"verdeelalimaang": {
+"shape": "one",
+"code": false
+},
+"verdeelalimpart": {
+"shape": "one",
+"code": false
+},
+"verdeeldivbaang": {
+"shape": "one",
+"code": false
+},
+"verdeeldivbpart": {
+"shape": "one",
+"code": false
+},
+"verdeeldivbtlaang": {
+"shape": "one",
+"code": false
+},
+"verdeeldivbtlpart": {
+"shape": "one",
+"code": false
+},
+"verdeelfictregaang": {
+"shape": "one",
+"code": false
+},
+"verdeelfictregpart": {
+"shape": "one",
+"code": false
+},
+"verdeelgehaaang": {
+"shape": "one",
+"code": false
+},
+"verdeelgehapart": {
+"shape": "one",
+"code": false
+},
+"verdeelgrbelaang": {
+"shape": "one",
+"code": false
+},
+"verdeelgrbelpart": {
+"shape": "one",
+"code": false
+},
+"verdeelstudaang": {
+"shape": "one",
+"code": false
+},
+"verdeelstudpart": {
+"shape": "one",
+"code": false
+},
+"verdeelvtoetsaang": {
+"shape": "one",
+"code": false
+},
+"verdeelvtoetspart": {
+"shape": "one",
+"code": false
+},
+"wacteffboekaff": {
+"shape": "one",
+"code": false
+},
+"wacteffboekbaff": {
+"shape": "one",
+"code": false
+},
+"wactfinvaboekbfin": {
+"shape": "one",
+"code": false
+},
+"wactfinvaboekfin": {
+"shape": "one",
+"code": false
+},
+"wactimmvaboekbgood": {
+"shape": "one",
+"code": false
+},
+"wactimmvaboekbovr": {
+"shape": "one",
+"code": false
+},
+"wactimmvaboekgood": {
+"shape": "one",
+"code": false
+},
+"wactimmvaboekovr": {
+"shape": "one",
+"code": false
+},
+"wactimmvakostgood": {
+"shape": "one",
+"code": false
+},
+"wactimmvakostovr": {
+"shape": "one",
+"code": false
+},
+"wactliqboekbliq": {
+"shape": "one",
+"code": false
+},
+"wactliqboekliq": {
+"shape": "one",
+"code": false
+},
+"wactmatvaboekbgeb": {
+"shape": "one",
+"code": false
+},
+"wactmatvaboekbmach": {
+"shape": "one",
+"code": false
+},
+"wactmatvaboekbovr": {
+"shape": "one",
+"code": false
+},
+"wactmatvaboekgeb": {
+"shape": "one",
+"code": false
+},
+"wactmatvaboekmach": {
+"shape": "one",
+"code": false
+},
+"wactmatvaboekovr": {
+"shape": "one",
+"code": false
+},
+"wactmatvakostmach": {
+"shape": "one",
+"code": false
+},
+"wactmatvakostovr": {
+"shape": "one",
+"code": false
+},
+"wactmatvarestmach": {
+"shape": "one",
+"code": false
+},
+"wactmatvarestovr": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspecbodeigen": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspecbodtbs": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspecboekeigen": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspecboekgaf": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspecboekmil": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspecboektbs": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspecboekterr": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspeckosteigen": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspeckostgaf": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspeckostmil": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspeckosttbs": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspeckostterr": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspecresteigen": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspecrestmil": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspecresttbs": {
+"shape": "one",
+"code": false
+},
+"wactmatvaspecrestterr": {
+"shape": "one",
+"code": false
+},
+"wactvoorboekbond": {
+"shape": "one",
+"code": false
+},
+"wactvoorboekbvoor": {
+"shape": "one",
+"code": false
+},
+"wactvoorboekond": {
+"shape": "one",
+"code": false
+},
+"wactvoorboekvoor": {
+"shape": "one",
+"code": false
+},
+"wactvordspecboek": {
+"shape": "one",
+"code": false
+},
+"wactvordspecoud": {
+"shape": "one",
+"code": false
+},
+"wactvordspecvor": {
+"shape": "one",
+"code": false
+},
+"wactvordtabboekbhand": {
+"shape": "one",
+"code": false
+},
+"wactvordtabboekbomz": {
+"shape": "one",
+"code": false
+},
+"wactvordtabboekbovr": {
+"shape": "one",
+"code": false
+},
+"wactvordtabboekhand": {
+"shape": "one",
+"code": false
+},
+"wactvordtabboekomz": {
+"shape": "one",
+"code": false
+},
+"wactvordtabboekovr": {
+"shape": "one",
+"code": false
+},
+"wactvordtabnomhand": {
+"shape": "one",
+"code": false
+},
+"wagrafwbdrg": {
+"shape": "one",
+"code": false
+},
+"wagrafwtoel": {
+"shape": "one",
+"code": false
+},
+"wagrbelacteerste": {
+"shape": "one",
+"code": false
+},
+"wagrbelacttweede": {
+"shape": "one",
+"code": false
+},
+"wagrwrdafschprod": {
+"shape": "one",
+"code": false
+},
+"wagrwrdagrboekbdier": {
+"shape": "one",
+"code": false
+},
+"wagrwrdagrboekbovr": {
+"shape": "one",
+"code": false
+},
+"wagrwrdagrboekbplant": {
+"shape": "one",
+"code": false
+},
+"wagrwrdagrboekdier": {
+"shape": "one",
+"code": false
+},
+"wagrwrdagrboekovr": {
+"shape": "one",
+"code": false
+},
+"wagrwrdagrboekplant": {
+"shape": "one",
+"code": false
+},
+"wagrwrdagrderden": {
+"shape": "one",
+"code": false
+},
+"wagrwrdagrkostdier": {
+"shape": "one",
+"code": false
+},
+"wagrwrdagrkostovr": {
+"shape": "one",
+"code": false
+},
+"wagrwrdagrkostplant": {
+"shape": "one",
+"code": false
+},
+"wagrwrdagrsub": {
+"shape": "one",
+"code": false
+},
+"wagrwrdagrvoer": {
+"shape": "one",
+"code": false
+},
+"wagrwrdboekbprod": {
+"shape": "one",
+"code": false
+},
+"wagrwrdboekprod": {
+"shape": "one",
+"code": false
+},
+"wagrwrdkostprod": {
+"shape": "one",
+"code": false
+},
+"wagrwrdrestboekdier": {
+"shape": "one",
+"code": false
+},
+"wagrwrdrestboekovr": {
+"shape": "one",
+"code": false
+},
+"wagrwrdrestboekplant": {
+"shape": "one",
+"code": false
+},
+"wagrwrdvoorboekbbloem": {
+"shape": "one",
+"code": false
+},
+"wagrwrdvoorboekbcham": {
+"shape": "one",
+"code": false
+},
+"wagrwrdvoorboekbdier": {
+"shape": "one",
+"code": false
+},
+"wagrwrdvoorboekbloem": {
+"shape": "one",
+"code": false
+},
+"wagrwrdvoorboekbovr": {
+"shape": "one",
+"code": false
+},
+"wagrwrdvoorboekbveld": {
+"shape": "one",
+"code": false
+},
+"wagrwrdvoorboekcham": {
+"shape": "one",
+"code": false
+},
+"wagrwrdvoorboekdier": {
+"shape": "one",
+"code": false
+},
+"wagrwrdvoorboekovr": {
+"shape": "one",
+"code": false
+},
+"wagrwrdvoorboekveld": {
+"shape": "one",
+"code": false
+},
+"wbuitveraft": {
+"shape": "one",
+"code": false
+},
+"wbuitverland": {
+"shape": "one",
+"code": true
+},
+"wbuitvrijkoers": {
+"shape": "one",
+"code": false
+},
+"wbuitvrijland": {
+"shape": "one",
+"code": true
+},
+"wbuitvrijval": {
+"shape": "one",
+"code": false
+},
+"wdestotaang": {
+"shape": "one",
+"code": false
+},
+"wdestotpart": {
+"shape": "one",
+"code": false
+},
+"wkiabetbedrbjaang": {
+"shape": "one",
+"code": false
+},
+"wkiabetbedrbjpart": {
+"shape": "one",
+"code": false
+},
+"wkiadatuminv": {
+"shape": "one",
+"code": false
+},
+"wkiagebr": {
+"shape": "one",
+"code": false
+},
+"wkiaherinvaang": {
+"shape": "one",
+"code": false
+},
+"wkiainvaandaang": {
+"shape": "one",
+"code": false
+},
+"wkiainvaandpart": {
+"shape": "one",
+"code": false
+},
+"wkiainvbedr": {
+"shape": "list",
+"code": false
+},
+"wkiaoms": {
+"shape": "list",
+"code": false
+},
+"wkiarestvorigaang": {
+"shape": "one",
+"code": false
+},
+"wkiarestvorigpart": {
+"shape": "one",
+"code": false
+},
+"wkiaverwaang": {
+"shape": "one",
+"code": false
+},
+"wmiaeiabetbedrbjaang": {
+"shape": "one",
+"code": false
+},
+"wmiaeiabetbedrbjpart": {
+"shape": "one",
+"code": false
+},
+"wmiaeiadatuminv": {
+"shape": "list",
+"code": false
+},
+"wmiaeiaelbmc": {
+"shape": "list",
+"code": false
+},
+"wmiaeiagebr": {
+"shape": "list",
+"code": false
+},
+"wmiaeiaherinvaang": {
+"shape": "one",
+"code": false
+},
+"wmiaeiaherinvpart": {
+"shape": "one",
+"code": false
+},
+"wmiaeiainvaandaang": {
+"shape": "one",
+"code": false
+},
+"wmiaeiainvaandpart": {
+"shape": "one",
+"code": false
+},
+"wmiaeiainvbedr": {
+"shape": "list",
+"code": false
+},
+"wmiaeiakeuze": {
+"shape": "list",
+"code": false
+},
+"wmiaeiameldnr": {
+"shape": "list",
+"code": false
+},
+"wmiaeiaoms": {
+"shape": "list",
+"code": false
+},
+"wmiaeiarestvorigaang": {
+"shape": "one",
+"code": false
+},
+"wmiaeiarestvorigpart": {
+"shape": "one",
+"code": false
+},
+"wmiaeiatotinv": {
+"shape": "list",
+"code": false
+},
+"wmiaeiaverwaang": {
+"shape": "one",
+"code": false
+},
+"wmiaeiaverwpart": {
+"shape": "one",
+"code": false
+},
+"wnafkostboe": {
+"shape": "one",
+"code": false
+},
+"wnafkostboeaang": {
+"shape": "one",
+"code": false
+},
+"wnafkostboepart": {
+"shape": "one",
+"code": false
+},
+"wnafkostovr": {
+"shape": "one",
+"code": false
+},
+"wnafkostovraang": {
+"shape": "one",
+"code": false
+},
+"wnafkostovrged": {
+"shape": "one",
+"code": false
+},
+"wnafkostovrgedaang": {
+"shape": "one",
+"code": false
+},
+"wnafkostovrgedpart": {
+"shape": "one",
+"code": false
+},
+"wnafkostovrpart": {
+"shape": "one",
+"code": false
+},
+"wondaftmeeeindbdrg": {
+"shape": "one",
+"code": false
+},
+"wondaftmeeuur": {
+"shape": "one",
+"code": false
+},
+"wondaftsonr": {
+"shape": "one",
+"code": false
+},
+"wondaftstaafn": {
+"shape": "one",
+"code": false
+},
+"wondaftstaeerderbdrg": {
+"shape": "one",
+"code": false
+},
+"wondaftwaohoev": {
+"shape": "one",
+"code": false
+},
+"wondaftzelfvorigbdrg": {
+"shape": "one",
+"code": false
+},
+"wondgegactinbbdrg": {
+"shape": "one",
+"code": false
+},
+"wondgegactinbomschr": {
+"shape": "one",
+"code": false
+},
+"wondgegschadeaard": {
+"shape": "one",
+"code": false
+},
+"wondgegschadebdrg": {
+"shape": "one",
+"code": false
+},
+"wondgegschadenaam": {
+"shape": "one",
+"code": false
+},
+"wondgegstadatum": {
+"shape": "one",
+"code": false
+},
+"wondnaam": {
+"shape": "one",
+"code": false
+},
+"wondoms": {
+"shape": "one",
+"code": false
+},
+"wondsamrsin": {
+"shape": "one",
+"code": false
+},
+"wondsamwijze": {
+"shape": "one",
+"code": false
+},
+"wondvan": {
+"shape": "one",
+"code": false
+},
+"wondvorm": {
+"shape": "one",
+"code": false
+},
+"wontonrbresult": {
+"shape": "one",
+"code": false
+},
+"wontonrbwrd": {
+"shape": "one",
+"code": false
+},
+"wontonrcultgrdatont": {
+"shape": "one",
+"code": false
+},
+"wontonrcultgrgem": {
+"shape": "one",
+"code": false
+},
+"wontonrcultgrmaat": {
+"shape": "one",
+"code": false
+},
+"wontonrcultgrsectienr": {
+"shape": "one",
+"code": false
+},
+"wontonrhuis": {
+"shape": "one",
+"code": false
+},
+"wontonrpc": {
+"shape": "one",
+"code": false
+},
+"wontonrpercaang": {
+"shape": "one",
+"code": false
+},
+"wontonrpercpart": {
+"shape": "one",
+"code": false
+},
+"wontonrplaats": {
+"shape": "one",
+"code": false
+},
+"wontonrsoort": {
+"shape": "one",
+"code": false
+},
+"wontonrstr": {
+"shape": "one",
+"code": false
+},
+"wontonrtaxnaam": {
+"shape": "one",
+"code": false
+},
+"wontonrwrd": {
+"shape": "one",
+"code": false
+},
+"wpaskortboekblev": {
+"shape": "one",
+"code": false
+},
+"wpaskortboekbloon": {
+"shape": "one",
+"code": false
+},
+"wpaskortboekbomz": {
+"shape": "one",
+"code": false
+},
+"wpaskortboekbovr": {
+"shape": "one",
+"code": false
+},
+"wpaskortboeklev": {
+"shape": "one",
+"code": false
+},
+"wpaskortboekloon": {
+"shape": "one",
+"code": false
+},
+"wpaskortboekomz": {
+"shape": "one",
+"code": false
+},
+"wpaskortboekovr": {
+"shape": "one",
+"code": false
+},
+"wpaskortspecboek": {
+"shape": "one",
+"code": false
+},
+"wpaskortspecoud": {
+"shape": "one",
+"code": false
+},
+"wpaskortspecvor": {
+"shape": "one",
+"code": false
+},
+"wpaslangboekbovr": {
+"shape": "one",
+"code": false
+},
+"wpaslangboekbschuld": {
+"shape": "one",
+"code": false
+},
+"wpaslangboekovr": {
+"shape": "one",
+"code": false
+},
+"wpaslangboekschuld": {
+"shape": "one",
+"code": false
+},
+"wpastresboekbres": {
+"shape": "one",
+"code": false
+},
+"wpastresboekres": {
+"shape": "one",
+"code": false
+},
+"wpasvermboekbegal": {
+"shape": "one",
+"code": false
+},
+"wpasvermboekbeig": {
+"shape": "one",
+"code": false
+},
+"wpasvermboekbher": {
+"shape": "one",
+"code": false
+},
+"wpasvermboekboud": {
+"shape": "one",
+"code": false
+},
+"wpasvermboekegal": {
+"shape": "one",
+"code": false
+},
+"wpasvermboekeig": {
+"shape": "one",
+"code": false
+},
+"wpasvermboekher": {
+"shape": "one",
+"code": false
+},
+"wpasvermboekoud": {
+"shape": "one",
+"code": false
+},
+"wpasvermspecboek": {
+"shape": "one",
+"code": false
+},
+"wpasvermspecjaar": {
+"shape": "one",
+"code": false
+},
+"wpasvermspecoms": {
+"shape": "one",
+"code": false
+},
+"wpasvermspecperc": {
+"shape": "one",
+"code": false
+},
+"wpasvermspecwinst": {
+"shape": "one",
+"code": false
+},
+"wpasvoorzboekbgar": {
+"shape": "one",
+"code": false
+},
+"wpasvoorzboekbovr": {
+"shape": "one",
+"code": false
+},
+"wpasvoorzboekgar": {
+"shape": "one",
+"code": false
+},
+"wpasvoorzboekovr": {
+"shape": "one",
+"code": false
+},
+"wpasvoorzgarspecboek": {
+"shape": "one",
+"code": false
+},
+"wpasvoorzgarspecdot": {
+"shape": "one",
+"code": false
+},
+"wpasvoorzgarspecoms": {
+"shape": "one",
+"code": false
+},
+"wpasvoorzgarspecont": {
+"shape": "one",
+"code": false
+},
+"wpasvoorzovrspecboek": {
+"shape": "one",
+"code": false
+},
+"wpasvoorzovrspecdot": {
+"shape": "one",
+"code": false
+},
+"wpasvoorzovrspecoms": {
+"shape": "one",
+"code": false
+},
+"wpasvoorzovrspecont": {
+"shape": "one",
+"code": false
+},
+"wpontautafeigrek": {
+"shape": "one",
+"code": false
+},
+"wpontautbijzaang": {
+"shape": "one",
+"code": false
+},
+"wpontautbijzpart": {
+"shape": "one",
+"code": false
+},
+"wpontautbouw": {
+"shape": "one",
+"code": false
+},
+"wpontautdatumkent": {
+"shape": "one",
+"code": false
+},
+"wpontautenergie": {
+"shape": "one",
+"code": false
+},
+"wpontautkost": {
+"shape": "one",
+"code": false
+},
+"wpontautmeer1": {
+"shape": "one",
+"code": false
+},
+"wpontautstandcata": {
+"shape": "one",
+"code": false
+},
+"wpontautstandken": {
+"shape": "one",
+"code": false
+},
+"wpontauttoegel": {
+"shape": "one",
+"code": false
+},
+"wpontauttoegelbeginovergang": {
+"shape": "one",
+"code": false
+},
+"wpontautvanaang": {
+"shape": "one",
+"code": false
+},
+"wpontautvanpart": {
+"shape": "one",
+"code": false
+},
+"wpontcontbdrgaang": {
+"shape": "one",
+"code": false
+},
+"wpontcontbdrgpart": {
+"shape": "one",
+"code": false
+},
+"wpontnatgoedbw": {
+"shape": "one",
+"code": false
+},
+"wpontnatgoedoms": {
+"shape": "one",
+"code": false
+},
+"wpontnatgoedovpaang": {
+"shape": "one",
+"code": false
+},
+"wpontnatgoedovpoms": {
+"shape": "one",
+"code": false
+},
+"wpontnatgoedovppart": {
+"shape": "one",
+"code": false
+},
+"wpontoverigaang": {
+"shape": "one",
+"code": false
+},
+"wpontoverigoms": {
+"shape": "one",
+"code": false
+},
+"wpontoverigpart": {
+"shape": "one",
+"code": false
+},
+"wpontwonadr": {
+"shape": "one",
+"code": false
+},
+"wpontwonspgeraang": {
+"shape": "one",
+"code": false
+},
+"wpontwonspgerpart": {
+"shape": "one",
+"code": false
+},
+"wpontwonwoz": {
+"shape": "one",
+"code": false
+},
+"wpontwonwwd": {
+"shape": "one",
+"code": false
+},
+"wpstortbdrgaang": {
+"shape": "one",
+"code": false
+},
+"wpstortbdrgpart": {
+"shape": "one",
+"code": false
+},
+"wsamenkapboekbaang": {
+"shape": "one",
+"code": false
+},
+"wsamenkapboekbpart": {
+"shape": "one",
+"code": false
+},
+"wsamenkapsamovaang": {
+"shape": "one",
+"code": false
+},
+"wsamenkapsamovpart": {
+"shape": "one",
+"code": false
+},
+"wsamenovkapaandaang": {
+"shape": "one",
+"code": false
+},
+"wsamenovkapaandpart": {
+"shape": "one",
+"code": false
+},
+"wsamenwinaandovvergaang": {
+"shape": "one",
+"code": false
+},
+"wsamenwinaandovvergpart": {
+"shape": "one",
+"code": false
+},
+"wsamenwinaandvergarbaang": {
+"shape": "one",
+"code": false
+},
+"wsamenwinaandvergarbpart": {
+"shape": "one",
+"code": false
+},
+"wsamenwinverdrestwinaang": {
+"shape": "one",
+"code": false
+},
+"wsamenwinverdrestwinpart": {
+"shape": "one",
+"code": false
+},
+"wstakdesbijaang": {
+"shape": "one",
+"code": false
+},
+"wstakdesbijpart": {
+"shape": "one",
+"code": false
+},
+"wstakimmactaang": {
+"shape": "one",
+"code": false
+},
+"wstakimmactpart": {
+"shape": "one",
+"code": false
+},
+"wstakonraang": {
+"shape": "one",
+"code": false
+},
+"wstakonrpart": {
+"shape": "one",
+"code": false
+},
+"wstakovactaang": {
+"shape": "one",
+"code": false
+},
+"wstakovactpart": {
+"shape": "one",
+"code": false
+},
+"wstakovresaang": {
+"shape": "one",
+"code": false
+},
+"wstakovrespart": {
+"shape": "one",
+"code": false
+},
+"wstakvrijforaang": {
+"shape": "one",
+"code": false
+},
+"wstakvrijforpart": {
+"shape": "one",
+"code": false
+},
+"wstakvrijovresaang": {
+"shape": "one",
+"code": false
+},
+"wstakvrijovrespart": {
+"shape": "one",
+"code": false
+},
+"wtoeresafegaang": {
+"shape": "one",
+"code": false
+},
+"wtoeresafegpart": {
+"shape": "one",
+"code": false
+},
+"wtoeresafheraang": {
+"shape": "one",
+"code": false
+},
+"wtoeresafherpart": {
+"shape": "one",
+"code": false
+},
+"wtoeresafoudaang": {
+"shape": "one",
+"code": false
+},
+"wtoeresafoudpart": {
+"shape": "one",
+"code": false
+},
+"wtoerestoevegaang": {
+"shape": "one",
+"code": false
+},
+"wtoerestoevegpart": {
+"shape": "one",
+"code": false
+},
+"wtoerestoevheraang": {
+"shape": "one",
+"code": false
+},
+"wtoerestoevherpart": {
+"shape": "one",
+"code": false
+},
+"wvrijwbbosaang": {
+"shape": "one",
+"code": false
+},
+"wvrijwbbospart": {
+"shape": "one",
+"code": false
+},
+"wvrijwbkwaang": {
+"shape": "one",
+"code": false
+},
+"wvrijwbkwpart": {
+"shape": "one",
+"code": false
+},
+"wvrijwbovaang": {
+"shape": "one",
+"code": false
+},
+"wvrijwbovpart": {
+"shape": "one",
+"code": false
+},
+"wwillafbedr": {
+"shape": "one",
+"code": false
+},
+"wwillafbwrdeind": {
+"shape": "one",
+"code": false
+},
+"wwillafoms": {
+"shape": "one",
+"code": false
+},
+"wwillafvan": {
+"shape": "one",
+"code": false
+},
+"wwvafschgeb": {
+"shape": "one",
+"code": false
+},
+"wwvafschgebbodembes": {
+"shape": "one",
+"code": false
+},
+"wwvafschgebbodemeig": {
+"shape": "one",
+"code": false
+},
+"wwvafschgebgeenbedr": {
+"shape": "one",
+"code": false
+},
+"wwvafschgebgeenwill": {
+"shape": "one",
+"code": false
+},
+"wwvafschgood": {
+"shape": "one",
+"code": false
+},
+"wwvafschmach": {
+"shape": "one",
+"code": false
+},
+"wwvafschovrimm": {
+"shape": "one",
+"code": false
+},
+"wwvafschovrmat": {
+"shape": "one",
+"code": false
+},
+"wwvbgewaf": {
+"shape": "one",
+"code": false
+},
+"wwvbgewbvact": {
+"shape": "one",
+"code": false
+},
+"wwvbgewbwact": {
+"shape": "one",
+"code": false
+},
+"wwvbgewopneg": {
+"shape": "one",
+"code": false
+},
+"wwvbgewoppos": {
+"shape": "one",
+"code": false
+},
+"wwvbgewov": {
+"shape": "one",
+"code": false
+},
+"wwvbgewovact": {
+"shape": "one",
+"code": false
+},
+"wwvbgewovactbdrgaang": {
+"shape": "one",
+"code": false
+},
+"wwvbgewovactbdrgpart": {
+"shape": "one",
+"code": false
+},
+"wwvfinbank": {
+"shape": "one",
+"code": false
+},
+"wwvfindiv": {
+"shape": "one",
+"code": false
+},
+"wwvfindivingdiv": {
+"shape": "one",
+"code": false
+},
+"wwvfinkost": {
+"shape": "one",
+"code": false
+},
+"wwvfinkw": {
+"shape": "one",
+"code": false
+},
+"wwvfinopvord": {
+"shape": "one",
+"code": false
+},
+"wwvfinweff": {
+"shape": "one",
+"code": false
+},
+"wwvfinwvord": {
+"shape": "one",
+"code": false
+},
+"wwvinkext": {
+"shape": "one",
+"code": false
+},
+"wwvinkkost": {
+"shape": "one",
+"code": false
+},
+"wwvopbloon": {
+"shape": "one",
+"code": false
+},
+"wwvopbloontotaang": {
+"shape": "one",
+"code": false
+},
+"wwvopbloontotpart": {
+"shape": "one",
+"code": false
+},
+"wwvopbomz": {
+"shape": "one",
+"code": false
+},
+"wwvopbovr": {
+"shape": "one",
+"code": false
+},
+"wwvopbprod": {
+"shape": "one",
+"code": false
+},
+"wwvopbtotaang": {
+"shape": "one",
+"code": false
+},
+"wwvopbtotpart": {
+"shape": "one",
+"code": false
+},
+"wwvopbwijz": {
+"shape": "one",
+"code": false
+},
+"wwvovrand": {
+"shape": "one",
+"code": false
+},
+"wwvovrauto": {
+"shape": "one",
+"code": false
+},
+"wwvovrhuis": {
+"shape": "one",
+"code": false
+},
+"wwvovronderh": {
+"shape": "one",
+"code": false
+},
+"wwvovrverk": {
+"shape": "one",
+"code": false
+},
+"wwvpersarb": {
+"shape": "one",
+"code": false
+},
+"wwvperskost": {
+"shape": "one",
+"code": false
+},
+"wwvpersloon": {
+"shape": "one",
+"code": false
+},
+"wwvpersovr": {
+"shape": "one",
+"code": false
+},
+"wwvperspens": {
+"shape": "one",
+"code": false
+},
+"wwvperssoc": {
+"shape": "one",
+"code": false
+},
+"wwvwrdbijz": {
+"shape": "one",
+"code": false
+},
+"wwvwrdov": {
+"shape": "one",
+"code": false
+},
+"wzeedag": {
+"shape": "one",
+"code": false
+},
+"wzeedeelaang": {
+"shape": "one",
+"code": false
+},
+"wzeedeelpart": {
+"shape": "one",
+"code": false
+},
+"wzeeelimaang": {
+"shape": "one",
+"code": false
+},
+"wzeeelimpart": {
+"shape": "one",
+"code": false
+},
+"wzeenaam": {
+"shape": "one",
+"code": false
+},
+"wzeenetto": {
+"shape": "one",
+"code": false
+},
+"wzeevlagland": {
+"shape": "one",
+"code": false
+}
+}

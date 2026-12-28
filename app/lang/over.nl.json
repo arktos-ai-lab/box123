@@ -1,0 +1,80 @@
+{
+ "title": "Het verhaal achter dit project",
+ "back": "Naar de oefenaangifte",
+ "h1": "Wees niet bang voor de blauwe envelop.",
+ "lead": "Eerst drie gidsen. Nu het formulier zelf. Aangifte doen is in Nederland al lastig genoeg. In een taal die u niet goed leest, is het nog lastiger. Daar werk ik sinds 2024 aan.",
+ "how": "Hoe het begon",
+ "time": [
+  [
+   "Februari 2024",
+   "De eerste gids, gratis",
+   "Ik gaf op LinkedIn een e-book weg: een gids in het Engels voor expats die in Nederland aangifte doen. Voor zover ik weet de eerste in zijn soort. Wie \"tax\" onder het bericht zette, kreeg hem gratis.",
+   "{post1|Lees het bericht}"
+  ],
+  [
+   "Februari 2025",
+   "De tweede gids, weer gratis",
+   "Een herziene gids van ruim 60 pagina's. Nieuw was een deel over de 30%-regeling, op verzoek van lezers van de eerste gids.",
+   "{post2|Lees het bericht}"
+  ],
+  [
+   "Maart 2025",
+   "Documenten opgevraagd",
+   "Wie het aangifteprogramma wil nabouwen, moet weten hoe het werkt. Daarom vroeg ik de Belastingdienst met een Woo-verzoek om de documenten erover.",
+   ""
+  ],
+  [
+   "Zomer 2025",
+   "Een eerste poging die niet werkte",
+   "Ik begon toch al aan een nabouw. Ruim een jaar werkte ik eraan, maar het resultaat leek niet op het echte formulier en werkte er ook niet zo. De les: op het oog nabouwen is niet genoeg.",
+   ""
+  ],
+  [
+   "Maart 2026",
+   "De derde gids, nu een echt boek",
+   "De gids groeide uit tot een boek dat het aangifteformulier vraag voor vraag volgt. Het is voor mensen die zelf aangifte willen doen en geen fouten willen maken.",
+   "{book|Bekijk het boek} &middot; {post3|Voor wie het is} &middot; {post4|Hoe dik het is}"
+  ],
+  [
+   "April 2026",
+   "De documenten zijn er",
+   "Ruim een jaar na mijn verzoek kreeg ik de documenten van de Belastingdienst. Nu kon ik het eindelijk goed doen.",
+   ""
+  ],
+  [
+   "Nu",
+   "Opnieuw, en nu werkt het",
+   "Ik ben helemaal opnieuw begonnen, met het echte oefenformulier als voorbeeld. Elk scherm is nagelopen en elke uitkomst vergeleken met het echte oefenformulier. Achter de vraagtekens staan de uitleg van de Belastingdienst en mijn eigen uitleg bij elkaar. Een gids legt uit wat u moet invullen; hier kunt u het ook proberen voordat het echt telt.",
+   ""
+  ]
+ ],
+ "work": "Wat erin zit",
+ "figs": [
+  [
+   "77",
+   "schermen, van loon tot winst uit onderneming"
+  ],
+  [
+   "1.728",
+   "toelichtingen van de Belastingdienst, vertaald in het Engels"
+  ],
+  [
+   "9",
+   "belastingjaren uitgebreide informatie, van 2019 tot en met 2027"
+  ]
+ ],
+ "not": "Wat het niet is",
+ "nots": [
+  "Dit is geen website van de Belastingdienst, en de Belastingdienst heeft deze versie niet bekeken of goedgekeurd. U kunt hiermee geen aangifte doen. Wat u invult, blijft in uw eigen browser.",
+  "In bijzondere situaties kan de uitkomst afwijken van het echte formulier. Gebruik dit om te oefenen en te begrijpen, niet als advies."
+ ],
+ "who": "Wie ik ben",
+ "me": [
+  "Ik ben Ernst van Gassen (LLM). Ik schrijf over Nederlands en internationaal belastingrecht en over verrekenprijzen. Dit project maak ik bij Arktos AI Lab.",
+  "Ziet u een fout, of hebt u een idee? Ik hoor het graag, via {mail|info@arktosailab.com} of {linkedin|LinkedIn}. Stuur geen persoonlijke belastinggegevens mee."
+ ],
+ "go": [
+  "Start de oefenaangifte",
+  "Uitgebreide fiscale informatie"
+ ]
+}

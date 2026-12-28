@@ -1,0 +1,22 @@
+[package]
+name = "engine-browser"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# The same pinned engine as ../../regelrecht-pilot/runner, source unchanged.
+regelrecht-engine = { path = "D:/arktos-data/dutch-income-tax-return/regelrecht-upstream/packages/engine" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+panic = "abort"
+strip = true

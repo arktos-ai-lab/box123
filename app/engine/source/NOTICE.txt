@@ -1,0 +1,8 @@
+engine.wasm is built from lib.rs in this folder and from RegelRecht, the law execution engine of the Dutch government (MinBZK / Nederlandse Digitale Dienst).
+Origin:  https://github.com/NederlandseDigitaleDienst/regelrecht
+Version: commit aab174671dde6b1bf05d34085df8b01126ea0530, packages/engine, source unchanged
+Our changes: lib.rs (the bridge between the engine and the web page), Cargo.toml and Cargo.lock, by Arktos AI Lab (Ernst van Gassen)
+Law files: the machine-readable law files (YAML) the engine runs, by Arktos AI Lab, also under the EUPL-1.2
+Licence: European Union Public Licence 1.2 (EUPL-1.2.txt), for RegelRecht, our changes and the law files; everything else on the website is
+         (c) Arktos AI Lab, all rights reserved (see the licence page of the website)
+The makers of RegelRecht have not checked or approved this website or its calculations.

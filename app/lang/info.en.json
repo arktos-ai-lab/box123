@@ -1,0 +1,52 @@
+{
+ "name": "Detailed tax information",
+ "disc": "Our own version, not from the Belastingdienst.",
+ "year": "Tax year",
+ "find": "Search",
+ "home": "Start",
+ "back": "To the practice return",
+ "skip": "Go to the text",
+ "hero": "All about Dutch income tax {y}",
+ "lead": "The Belastingdienst's detailed explanation, by topic, with examples and amounts.",
+ "ask": "What do you want to know more about?",
+ "hint": "for example mortgage interest",
+ "more": "Other topics",
+ "years": "Another year",
+ "src": "Text: <a href=\"{u}\" target=\"_blank\" rel=\"noopener\">Belastingdienst, Fiscale informatie {y}</a> (CC0), retrieved on 20 December 2026.",
+ "early": "The text for 2027 is early. Amounts and rules may still change.",
+ "found1": "1 place found",
+ "found": "{n} places found",
+ "none": "Nothing found. Try another word.",
+ "noin": "This topic does not exist in {y}.",
+ "groups": [
+  [
+   "Work, pension and benefits",
+   "Wages, travel deduction, side income and annuities."
+  ],
+  [
+   "Home and mortgage",
+   "Mortgage interest, home debt, buying and selling."
+  ],
+  [
+   "Business",
+   "Profit, costs, balance sheet and deductions for entrepreneurs."
+  ],
+  [
+   "Savings, investments and shares",
+   "Box 3, actual return and substantial interest."
+  ],
+  [
+   "Expenses you may deduct",
+   "Healthcare, gifts, annuities, study and partner maintenance."
+  ],
+  [
+   "Partner and living abroad",
+   "When are you tax partners? And what if you live outside the Netherlands?"
+  ],
+  [
+   "How the tax is calculated",
+   "Rates, tax credits, contributions and losses."
+  ]
+ ],
+ "transl": "Translated by us from Dutch. The Dutch text is the official one. Amounts are written the Dutch way: € 1.500 is one thousand five hundred euros, and 8,5% is eight and a half per cent."
+}

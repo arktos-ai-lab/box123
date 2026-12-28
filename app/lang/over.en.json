@@ -1,0 +1,80 @@
+{
+ "title": "The story behind this project",
+ "back": "To the practice return",
+ "h1": "Don't fear the blue envelope.",
+ "lead": "First three guides. Now the form itself. Filing a tax return in the Netherlands is hard enough. In a language you do not read well, it is harder still. I have been working on that since 2024.",
+ "how": "How it started",
+ "time": [
+  [
+   "February 2024",
+   "The first guide, for free",
+   "I gave away an e-book on LinkedIn: a guide in English for expats filing a tax return in the Netherlands. As far as I know, it was the first of its kind. Anyone who commented \"tax\" under the post got it for free.",
+   "{post1|Read the post}"
+  ],
+  [
+   "February 2025",
+   "The second guide, free again",
+   "A revised guide of more than 60 pages. New was a section on the 30% ruling, because readers of the first guide had asked for it.",
+   "{post2|Read the post}"
+  ],
+  [
+   "March 2025",
+   "Documents requested",
+   "To rebuild the tax return program, you need to know how it works. So I asked the Belastingdienst for its documents on it, with a request under the Open Government Act (Woo).",
+   ""
+  ],
+  [
+   "Summer 2025",
+   "A first attempt that did not work",
+   "I started on a rebuild anyway. I worked on it for more than a year, but the result did not look like the real form and did not work like it either. The lesson: rebuilding by eye is not enough.",
+   ""
+  ],
+  [
+   "March 2026",
+   "The third guide, now a real book",
+   "The guide grew into a book that follows the tax return form question by question. It is for people who want to file their own return and avoid mistakes.",
+   "{book|See the book} &middot; {post3|Who it is for} &middot; {post4|How thick it is}"
+  ],
+  [
+   "April 2026",
+   "The documents arrive",
+   "More than a year after my request, I received the documents from the Belastingdienst. Now I could finally do it properly.",
+   ""
+  ],
+  [
+   "Now",
+   "Again, and now it works",
+   "I started all over again, with the real practice form as the model. Every screen has been checked and every result compared with the real practice form. Behind the question marks you find the explanation of the Belastingdienst and my own, side by side. A guide explains what to fill in; here you can also try it before it counts.",
+   ""
+  ]
+ ],
+ "work": "What is in it",
+ "figs": [
+  [
+   "77",
+   "screens, from wages to business profits"
+  ],
+  [
+   "1,728",
+   "help texts of the Belastingdienst, translated into English"
+  ],
+  [
+   "9",
+   "tax years of detailed information, from 2019 to 2027"
+  ]
+ ],
+ "not": "What it is not",
+ "nots": [
+  "This is not a website of the Belastingdienst, and the Belastingdienst has not reviewed or approved it. You cannot file a tax return here. What you fill in stays in your own browser.",
+  "In unusual situations the result may differ from the real form. Use this to practise and to understand, not as advice."
+ ],
+ "who": "Who I am",
+ "me": [
+  "I am Ernst van Gassen (LLM). I write about Dutch and international tax law and about transfer pricing. I make this project at Arktos AI Lab.",
+  "Did you spot a mistake, or do you have an idea? I would like to hear it, at {mail|info@arktosailab.com} or on {linkedin|LinkedIn}. Please do not send personal tax details."
+ ],
+ "go": [
+  "Start the practice return",
+  "Detailed tax information"
+ ]
+}

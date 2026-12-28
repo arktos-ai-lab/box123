@@ -1,0 +1,790 @@
+{
+ "form": "CA2025",
+ "walks": 784,
+ "screens": [
+  {
+   "key": "introinvoer/intro",
+   "nav": "Introductie",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "introinvoer/intro",
+   "gate": null,
+   "walks": 784
+  },
+  {
+   "key": "aangeverinvoer/pgaang",
+   "nav": "Persoonlijke gegevens van Blanco",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "aangeverinvoer/pgaangtitel",
+   "gate": null,
+   "walks": 784
+  },
+  {
+   "key": "fiscaalpartnersinvoer/fip",
+   "nav": "Partner",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "fiscaalpartnersinvoer/fiptit",
+   "gate": null,
+   "walks": 784
+  },
+  {
+   "key": "partnerinvoer/pgpart",
+   "nav": "Persoonlijke gegevens Partner",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "partnerinvoer/pgpart",
+   "gate": null,
+   "walks": 425
+  },
+  {
+   "key": "kindereninvoer/pgkind",
+   "nav": "Persoonlijke gegevens kinderen",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "kindereninvoer/pgkind",
+   "gate": null,
+   "walks": 782
+  },
+  {
+   "key": "ondernemingeninvoer/wond",
+   "nav": "Ondernemingen",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "ondernemingeninvoer/wond",
+   "gate": null,
+   "walks": 782
+  },
+  {
+   "key": "ondernemingsgegsinvoer/wondgeg",
+   "nav": "Testbedrijf",
+   "parent": "Ondernemingen",
+   "level": 1,
+   "who": "g",
+   "ih": "ondernemingsgegsinvoer/wondgeg",
+   "gate": {
+    "c": "wondgew",
+    "v": "Nee",
+    "right": 0.995
+   },
+   "walks": 323
+  },
+  {
+   "key": "wwvinvoer/wwv",
+   "nav": "Winst-en-verliesrekening",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "wwvinvoer/wwv",
+   "gate": {
+    "c": "wondgew",
+    "v": "Nee",
+    "right": 0.99
+   },
+   "walks": 319
+  },
+  {
+   "key": "activainvoer/wact",
+   "nav": "Balans: activa",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "activainvoer/wact",
+   "gate": {
+    "c": "wondgew",
+    "v": "Nee",
+    "right": 0.921
+   },
+   "walks": 265
+  },
+  {
+   "key": "passivainvoer/wpas",
+   "nav": "Balans: passiva",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "passivainvoer/wpas",
+   "gate": {
+    "c": "wondgegagr",
+    "v": "Nee",
+    "right": 0.879
+   },
+   "walks": 226
+  },
+  {
+   "key": "winstkapitaalaandeelinvoer/wsamen",
+   "nav": "Samenwerkingsverband",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "winstkapitaalaandeelinvoer/wsamen",
+   "gate": {
+    "c": "wondgegmede",
+    "v": "Nee",
+    "right": 0.959
+   },
+   "walks": 80
+  },
+  {
+   "key": "kiainvoer/wkia",
+   "nav": "Kleinschaligheidsinvesteringsaftrek",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "kiainvoer/wkia",
+   "gate": {
+    "c": "wondgegauto",
+    "v": "Nee",
+    "right": 0.957
+   },
+   "walks": 40
+  },
+  {
+   "key": "eiamiainvoer/wmiaeia",
+   "nav": "Energie- en milieu-investeringsaftrek",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "eiamiainvoer/wmiaeia",
+   "gate": {
+    "c": "wondgegauto",
+    "v": "Nee",
+    "right": 0.985
+   },
+   "walks": 18
+  },
+  {
+   "key": "desinvesteringsaftrekinvoer/wdes",
+   "nav": "Desinvesteringsbijtelling",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "desinvesteringsaftrekinvoer/wdes",
+   "gate": {
+    "c": "wondgegauto",
+    "v": "Nee",
+    "right": 0.989
+   },
+   "walks": 15
+  },
+  {
+   "key": "onttrekkingonrzakeninvoer/wontonr",
+   "nav": "Onttrokken en ingebrachte onroerende zaken",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "onttrekkingonrzakeninvoer/wontonr",
+   "gate": {
+    "c": "wondgegauto",
+    "v": "Nee",
+    "right": 0.987
+   },
+   "walks": 16
+  },
+  {
+   "key": "stakingswinstinvoer/wstak",
+   "nav": "Stakingswinst",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "stakingswinstinvoer/wstak",
+   "gate": {
+    "c": "wondgegstain",
+    "v": "Nee",
+    "right": 0.962
+   },
+   "walks": 34
+  },
+  {
+   "key": "priveonttrekkingenenstortingeninvoer/wpont",
+   "nav": "Privéonttrekkingen en -stortingen",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "priveonttrekkingenenstortingeninvoer/wpont",
+   "gate": {
+    "c": "wondgegafschr",
+    "v": "Nee",
+    "right": 0.814
+   },
+   "walks": 171
+  },
+  {
+   "key": "willafschrijvingeninvoer/wwillaf",
+   "nav": "Willekeurige afschrijvingen",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "willafschrijvingeninvoer/wwillaftit",
+   "gate": {
+    "c": "wondgegauto",
+    "v": "Nee",
+    "right": 0.986
+   },
+   "walks": 17
+  },
+  {
+   "key": "nietaftrekbarekostenenlasteninvoer/wnafkost",
+   "nav": "Niet-aftrekbare kosten en lasten",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "nietaftrekbarekostenenlasteninvoer/wnafkost",
+   "gate": {
+    "c": "wondgegauto",
+    "v": "Nee",
+    "right": 0.814
+   },
+   "walks": 152
+  },
+  {
+   "key": "agrarischeactiviteiteninvoer/wagr",
+   "nav": "Agrarische activiteiten",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "agrarischeactiviteiteninvoer/wagr",
+   "gate": {
+    "c": "wondgegauto",
+    "v": "Nee",
+    "right": 0.99
+   },
+   "walks": 14
+  },
+  {
+   "key": "agrarischewaardeninvoer/wagrwrd",
+   "nav": "Agrarische waarden",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "agrarischewaardeninvoer/wagrwrd",
+   "gate": {
+    "c": "wondgegauto",
+    "v": "Nee",
+    "right": 0.99
+   },
+   "walks": 14
+  },
+  {
+   "key": "zeescheepvaartinvoer/wzee",
+   "nav": "Winst uit zeescheepvaart",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "zeescheepvaartinvoer/wzee",
+   "gate": {
+    "c": "wondgegzee",
+    "v": "Ja",
+    "right": 0.991
+   },
+   "walks": 10
+  },
+  {
+   "key": "toelaatbarereservesinvoer/wtoeres",
+   "nav": "Wijzigingen in toelaatbare reserves",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "toelaatbarereservesinvoer/wtoeres",
+   "gate": {
+    "c": "wondgegauto",
+    "v": "Nee",
+    "right": 0.815
+   },
+   "walks": 151
+  },
+  {
+   "key": "vrijgesteldewinstbestanddeleninvoer/wvrijwb",
+   "nav": "Vrijgestelde winstbestanddelen",
+   "parent": "Ondernemingen > Testbedrijf",
+   "level": 2,
+   "who": "g",
+   "ih": "vrijgesteldewinstbestanddeleninvoer/wvrijwb",
+   "gate": {
+    "c": "wondgegzee",
+    "v": "Ja",
+    "right": 0.983
+   },
+   "walks": 16
+  },
+  {
+   "key": "variomaticinkomsteninvoer/inkvartitel",
+   "nav": "Inkomsten",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "variomaticinkomsteninvoer/inkvartitel",
+   "gate": null,
+   "walks": 572
+  },
+  {
+   "key": "inkomstenoverigwerkinvoer/inkovw",
+   "nav": "Inkomsten uit overig werk",
+   "parent": "Inkomsten",
+   "level": 1,
+   "who": "g",
+   "ih": "inkomstenoverigwerkinvoer/inkovw",
+   "gate": {
+    "c": "inkvarovw",
+    "v": null,
+    "right": 0.981
+   },
+   "walks": 49
+  },
+  {
+   "key": "pensioenenenandereuitkeringeninvoer/inkpenstit",
+   "nav": "Pensioen en andere uitkeringen",
+   "parent": "Inkomsten",
+   "level": 1,
+   "who": "each",
+   "ih": "pensioenenenandereuitkeringeninvoer/inkpenstit",
+   "gate": {
+    "c": "inkvarpens",
+    "v": null,
+    "right": 0.985
+   },
+   "walks": 62
+  },
+  {
+   "key": "inkomstentbsinvoer/inktbs",
+   "nav": "Inkomsten uit beschikbaar gestelde bezittingen",
+   "parent": "Inkomsten",
+   "level": 1,
+   "who": "each",
+   "ih": "inkomstentbsinvoer/inktbs",
+   "gate": {
+    "c": "inkvartbs",
+    "v": null,
+    "right": 0.981
+   },
+   "walks": 48
+  },
+  {
+   "key": "terugontvangenbedrageninvoer/inktbv",
+   "nav": "Teruggekregen bedragen en vergoedingen",
+   "parent": "Inkomsten",
+   "level": 1,
+   "who": "each",
+   "ih": "terugontvangenbedrageninvoer/inktbv",
+   "gate": {
+    "c": "inkvartbv",
+    "v": null,
+    "right": 0.981
+   },
+   "walks": 45
+  },
+  {
+   "key": "inkomstenuitwerkinvoer/inkwerktit",
+   "nav": "Inkomsten uit loondienst",
+   "parent": "Inkomsten",
+   "level": 1,
+   "who": "each",
+   "ih": "inkomstenuitwerkinvoer/inkwerktit",
+   "gate": {
+    "c": "inkvarwerk",
+    "v": null,
+    "right": 0.996
+   },
+   "walks": 465
+  },
+  {
+   "key": "woningenandereonroerendezakeninvoer/onr",
+   "nav": "Woningen en andere onroerende zaken",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "woningenandereonroerendezakeninvoer/onr",
+   "gate": null,
+   "walks": 542
+  },
+  {
+   "key": "ondernemersaftrek/wondaft",
+   "nav": "Ondernemersaftrek",
+   "parent": null,
+   "level": 0,
+   "who": "each",
+   "ih": "ondernemersaftrek/wondaft",
+   "gate": null,
+   "walks": 109
+  },
+  {
+   "key": "bankrekeningenbeleggingeninvoer/bnblvar",
+   "nav": "Winstrechten en andere bezittingen",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "bankrekeningenbeleggingeninvoer/bnblvar",
+   "gate": null,
+   "walks": 522
+  },
+  {
+   "key": "aanmerkelijkbelangeninvoer/bnblab",
+   "nav": "Aanmerkelijk belang",
+   "parent": "Winstrechten en andere bezittingen",
+   "level": 1,
+   "who": "g",
+   "ih": "aanmerkelijkbelangeninvoer/bnblab",
+   "gate": {
+    "c": "bnblvarab",
+    "v": null,
+    "right": 1
+   },
+   "walks": 73
+  },
+  {
+   "key": "kapitaalverzekeringeninvoer/bnblkapvtit",
+   "nav": "Kapitaalverzekeringen",
+   "parent": "Winstrechten en andere bezittingen",
+   "level": 1,
+   "who": "g",
+   "ih": "kapitaalverzekeringeninvoer/bnblkapvtit",
+   "gate": {
+    "c": "bnblvarkap",
+    "v": null,
+    "right": 0.99
+   },
+   "walks": 77
+  },
+  {
+   "key": "overigebezittingeninvoer/bnblovbezit",
+   "nav": "Andere bezittingen",
+   "parent": "Winstrechten en andere bezittingen",
+   "level": 1,
+   "who": "g",
+   "ih": "overigebezittingeninvoer/bnblovbezit",
+   "gate": {
+    "c": "bnblvarovrecht",
+    "v": null,
+    "right": 0.978
+   },
+   "walks": 32
+  },
+  {
+   "key": "schuldeninvoer/hyp",
+   "nav": "Hypotheken en andere schulden",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "schuldeninvoer/hyp",
+   "gate": null,
+   "walks": 445
+  },
+  {
+   "key": "variomaticaftrekposteninvoer/aftvartit",
+   "nav": "Uitgaven",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "variomaticaftrekposteninvoer/aftvartit",
+   "gate": null,
+   "walks": 472
+  },
+  {
+   "key": "uitgavenvoorlijfrenteinvoer/afttoelijf",
+   "nav": "Uitgaven voor lijfrente",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "each",
+   "ih": "uitgavenvoorlijfrenteinvoer/afttoelijf",
+   "gate": {
+    "c": "aftvarlijf",
+    "v": null,
+    "right": 1
+   },
+   "walks": 36
+  },
+  {
+   "key": "studieskosteninvoer/aftstud",
+   "nav": "Studiefinanciering definitief niet omgezet in een gift",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "each",
+   "ih": "studieskosteninvoer/aftstud",
+   "gate": {
+    "c": "aftvarstud",
+    "v": null,
+    "right": 1
+   },
+   "walks": 23
+  },
+  {
+   "key": "andereinkomensvoorzieningeninvoer/afttoeov",
+   "nav": "Uitgaven andere inkomensvoorzieningen",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "each",
+   "ih": "andereinkomensvoorzieningeninvoer/afttoeov",
+   "gate": {
+    "c": "aftvaruitgikv",
+    "v": null,
+    "right": 1
+   },
+   "walks": 25
+  },
+  {
+   "key": "zorgkosteninvoer/aftzorg",
+   "nav": "Zorgkosten",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "g",
+   "ih": "zorgkosteninvoer/aftzorg",
+   "gate": {
+    "c": "aftvarzorg",
+    "v": null,
+    "right": 1
+   },
+   "walks": 28
+  },
+  {
+   "key": "weekenduitgavegehandicapteninvoer/aftgehan",
+   "nav": "Uitgaven voor gehandicapten",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "g",
+   "ih": "weekenduitgavegehandicapteninvoer/aftgehan",
+   "gate": {
+    "c": "aftvargeha",
+    "v": null,
+    "right": 0.991
+   },
+   "walks": 21
+  },
+  {
+   "key": "gifteninvoer/aftgifttitel",
+   "nav": "Giften",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "g",
+   "ih": "gifteninvoer/aftgift",
+   "gate": {
+    "c": "aftvargift",
+    "v": null,
+    "right": 1
+   },
+   "walks": 28
+  },
+  {
+   "key": "restantpersoonsgebondenaftrekinvoer/aftvoor",
+   "nav": "Aftrekbare uitgaven van vóór 2025",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "g",
+   "ih": "restantpersoonsgebondenaftrekinvoer/aftvoor",
+   "gate": {
+    "c": "aftvarrest",
+    "v": null,
+    "right": 0.991
+   },
+   "walks": 17
+  },
+  {
+   "key": "alimentatiesinvoer/aftalim",
+   "nav": "Uitgaven voor partneralimentatie",
+   "parent": "Uitgaven",
+   "level": 1,
+   "who": "g",
+   "ih": "alimentatiesinvoer/aftalim",
+   "gate": {
+    "c": "aftvaralim",
+    "v": null,
+    "right": 1
+   },
+   "walks": 55
+  },
+  {
+   "key": "variomaticaanvullendegegevensinvoer/aanvgegvartit",
+   "nav": "Aanvullende vragen",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "variomaticaanvullendegegevensinvoer/aanvgegvartit",
+   "gate": null,
+   "walks": 480
+  },
+  {
+   "key": "afwijkendpremieinkomeninvoer/aanvgegafwpr",
+   "nav": "Niet verzekerd voor volksverzekeringen",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "g",
+   "ih": "afwijkendpremieinkomeninvoer/aanvgegafwpr",
+   "gate": {
+    "c": "aanvgegvarafwpr",
+    "v": null,
+    "right": 1
+   },
+   "walks": 33
+  },
+  {
+   "key": "voorlopigeaanslageninvoer/aanvgegva",
+   "nav": "Voorlopige aanslag 2025",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "each",
+   "ih": "voorlopigeaanslageninvoer/aanvgegva",
+   "gate": {
+    "c": "aanvgegvarva",
+    "v": null,
+    "right": 1
+   },
+   "walks": 30
+  },
+  {
+   "key": "verliezeninvoer/aanvgegverlies",
+   "nav": "Verliezen uit vorige jaren",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "each",
+   "ih": "verliezeninvoer/aanvgegverlies",
+   "gate": {
+    "c": "aanvgegvarverlies",
+    "v": null,
+    "right": 1
+   },
+   "walks": 30
+  },
+  {
+   "key": "arbitrageinvoer/aanvgegarbitrage",
+   "nav": "Peildatumarbitrage",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "g",
+   "ih": "arbitrageinvoer/aanvgegarbitrage",
+   "gate": {
+    "c": "aanvgegvararbitrage",
+    "v": null,
+    "right": 1
+   },
+   "walks": 5
+  },
+  {
+   "key": "conservereninkomeninvoer/aanvgegcons",
+   "nav": "Te conserveren inkomen",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "each",
+   "ih": "conservereninkomeninvoer/aanvgegcons",
+   "gate": {
+    "c": "aanvgegvarcons",
+    "v": null,
+    "right": 0.999
+   },
+   "walks": 25
+  },
+  {
+   "key": "apvinvoer/aanvgegapv",
+   "nav": "Afgezonderd particulier vermogen",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "each",
+   "ih": "apvinvoer/aanvgegapv",
+   "gate": {
+    "c": "aanvgegvarapv",
+    "v": null,
+    "right": 0.997
+   },
+   "walks": 32
+  },
+  {
+   "key": "rechtuitbetalingheffingskortinginvoer/aanvgeghef",
+   "nav": "Heffingskortingen voor groene spaartegoeden en groene beleggingen",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "each",
+   "ih": null,
+   "gate": {
+    "c": "aanvgegvargroen",
+    "v": null,
+    "right": 0.986
+   },
+   "walks": 39
+  },
+  {
+   "key": "uitspraakbdinvoer/aanvgeguitv",
+   "nav": "Aanvragen uitspraak Belastingdienst",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "g",
+   "ih": "uitspraakbdinvoer/aanvgeguitv",
+   "gate": {
+    "c": "aanvgegvaruit",
+    "v": null,
+    "right": 1
+   },
+   "walks": 117
+  },
+  {
+   "key": "kwalificatieinvoer/aanvgegkwaliftit",
+   "nav": "Aanvullende inkomensgegevens",
+   "parent": "Aanvullende vragen",
+   "level": 1,
+   "who": "each",
+   "ih": null,
+   "gate": {
+    "c": "aanvgegvarkwalif",
+    "v": null,
+    "right": 0.987
+   },
+   "walks": 466
+  },
+  {
+   "key": "opgaafwerkelijkrendementinvoer/owr",
+   "nav": "Werkelijk rendement",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": "opgaafwerkelijkrendementinvoer/owr",
+   "gate": null,
+   "walks": 88
+  },
+  {
+   "key": "verdeelinvoer/verdeel",
+   "nav": "Verdelen",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": null,
+   "gate": null,
+   "walks": 155
+  },
+  {
+   "key": "verdeelkwalifinvoer/verdeelkwal",
+   "nav": "Eigendomsverhouding",
+   "parent": null,
+   "level": 0,
+   "who": "g",
+   "ih": null,
+   "gate": null,
+   "walks": 58
+  }
+ ],
+ "result": [
+  {
+   "key": "overzichtbelastingenpremiesuitvoer/ovzbrk",
+   "nav": "Overzicht belasting en premies",
+   "walks": 429
+  },
+  {
+   "key": "overzichtberekeninguitvoer/brk",
+   "nav": "Inkomstenbelasting",
+   "walks": 429
+  },
+  {
+   "key": "bijdrageinkomenzorgverzekeringswetuitvoer/brkzvw",
+   "nav": "Bijdrage Zorgverzekeringswet",
+   "walks": 161
+  },
+  {
+   "key": "fiscalewinstberekeninguitvoer/wber",
+   "nav": "Winstberekening",
+   "walks": 142
+  }
+ ]
+}

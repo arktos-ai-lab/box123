@@ -1,0 +1,3042 @@
+{
+ "screens": {
+  "fiscaalpartnersinvoer/fiptit": [
+   "fiscaal_partnerschap#_e5943135-0874-44c6-8f8f-878732f0e8a2",
+   "fiscaal_partnerschap#_5d052f8d-d011-4751-8b82-b5fb91830e18"
+  ],
+  "kindereninvoer/pgkind": [
+   "heffingskortingen#_761df6f5-cd99-44c6-bb32-bdc89469fc9d"
+  ],
+  "winstaangifteinvoer/awawond": [
+   "winst_uit_onderneming#_ef6c7861-d36b-4fbc-a831-830e366bb6cf",
+   "winst_uit_onderneming#_0eda9351-f009-4a30-8a92-d715f1a2b829"
+  ],
+  "ondernemingeninvoer/wond": [
+   "winst_en_verliesrekening_en_balans#_a12e0f56-4f4e-4789-9177-6cb0aa91099d"
+  ],
+  "inkomstenuitwerkinvoer/inkwerktit": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_cad24131-0896-43c4-a7e4-946b2cc0e751"
+  ],
+  "inkomstenoverigwerkinvoer/inkovw": [
+   "inkomsten_uit_overig_werk#_377a2805-c1c8-4b34-b9f8-b91b34ffa589"
+  ],
+  "variomaticinkomsteninvoer/inkvartitel": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_aec9fa52-dc17-4843-aacf-7d1494610090"
+  ],
+  "pensioenenenandereuitkeringeninvoer/inkpenstit": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_b48ef538-9500-4b35-82d9-589145242ecd"
+  ],
+  "wwvinvoer/wwv": [
+   "winst_en_verliesrekening_en_balans#_9268f5a6-a49e-41f5-894b-01b05d1012cf"
+  ],
+  "partneralimentatiesinvoer/inkalim": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_163b0c93-de45-4aec-9939-e86443b32c13"
+  ],
+  "inkomstentbsinvoer/inktbs": [
+   "beschikbaar_stellen_van_bezittingen#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "activainvoer/wact": [
+   "winst_en_verliesrekening_en_balans#_97dedb76-b214-4cb7-91ac-53dfefc0b9de"
+  ],
+  "terugontvangenbedrageninvoer/inktbv": [
+   "teruggekregen_bedragen_die_u_eerder#_93dcc8a2-ce7a-4e07-8d33-5a17128233dd",
+   "teruggekregen_bedragen_die_u_eerder#_e88a49bd-39dd-41d3-8905-0a4b227ab7ca"
+  ],
+  "passivainvoer/wpas": [
+   "winst_en_verliesrekening_en_balans#_9268f5a6-a49e-41f5-894b-01b05d1012cf"
+  ],
+  "woningenandereonroerendezakeninvoer/onr": [
+   "eigen_woning_en_restschuld_vroegere#_64a5c8f3-56a1-4e5c-b00f-66f583218418"
+  ],
+  "aanmerkelijkbelangeninvoer/bnblab": [
+   "aanmerkelijk_belang#_c1ea1c4b-a956-4a10-a2b1-4ff86f405418",
+   "aanmerkelijk_belang#_39bc6121-8a80-4433-8c1d-0ab151932ff3"
+  ],
+  "stakingswinstinvoer/wstak": [
+   "winst_uit_onderneming#_e23717e9-80b3-46c3-8feb-25481ad46e48"
+  ],
+  "bankrekeningenbeleggingeninvoer/bnblvar": [
+   "bezittingen_en_schulden_box_3_#_1727180e-6e15-4e4b-a376-d36f477fa2dd",
+   "bezittingen_en_schulden_box_3_#_711738ea-c979-487a-ae5b-118fd9b93ef1"
+  ],
+  "kiainvoer/wkia": [
+   "ondernemersaftrek_en_investeringsaftrek#_3bcb3665-7b9a-4fdf-846c-f036ff32c234",
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "winstkapitaalaandeelinvoer/wsamen": [
+   "winst_en_verliesrekening_en_balans#_522a6263-5b79-4d7b-98e0-73fef39523e2"
+  ],
+  "bankrekeningeninvoer/bnblbanktit": [
+   "bezittingen_en_schulden_box_3_#_b0024b91-9bfb-4173-b06b-eb4e3554a692"
+  ],
+  "agrarischeactiviteiteninvoer/wagr": [
+   "winst_uit_onderneming#_c0553a3f-6ad4-41e9-9187-63c40df3fc41"
+  ],
+  "willafschrijvingeninvoer/wwillaftit": [
+   "winst_en_verliesrekening_en_balans#_37e0871a-781e-45fa-a8cd-157031185d50"
+  ],
+  "kapitaalverzekeringeninvoer/bnblkapvtit": [
+   "verzekeren_of_sparen_voor_de_aflossing#_090d9e21-58f9-45b0-9ba0-8f77200f6749",
+   "bezittingen_en_schulden_box_3_#_30d2a9db-39e1-4d38-9b9d-82e4ae5da2ad"
+  ],
+  "eiamiainvoer/wmiaeia": [
+   "ondernemersaftrek_en_investeringsaftrek#_d07a9129-30d4-45de-8510-7df4bb7b5447",
+   "ondernemersaftrek_en_investeringsaftrek#_03948393-27a4-45e5-8ec1-fb83b4690aa2"
+  ],
+  "schuldeninvoer/hyp": [
+   "bezittingen_en_schulden_box_3_#_67e542a4-c08c-438b-b37b-b1ae2ce00986"
+  ],
+  "agrarischewaardeninvoer/wagrwrd": [
+   "winst_uit_onderneming#_e11c7219-8cee-4deb-9b97-acd80b260d9a"
+  ],
+  "nietaftrekbarekostenenlasteninvoer/wnafkost": [
+   "winst_en_verliesrekening_en_balans#_d4fadf13-5814-4d4a-8fdb-285b7accdddc",
+   "winst_en_verliesrekening_en_balans#_5b4284c9-5f8d-4d13-801e-2e2818ca6fc7"
+  ],
+  "zeescheepvaartinvoer/wzee": [
+   "winst_uit_onderneming#_c9dbcfdd-a934-45d0-a8b0-fa0d9a89c238"
+  ],
+  "vrijgesteldewinstbestanddeleninvoer/wvrijwb": [
+   "winst_uit_onderneming#_6e47fc94-1f38-4862-8a33-f1064b671e9d"
+  ],
+  "beleggingeninvoer/bnblbelgtit": [
+   "bezittingen_en_schulden_box_3_#_4578229e-a598-4d51-ad3e-1af59babf332"
+  ],
+  "variomaticaftrekposteninvoer/aftvartit": [
+   "belastingberekening#_5fb51d25-339c-4e4b-a81e-9bd260296a78"
+  ],
+  "desinvesteringsaftrekinvoer/wdes": [
+   "ondernemersaftrek_en_investeringsaftrek#_cf42e706-1b9a-493d-b560-b92fc49425a3"
+  ],
+  "afwijkendpremieinkomeninvoer/aanvgegafwpr": [
+   "premie_volksverzekeringen#_736208b5-9140-4bcd-ae85-8e7f214a6234",
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_a9f39609-d6a9-46d0-89bb-b89080c5f243"
+  ],
+  "gifteninvoer/aftgift": [
+   "aftrek_giften#_1c850811-9e4f-47f4-9d8e-39abe06acae1"
+  ],
+  "zorgkosteninvoer/aftzorg": [
+   "aftrek_specifieke_zorgkosten#_fc81f408-c428-4336-a98b-e7d995d7afdb",
+   "aftrek_specifieke_zorgkosten#_782205e3-9e7a-43f3-b4e2-dc70310a7dc2"
+  ],
+  "fiscalewinstberekeninguitvoer/wber": [
+   "winst_en_verliesrekening_en_balans#_9268f5a6-a49e-41f5-894b-01b05d1012cf"
+  ],
+  "arbitrageinvoer/aanvgegarbitrage": [
+   "regels_voor_het_tijdelijk_verplaatsen_van_bezittingen_en_schulden#_e5943135-0874-44c6-8f8f-878732f0e8a2"
+  ],
+  "winstbuitenlandinvoer/wbuit": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "andereinkomensvoorzieningeninvoer/afttoeov": [
+   "uitgaven_voor_inkomensvoorzieningen#_bbd4ac78-5275-4b11-bcc5-5f54b68af0c5"
+  ],
+  "bouwdepotsinvoer/bouwdepotkop": [
+   "eigen_woning_en_restschuld_vroegere#_351f0f31-c079-43d6-b630-cd35f1adc125",
+   "eigen_woning_en_restschuld_vroegere#_722ae8a7-e7b8-4196-ab59-2b65ae5b0ab4"
+  ],
+  "aftrekdubbelebelastinginvoer/aanvgegbuit": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f",
+   "te_verrekenen_belasting#_88a87146-144b-4dca-b7cd-00148d88734c"
+  ],
+  "opgaafwerkelijkrendementinvoer/owr": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "uitgavenvoorlijfrenteinvoer/afttoelijf": [
+   "uitgaven_voor_inkomensvoorzieningen#_bbd4ac78-5275-4b11-bcc5-5f54b68af0c5",
+   "uitgaven_voor_inkomensvoorzieningen#_c3cf5d79-93ff-497e-9e1f-fa98f88a35d6"
+  ],
+  "uitgeleendgeldeninvoer/bnbluitgeld": [
+   "bezittingen_en_schulden_box_3_#_eeef30a5-bc19-46a4-bb5e-c5cea3d2c11d"
+  ],
+  "verdeelvermogeninvoer/verdeelrend": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "overzichtbelastingenpremiesuitvoer/ovzbrk": [
+   "belastingberekening#_e958c1e7-a6ac-4466-8cf5-c55a2995e2a1"
+  ],
+  "ondernemersaftrek/wondaft": [
+   "ondernemersaftrek_en_investeringsaftrek#_3bcb3665-7b9a-4fdf-846c-f036ff32c234"
+  ],
+  "alimentatiesinvoer/aftalim": [
+   "aftrek_betaalde_partneralimentatie#_da355dc8-16e8-46c6-a43e-d09cb4d9d5da",
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "weekenduitgavegehandicapteninvoer/aftgehan": [
+   "aftrek_voor_tijdelijk_verblijf_thuis#_984388f2-9db2-4f8b-bb94-f41c78ee17cb",
+   "aftrek_voor_tijdelijk_verblijf_thuis#_a2d4f298-f046-4547-97d9-b32123664ae4"
+  ],
+  "studieskosteninvoer/aftstud": [
+   "aftrek_studiekosten#_820492b4-409c-49f9-ab26-8c5989d18c62"
+  ],
+  "contantgeldeninvoer/bnblcontant": [
+   "bezittingen_en_schulden_box_3_#_a1be1673-0fb4-49f4-b2b3-b315e4ff39fa"
+  ],
+  "overzichtberekeninguitvoer/brk": [
+   "belastingberekening#_e958c1e7-a6ac-4466-8cf5-c55a2995e2a1"
+  ],
+  "overigebezittingeninvoer/bnblovbezit": [
+   "bezittingen_en_schulden_box_3_#_57236ad0-034f-4858-b43c-671a958e3a49"
+  ],
+  "verliezeninvoer/aanvgegverlies": [
+   "te_verrekenen_verliezen#_6d8ae6aa-d629-43bf-aa86-5a780562f2d5"
+  ],
+  "verstureninvoer/verst": [
+   "belastingberekening#_346f19b4-25ad-4068-a9b1-7ff259c5aad7"
+  ],
+  "restantpersoonsgebondenaftrekinvoer/aftvoor": [
+   "belastingberekening#_5fb51d25-339c-4e4b-a81e-9bd260296a78"
+  ],
+  "premiedepotbezittingeninvoer/bnblprdepot": [
+   "bezittingen_en_schulden_box_3_#_ad2fef70-157a-461d-b854-6715366473fa"
+  ],
+  "voorlopigeaanslageninvoer/aanvgegva": [
+   "te_verrekenen_belasting#_88fa8542-83f3-4399-b1e9-d4201dadad70"
+  ],
+  "rechtenopperiodiekeuitkeringeninvoer/bnblpu": [
+   "bezittingen_en_schulden_box_3_#_f202f576-c877-4fbe-9988-5a91bd220be6"
+  ],
+  "afkoopwaardelijfrenteinvoer/aanvgegafksanc": [
+   "bezittingen_en_schulden_box_3_#_19f10232-0bb0-4f8f-8e0b-9babd5e59898"
+  ],
+  "apvinvoer/aanvgegapv": [
+   "afgezonderd_particulier_vermogen#_14ee3812-d7f1-438c-bd70-ad91e19dee63",
+   "afgezonderd_particulier_vermogen#_8876341b-b2e4-45c3-bc3f-a9fe0fae1c12"
+  ],
+  "bijdrageinkomenzorgverzekeringswetuitvoer/brkzvw": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_b8294d53-0f18-405d-afe5-070b076f883a"
+  ],
+  "conservereninkomeninvoer/aanvgegcons": [
+   "te_conserveren_inkomen#_6e129715-e80b-4287-99c4-7d96bd0584f8"
+  ],
+  "verdeeloptimaalinvoer/verdeel": [
+   "fiscaal_partnerschap#_05d19b72-347a-421b-aa1f-faa37e696db2"
+  ],
+  "cryptobezittingeninvoer/bnblcrypto": [
+   "bezittingen_en_schulden_box_3_#_57236ad0-034f-4858-b43c-671a958e3a49"
+  ]
+ },
+ "ids": {
+  "fipgetr": [
+   "fiscaal_partnerschap#_7fbdf7df-dd45-4e09-a548-350dfca64d66"
+  ],
+  "fipsam": [
+   "fiscaal_partnerschap#_5d052f8d-d011-4751-8b82-b5fb91830e18"
+  ],
+  "fipsain": [
+   "fiscaal_partnerschap#_01257fec-86bb-4c03-9965-0db4403f7fa9"
+  ],
+  "fipsainde": [
+   "fiscaal_partnerschap#_01257fec-86bb-4c03-9965-0db4403f7fa9"
+  ],
+  "fippead": [
+   "fiscaal_partnerschap#_01257fec-86bb-4c03-9965-0db4403f7fa9"
+  ],
+  "fipdagetr": [
+   "fiscaal_partnerschap#_18424980-dcaf-4bc8-a746-791b2a324120"
+  ],
+  "fipoverl": [
+   "fiscaal_partnerschap#_537f6f75-653a-4463-87d0-97829c7ac498"
+  ],
+  "fipoverldat": [
+   "fiscaal_partnerschap#_537f6f75-653a-4463-87d0-97829c7ac498"
+  ],
+  "fippartnerbtl": [
+   "u_woont_buiten_nederland#_c79dac03-f03e-47a7-a8be-8f5c26f05bd6"
+  ],
+  "fippartnerbtlkwalif": [
+   "u_woont_buiten_nederland#_c79dac03-f03e-47a7-a8be-8f5c26f05bd6"
+  ],
+  "fipsaco": [
+   "fiscaal_partnerschap#_db15751c-615c-4fbd-a93d-4a2d985f35f6"
+  ],
+  "fipsakin": [
+   "fiscaal_partnerschap#_3c951d46-28ce-458c-86a0-a98378d84259"
+  ],
+  "fipkier": [
+   "fiscaal_partnerschap#_5d052f8d-d011-4751-8b82-b5fb91830e18"
+  ],
+  "fippens": [
+   "fiscaal_partnerschap#_5d052f8d-d011-4751-8b82-b5fb91830e18"
+  ],
+  "fipwon": [
+   "fiscaal_partnerschap#_3c951d46-28ce-458c-86a0-a98378d84259"
+  ],
+  "fipsagekind": [
+   "fiscaal_partnerschap#_be0cde03-cb14-45a4-bed5-4f22ff308490"
+  ],
+  "fippavj": [
+   "fiscaal_partnerschap#_5d052f8d-d011-4751-8b82-b5fb91830e18"
+  ],
+  "fippantoev": [
+   "fiscaal_partnerschap#_abc60c44-bd72-4de2-ab8f-5b89a4b7008a"
+  ],
+  "fipkies1": [
+   "fiscaal_partnerschap#_5bd56483-5127-4325-9221-874860049904"
+  ],
+  "fipkies2": [
+   "fiscaal_partnerschap#_5bd56483-5127-4325-9221-874860049904"
+  ],
+  "fipgez": [
+   "fiscaal_partnerschap#_b60c610b-c25f-4165-a85e-e5790339c485"
+  ],
+  "pgkindaanw": [
+   "heffingskortingen#_761df6f5-cd99-44c6-bb32-bdc89469fc9d"
+  ],
+  "pgkindpseudopart6mnd": [
+   "heffingskortingen#_82ecf1ad-988a-4b22-a837-0f341d4ef881"
+  ],
+  "pgkindpseudopartsain": [
+   "heffingskortingen#_761df6f5-cd99-44c6-bb32-bdc89469fc9d"
+  ],
+  "pgkindiackap": [
+   "heffingskortingen#_82ecf1ad-988a-4b22-a837-0f341d4ef881"
+  ],
+  "pgkindiacka": [
+   "heffingskortingen#_82ecf1ad-988a-4b22-a837-0f341d4ef881"
+  ],
+  "pgkindiackapco": [
+   "heffingskortingen#_761df6f5-cd99-44c6-bb32-bdc89469fc9d"
+  ],
+  "pgkindiackaco": [
+   "heffingskortingen#_761df6f5-cd99-44c6-bb32-bdc89469fc9d"
+  ],
+  "pgkindiackd": [
+   "heffingskortingen#_04d7dc3f-741c-475a-99ab-e56e6bad7820"
+  ],
+  "pgkindiackp": [
+   "heffingskortingen#_82ecf1ad-988a-4b22-a837-0f341d4ef881"
+  ],
+  "pgkindiackpco": [
+   "heffingskortingen#_761df6f5-cd99-44c6-bb32-bdc89469fc9d"
+  ],
+  "awawondond": [
+   "winst_uit_onderneming#_ef6c7861-d36b-4fbc-a831-830e366bb6cf"
+  ],
+  "awawondondibaang": [
+   "winst_uit_onderneming#_0eda9351-f009-4a30-8a92-d715f1a2b829"
+  ],
+  "awawondondmgaang": [
+   "winst_uit_onderneming#_7d756b73-bf27-4fbd-a646-69aa46cca60c"
+  ],
+  "awawondondibpart": [
+   "winst_uit_onderneming#_0eda9351-f009-4a30-8a92-d715f1a2b829"
+  ],
+  "awawondondmgpart": [
+   "winst_uit_onderneming#_7d756b73-bf27-4fbd-a646-69aa46cca60c"
+  ],
+  "wondvorm": [
+   "winst_en_verliesrekening_en_balans#_a12e0f56-4f4e-4789-9177-6cb0aa91099d"
+  ],
+  "wondsamwijze": [
+   "winst_en_verliesrekening_en_balans#_522a6263-5b79-4d7b-98e0-73fef39523e2"
+  ],
+  "wondbuitbron": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "wondstartondcheck": [
+   "winst_uit_onderneming#_0eda9351-f009-4a30-8a92-d715f1a2b829"
+  ],
+  "wondstaak": [
+   "winst_uit_onderneming#_797e2d7b-044e-40ea-9708-59d976463e42"
+  ],
+  "wondgegauto": [
+   "winst_uit_onderneming#_0ac04625-6ba2-4cb4-b62e-9385cffd47ee"
+  ],
+  "wondgegafschr": [
+   "winst_en_verliesrekening_en_balans#_37e0871a-781e-45fa-a8cd-157031185d50"
+  ],
+  "wondgegagr": [
+   "winst_uit_onderneming#_c0553a3f-6ad4-41e9-9187-63c40df3fc41"
+  ],
+  "wondgegwaar": [
+   "winst_uit_onderneming#_b916e846-6281-44a4-ab05-456c6eae86d9"
+  ],
+  "wondgegzee": [
+   "winst_uit_onderneming#_c9dbcfdd-a934-45d0-a8b0-fa0d9a89c238"
+  ],
+  "wondgegvrij": [
+   "winst_uit_onderneming#_6e47fc94-1f38-4862-8a33-f1064b671e9d"
+  ],
+  "wondgegmede": [
+   "winst_uit_onderneming#_7d756b73-bf27-4fbd-a646-69aa46cca60c"
+  ],
+  "wondgeggeld": [
+   "winst_uit_onderneming#_7d756b73-bf27-4fbd-a646-69aa46cca60c"
+  ],
+  "wondgegmee": [
+   "ondernemersaftrek_en_investeringsaftrek#_95b2595c-fc38-4e5e-be3d-9a769c96ed7b"
+  ],
+  "wondgegonrinb": [
+   "winst_uit_onderneming#_38c21337-3978-40be-94ca-183615fcee33"
+  ],
+  "wondgegactinb": [
+   "winst_uit_onderneming#_38c21337-3978-40be-94ca-183615fcee33"
+  ],
+  "ondernemingsgegsinvoer_wondgeginvkop": [
+   "ondernemersaftrek_en_investeringsaftrek#_3bcb3665-7b9a-4fdf-846c-f036ff32c234"
+  ],
+  "wondgeginv": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wondgeginvmiaeia": [
+   "ondernemersaftrek_en_investeringsaftrek#_d07a9129-30d4-45de-8510-7df4bb7b5447",
+   "ondernemersaftrek_en_investeringsaftrek#_03948393-27a4-45e5-8ec1-fb83b4690aa2"
+  ],
+  "wondgeginvdesinv": [
+   "ondernemersaftrek_en_investeringsaftrek#_cf42e706-1b9a-493d-b560-b92fc49425a3"
+  ],
+  "wondgeginvbuitvno": [
+   "winst_en_verliesrekening_en_balans#9c56fd06-3e78-4adb-8b5e-7672878f098e"
+  ],
+  "wondgegstaheel": [
+   "winst_uit_onderneming#_e23717e9-80b3-46c3-8feb-25481ad46e48"
+  ],
+  "wondgegstadatum": [
+   "winst_uit_onderneming#_25af115d-9c69-473a-b7b8-37782e11cf27"
+  ],
+  "wondgegstaover": [
+   "winst_uit_onderneming#_e23717e9-80b3-46c3-8feb-25481ad46e48"
+  ],
+  "wondgegstaderde": [
+   "winst_uit_onderneming#_e23717e9-80b3-46c3-8feb-25481ad46e48"
+  ],
+  "wondgegstaprive": [
+   "winst_uit_onderneming#_e23717e9-80b3-46c3-8feb-25481ad46e48"
+  ],
+  "wondgegstain": [
+   "winst_uit_onderneming#_bf5a2a7a-9c0e-48d8-95f3-8fef17114527"
+  ],
+  "wondgegstagewerkn": [
+   "winst_uit_onderneming#_bf5a2a7a-9c0e-48d8-95f3-8fef17114527"
+  ],
+  "wondgegstascheid": [
+   "winst_uit_onderneming#_bf5a2a7a-9c0e-48d8-95f3-8fef17114527"
+  ],
+  "wondgegstageruis": [
+   "winst_uit_onderneming#_bf5a2a7a-9c0e-48d8-95f3-8fef17114527"
+  ],
+  "inkwerksoort": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_cad24131-0896-43c4-a7e4-946b2cc0e751"
+  ],
+  "inkwerknlloon": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_c1a6d750-c2d2-457a-b9a6-90cd3d93cd1a"
+  ],
+  "inkwerknlfooi": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_72206278-c94c-4db2-a59e-4c31bf8ee45f"
+  ],
+  "inkwerkbtlloon": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_1ebfac00-ee0b-4f37-a48b-a6f870fb5c7e"
+  ],
+  "inkwerkbtlbel": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "inkwerkbelast": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_94452f4a-d569-4cb4-90ec-cb1c4663e52f"
+  ],
+  "inkwerkbelastgeh": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_94452f4a-d569-4cb4-90ec-cb1c4663e52f"
+  ],
+  "inkwerkbelastdeel": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "inkwerkbtllhvrg": [
+   "te_verrekenen_belasting#_ce608c18-098e-4ccf-92bc-e64d15f6ff4d"
+  ],
+  "inkwerkbtllhbdrg": [
+   "te_verrekenen_belasting#_ce608c18-098e-4ccf-92bc-e64d15f6ff4d"
+  ],
+  "inkwerkbtlbbingb": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "inkwerkintorgloon": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_e58436aa-2627-4f27-a273-2857366d37aa"
+  ],
+  "inkwerkintorgphvt": [
+   "premie_volksverzekeringen#_736208b5-9140-4bcd-ae85-8e7f214a6234"
+  ],
+  "inkwerkintorgpphheel": [
+   "premie_volksverzekeringen#_736208b5-9140-4bcd-ae85-8e7f214a6234"
+  ],
+  "inkwerkintorgphloon": [
+   "premie_volksverzekeringen#_736208b5-9140-4bcd-ae85-8e7f214a6234"
+  ],
+  "inkwerkintorgloonh": [
+   "te_verrekenen_belasting#_ce608c18-098e-4ccf-92bc-e64d15f6ff4d"
+  ],
+  "inkwerkintorgzvw": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_9476117a-2347-4b34-903c-08969be43ccb"
+  ],
+  "inkomstenuitwerkinvoer_looninvoerlijst#_inkwerkreis": [
+   "reisaftrek_openbaar_vervoer#_817c9fdd-1913-48f9-9abb-aad01e21de87"
+  ],
+  "inkwerkreisov": [
+   "reisaftrek_openbaar_vervoer#_817c9fdd-1913-48f9-9abb-aad01e21de87"
+  ],
+  "inkwerkreismk": [
+   "reisaftrek_openbaar_vervoer#_8adb4aa6-5919-46a9-8da9-100700323354"
+  ],
+  "inkwerkreisverk": [
+   "reisaftrek_openbaar_vervoer#_8d9369af-02d7-4c0d-907b-e256b552be41"
+  ],
+  "inkwerkreisplaats": [
+   "reisaftrek_openbaar_vervoer#_c88cff2f-1599-4a68-b94c-3abe448dfc1b"
+  ],
+  "inkwerkreisverg": [
+   "reisaftrek_openbaar_vervoer#8f2245ed-8144-41b9-a880-edc239bfd56d"
+  ],
+  "inkwerkreisvergwoonwerk": [
+   "reisaftrek_openbaar_vervoer#8f2245ed-8144-41b9-a880-edc239bfd56d"
+  ],
+  "inkwerkreisvergwoonwerkdl": [
+   "reisaftrek_openbaar_vervoer#8f2245ed-8144-41b9-a880-edc239bfd56d"
+  ],
+  "inkwerkreisvergdl": [
+   "reisaftrek_openbaar_vervoer#8f2245ed-8144-41b9-a880-edc239bfd56d"
+  ],
+  "inkwerkreisvergov": [
+   "reisaftrek_openbaar_vervoer#8f2245ed-8144-41b9-a880-edc239bfd56d"
+  ],
+  "inkomstenuitwerkinvoer_inkwerkwajongkop": [
+   "heffingskortingen#_2f4bf43a-18ae-49a7-a45d-a50a98669c88"
+  ],
+  "inkwerkwajong": [
+   "heffingskortingen#_2f4bf43a-18ae-49a7-a45d-a50a98669c88"
+  ],
+  "inkomstenoverigwerkinvoer_inkovwpan#_inkovwafkop": [
+   "inkomsten_uit_overig_werk#_93220980-bcd6-40fe-91ef-4a2411427694"
+  ],
+  "inkovwafvast1": [
+   "inkomsten_uit_overig_werk#_93220980-bcd6-40fe-91ef-4a2411427694"
+  ],
+  "inkovwafvast2": [
+   "winst_en_verliesrekening_en_balans#_1d5f3dd6-6a68-4bc3-b849-cefa371969df"
+  ],
+  "inkovwafvast3": [
+   "inkomsten_uit_overig_werk#_93220980-bcd6-40fe-91ef-4a2411427694"
+  ],
+  "inkovwafvastkm_label": [
+   "inkomsten_uit_overig_werk#_93220980-bcd6-40fe-91ef-4a2411427694"
+  ],
+  "inkovwafregelvrg": [
+   "inkomsten_uit_overig_werk#_93220980-bcd6-40fe-91ef-4a2411427694",
+   "winst_en_verliesrekening_en_balans#_d4fadf13-5814-4d4a-8fdb-285b7accdddc"
+  ],
+  "inkovwafoms": [
+   "inkomsten_uit_overig_werk#_93220980-bcd6-40fe-91ef-4a2411427694",
+   "winst_en_verliesrekening_en_balans#_d4fadf13-5814-4d4a-8fdb-285b7accdddc"
+  ],
+  "inkovwartvrijst": [
+   "inkomsten_uit_overig_werk#_3e957c04-18a3-4ff2-80e3-cd790902e271"
+  ],
+  "inkovwart": [
+   "inkomsten_uit_overig_werk#_3e957c04-18a3-4ff2-80e3-cd790902e271"
+  ],
+  "inkovwdabelast": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "inkovwdabelastgeh": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "inkovwbelastdeel": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "inkovwlh": [
+   "te_verrekenen_belasting#_ce608c18-098e-4ccf-92bc-e64d15f6ff4d"
+  ],
+  "inkovwbb": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "inkovwroybron": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "inkovwroybdrg": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "inkovwprijs": [
+   "te_verrekenen_belasting#_7e7315fe-9e3b-43b7-a0bc-77071dde1968"
+  ],
+  "inkovwkanssb": [
+   "te_verrekenen_belasting#_5644af97-ff05-4f28-8ea1-18cd61dbb899",
+   "te_verrekenen_belasting#_7e7315fe-9e3b-43b7-a0bc-77071dde1968"
+  ],
+  "inkomstenoverigwerkinvoer_inkovwpan#_inkovwwrdkop": [
+   "inkomsten_uit_overig_werk#_226228c5-5c4a-4e30-808a-d5a0f2c6a15b"
+  ],
+  "inkovwonr": [
+   "inkomsten_uit_overig_werk#_9f5427fd-db97-4bd4-8f46-41f22ec0e501"
+  ],
+  "inkovwonromsch": [
+   "inkomsten_uit_overig_werk#_b7ba1fbb-53aa-4f36-bbfd-5c6a3db9e217",
+   "inkomsten_uit_overig_werk#_d24a3e6e-a903-428d-966e-46e7c98d6d5c"
+  ],
+  "inkovwzakb": [
+   "inkomsten_uit_overig_werk#_9f5427fd-db97-4bd4-8f46-41f22ec0e501"
+  ],
+  "inkovwzakbomsch": [
+   "inkomsten_uit_overig_werk#_b7ba1fbb-53aa-4f36-bbfd-5c6a3db9e217"
+  ],
+  "inkovwsch": [
+   "inkomsten_uit_overig_werk#_226228c5-5c4a-4e30-808a-d5a0f2c6a15b"
+  ],
+  "inkovwschomsch": [
+   "inkomsten_uit_overig_werk#_b7ba1fbb-53aa-4f36-bbfd-5c6a3db9e217"
+  ],
+  "inkovwstak": [
+   "inkomsten_uit_overig_werk#_c28838c8-e06c-4ffd-9387-203e8b7d0d50"
+  ],
+  "inkvarwerk": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_cad24131-0896-43c4-a7e4-946b2cc0e751"
+  ],
+  "inkvarpens": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_b48ef538-9500-4b35-82d9-589145242ecd"
+  ],
+  "inkvarovw": [
+   "inkomsten_uit_overig_werk#_377a2805-c1c8-4b34-b9f8-b91b34ffa589"
+  ],
+  "inkvartbs": [
+   "beschikbaar_stellen_van_bezittingen#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "inkvaralim": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_163b0c93-de45-4aec-9939-e86443b32c13"
+  ],
+  "inkvartbv": [
+   "teruggekregen_bedragen_die_u_eerder#_e88a49bd-39dd-41d3-8905-0a4b227ab7ca"
+  ],
+  "inkpensaanw": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_b48ef538-9500-4b35-82d9-589145242ecd"
+  ],
+  "inkpenssoort": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_b48ef538-9500-4b35-82d9-589145242ecd"
+  ],
+  "inkpenspensafk": [
+   "revisierente#_288d872d-3971-4b13-adce-397a59e01b8e"
+  ],
+  "inkpenspensvrg": [
+   "revisierente#_1ac6e383-d6bb-486b-a2f5-bec1d2efadb4"
+  ],
+  "inkpenspensbelast": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_94452f4a-d569-4cb4-90ec-cb1c4663e52f"
+  ],
+  "inkpenspensink": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_36b11fac-95d9-4c5b-a898-dd78a293f153"
+  ],
+  "inkpenslijfafk": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_f8365035-3be8-428b-bafa-004a62e0f5f9"
+  ],
+  "inkpenslijfafk1992a": [
+   "revisierente#_1ac6e383-d6bb-486b-a2f5-bec1d2efadb4"
+  ],
+  "inkpenslijfafk1992b": [
+   "revisierente#_1ac6e383-d6bb-486b-a2f5-bec1d2efadb4"
+  ],
+  "inkpenslijfafk1992c": [
+   "revisierente#_1ac6e383-d6bb-486b-a2f5-bec1d2efadb4"
+  ],
+  "inkpenslijfafk1992d": [
+   "revisierente#_1ac6e383-d6bb-486b-a2f5-bec1d2efadb4"
+  ],
+  "inkpenslijfafk1992e": [
+   "revisierente#_1ac6e383-d6bb-486b-a2f5-bec1d2efadb4"
+  ],
+  "inkpenslijfafk1992f": [
+   "revisierente#_1ac6e383-d6bb-486b-a2f5-bec1d2efadb4"
+  ],
+  "inkpenslijfvrg": [
+   "revisierente#_0e060a89-9863-4fff-be9c-e9937900a54b"
+  ],
+  "inkpenslijfarbongesch": [
+   "revisierente#_ea4f738e-e129-4d4c-bc0d-23748c6425c0"
+  ],
+  "inkpenslijfbelast": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_94452f4a-d569-4cb4-90ec-cb1c4663e52f"
+  ],
+  "inkpenslijfink": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_1916c58a-bf6e-432c-abf5-37dad73b7486"
+  ],
+  "inkpensuitkzwcontr": [
+   "heffingskortingen#_04d7dc3f-741c-475a-99ab-e56e6bad7820"
+  ],
+  "inkpensuitkzwww": [
+   "heffingskortingen#_04d7dc3f-741c-475a-99ab-e56e6bad7820"
+  ],
+  "inkpensuitkzwwwtijdeind": [
+   "heffingskortingen#_04d7dc3f-741c-475a-99ab-e56e6bad7820"
+  ],
+  "inkpensuitkbelast": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_94452f4a-d569-4cb4-90ec-cb1c4663e52f"
+  ],
+  "inkpenspuitkink": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_36b11fac-95d9-4c5b-a898-dd78a293f153"
+  ],
+  "inkpensuitkzwwwtijd": [
+   "heffingskortingen#_04d7dc3f-741c-475a-99ab-e56e6bad7820"
+  ],
+  "inkpensarbbelast": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_94452f4a-d569-4cb4-90ec-cb1c4663e52f"
+  ],
+  "inkpensarbink": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_36b11fac-95d9-4c5b-a898-dd78a293f153"
+  ],
+  "inkpensovpuoms": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_35d5186b-a381-4b8e-9467-e42a05028c73"
+  ],
+  "inkpensovpuovew": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_d683475a-48d3-42a6-a322-abdb495a59b4"
+  ],
+  "inkpensovpuink": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_35d5186b-a381-4b8e-9467-e42a05028c73"
+  ],
+  "inkpenseuorg": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_e58436aa-2627-4f27-a273-2857366d37aa"
+  ],
+  "inkpenseuvp": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_e58436aa-2627-4f27-a273-2857366d37aa"
+  ],
+  "inkpensintorgvrijgeu": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_e58436aa-2627-4f27-a273-2857366d37aa"
+  ],
+  "inkpensintorgaowanw": [
+   "premie_volksverzekeringen#_736208b5-9140-4bcd-ae85-8e7f214a6234"
+  ],
+  "inkpensintorgwlzzvw": [
+   "premie_volksverzekeringen#_736208b5-9140-4bcd-ae85-8e7f214a6234"
+  ],
+  "pensioenenenandereuitkeringeninvoer_inkpenswajongkop": [
+   "heffingskortingen#_2f4bf43a-18ae-49a7-a45d-a50a98669c88"
+  ],
+  "inkpenswajong": [
+   "heffingskortingen#_2f4bf43a-18ae-49a7-a45d-a50a98669c88"
+  ],
+  "pensioenenenandereuitkeringeninvoer_inkpensaowkop": [
+   "heffingskortingen#_d630a46c-1ba7-4d02-bb0e-26f355a6bc55"
+  ],
+  "inkpensallaow": [
+   "heffingskortingen#_d630a46c-1ba7-4d02-bb0e-26f355a6bc55"
+  ],
+  "inkpensallgeenaow": [
+   "heffingskortingen#_d630a46c-1ba7-4d02-bb0e-26f355a6bc55"
+  ],
+  "wwvopbwijz_label": [
+   "winst_en_verliesrekening_en_balans#_3bbba225-0344-4cb7-84b3-d7be8caf4e57"
+  ],
+  "wwvopbtot": [
+   "te_verrekenen_belasting#_ce608c18-098e-4ccf-92bc-e64d15f6ff4d"
+  ],
+  "wwvpersarb_label": [
+   "ondernemersaftrek_en_investeringsaftrek#_95b2595c-fc38-4e5e-be3d-9a769c96ed7b"
+  ],
+  "wwvafschpan": [
+   "winst_en_verliesrekening_en_balans#_1d5f3dd6-6a68-4bc3-b849-cefa371969df"
+  ],
+  "wwvafschgood_label": [
+   "winst_en_verliesrekening_en_balans#_3cee50fb-b995-4277-ab30-bda752bdda3b"
+  ],
+  "wwvafschovrimm_label": [
+   "winst_en_verliesrekening_en_balans#_7d21eb1f-3786-4bd0-96a5-791d9d7c0559"
+  ],
+  "wwvafschgeb_label": [
+   "winst_en_verliesrekening_en_balans#_9976c941-8a34-452a-a25c-82f40117f80d"
+  ],
+  "wwvafschmach_label": [
+   "winst_en_verliesrekening_en_balans#_1d5f3dd6-6a68-4bc3-b849-cefa371969df"
+  ],
+  "wwvafschovrmat_label": [
+   "winst_en_verliesrekening_en_balans#_1d5f3dd6-6a68-4bc3-b849-cefa371969df"
+  ],
+  "wwvafschgebbodemeig_label": [
+   "winst_en_verliesrekening_en_balans#_9976c941-8a34-452a-a25c-82f40117f80d"
+  ],
+  "wwvafschgebbodembes_label": [
+   "winst_en_verliesrekening_en_balans#_9976c941-8a34-452a-a25c-82f40117f80d"
+  ],
+  "wwvafschgebgeenwill_label": [
+   "winst_en_verliesrekening_en_balans#_58c5226f-7a49-4ca0-8345-1ce57ae880ec"
+  ],
+  "wwvafschgebgeenbedr_label": [
+   "winst_en_verliesrekening_en_balans#_9976c941-8a34-452a-a25c-82f40117f80d"
+  ],
+  "wwvwrdov_label": [
+   "winst_en_verliesrekening_en_balans#_6a05d59c-bc86-4b45-8a22-f8b2c17e4e8c"
+  ],
+  "wwvovrpan": [
+   "winst_en_verliesrekening_en_balans#_ad0df70a-992f-421c-937a-2874c68b76d3",
+   "winst_en_verliesrekening_en_balans#_54e77729-eed8-4622-9538-1be237fd459c"
+  ],
+  "wwvovrhuis_label": [
+   "winst_en_verliesrekening_en_balans#_b8f33d0d-1d13-4069-9859-ad38c2ab211d"
+  ],
+  "wwvovrand_label": [
+   "winst_en_verliesrekening_en_balans#_ad0df70a-992f-421c-937a-2874c68b76d3",
+   "winst_en_verliesrekening_en_balans#_d4fadf13-5814-4d4a-8fdb-285b7accdddc"
+  ],
+  "wwvfindiv_label": [
+   "te_verrekenen_belasting#_5644af97-ff05-4f28-8ea1-18cd61dbb899"
+  ],
+  "wwvfinkw_label": [
+   "winst_uit_onderneming#_bbece183-8549-40d7-9a34-aa91303f8a77"
+  ],
+  "wwvfindivbel": [
+   "te_verrekenen_belasting#_5644af97-ff05-4f28-8ea1-18cd61dbb899"
+  ],
+  "wwvfindivingdiv": [
+   "te_verrekenen_belasting#_5644af97-ff05-4f28-8ea1-18cd61dbb899"
+  ],
+  "wwvbgewoppos_label": [
+   "winst_en_verliesrekening_en_balans#_ff410dce-f042-4a7a-926f-9020367f3503"
+  ],
+  "wwvbgewbwact_label": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wwvbgewovact_label": [
+   "winst_uit_onderneming#_93a9239f-aa4f-4cd9-9866-2e2c6112028e",
+   "winst_uit_onderneming#_0ac04625-6ba2-4cb4-b62e-9385cffd47ee"
+  ],
+  "wwvbgewaf_label": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wwvbgewopneg_label": [
+   "winst_en_verliesrekening_en_balans#_ff410dce-f042-4a7a-926f-9020367f3503"
+  ],
+  "wwvinvoer_wwvinvoer#_wwvbgewovactkop": [
+   "te_verrekenen_belasting#_7e7315fe-9e3b-43b7-a0bc-77071dde1968"
+  ],
+  "wwvbgewovactprijs": [
+   "te_verrekenen_belasting#_7e7315fe-9e3b-43b7-a0bc-77071dde1968"
+  ],
+  "wwvbgewovactbel": [
+   "te_verrekenen_belasting#_7e7315fe-9e3b-43b7-a0bc-77071dde1968"
+  ],
+  "wwvbgewovactbdrgaang": [
+   "te_verrekenen_belasting#_7e7315fe-9e3b-43b7-a0bc-77071dde1968"
+  ],
+  "wwvbgewovactbdrgpart": [
+   "te_verrekenen_belasting#_7e7315fe-9e3b-43b7-a0bc-77071dde1968"
+  ],
+  "partneralimentatiesinvoer_inkalimpan#_inkalimwongenkop": [
+   "eigen_woning_en_restschuld_vroegere#_d3491013-6ab6-4fee-ae1a-27cd348a3bf3"
+  ],
+  "inkalimwoongen": [
+   "eigen_woning_en_restschuld_vroegere#_d3491013-6ab6-4fee-ae1a-27cd348a3bf3"
+  ],
+  "inkalimwoongenhuur": [
+   "eigen_woning_en_restschuld_vroegere#_d3491013-6ab6-4fee-ae1a-27cd348a3bf3"
+  ],
+  "inkalimwoongenhelehuur": [
+   "eigen_woning_en_restschuld_vroegere#_d3491013-6ab6-4fee-ae1a-27cd348a3bf3"
+  ],
+  "inkalimwoongenwoz": [
+   "eigen_woning_en_restschuld_vroegere#_3d78a87e-bf56-475a-a58b-212d2f71fc88"
+  ],
+  "partneralimentatiesinvoer_inkalimpan#_inkalimrentekop": [
+   "eigen_woning_en_restschuld_vroegere#_d3491013-6ab6-4fee-ae1a-27cd348a3bf3"
+  ],
+  "inkalimrentevrg": [
+   "eigen_woning_en_restschuld_vroegere#_d3491013-6ab6-4fee-ae1a-27cd348a3bf3"
+  ],
+  "inkalimrente": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_163b0c93-de45-4aec-9939-e86443b32c13"
+  ],
+  "partneralimentatiesinvoer_inkalimpan#_inkaliminkkop": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_163b0c93-de45-4aec-9939-e86443b32c13"
+  ],
+  "inkaliminkvrg": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_163b0c93-de45-4aec-9939-e86443b32c13"
+  ],
+  "inkalimink": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_163b0c93-de45-4aec-9939-e86443b32c13"
+  ],
+  "partneralimentatiesinvoer_inkalimpan#_inkalimafkokop": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_ced201b1-b3ae-42af-9b9b-ed11e8997bf4"
+  ],
+  "inkalimafkovrg": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_ced201b1-b3ae-42af-9b9b-ed11e8997bf4"
+  ],
+  "inkalimafko": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_ced201b1-b3ae-42af-9b9b-ed11e8997bf4"
+  ],
+  "inktbsinkoms": [
+   "beschikbaar_stellen_van_bezittingen#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "inkomstentbsinvoer_inktbspan#_inktbsaftkop": [
+   "beschikbaar_stellen_van_bezittingen#_7cab4559-e285-4f78-88b2-ddd2cba678f3"
+  ],
+  "inktbsaftoms": [
+   "beschikbaar_stellen_van_bezittingen#_7cab4559-e285-4f78-88b2-ddd2cba678f3"
+  ],
+  "inkomstentbsinvoer_inktbspan#_inktbswrdkop": [
+   "inkomsten_uit_overig_werk#_b7ba1fbb-53aa-4f36-bbfd-5c6a3db9e217"
+  ],
+  "inktbswonr": [
+   "beschikbaar_stellen_van_bezittingen#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "inktbsonromsch": [
+   "inkomsten_uit_overig_werk#_b7ba1fbb-53aa-4f36-bbfd-5c6a3db9e217",
+   "inkomsten_uit_overig_werk#_d24a3e6e-a903-428d-966e-46e7c98d6d5c"
+  ],
+  "inktbszakomsch": [
+   "inkomsten_uit_overig_werk#_b7ba1fbb-53aa-4f36-bbfd-5c6a3db9e217"
+  ],
+  "inktbsschomsch": [
+   "inkomsten_uit_overig_werk#_b7ba1fbb-53aa-4f36-bbfd-5c6a3db9e217"
+  ],
+  "inktbsstp": [
+   "beschikbaar_stellen_van_bezittingen#_c5fa1e3a-3ea5-48a4-940f-6052673ee9c5"
+  ],
+  "wactimmvapan": [
+   "winst_en_verliesrekening_en_balans#_7d21eb1f-3786-4bd0-96a5-791d9d7c0559"
+  ],
+  "wactimmvagood": [
+   "winst_en_verliesrekening_en_balans#_3cee50fb-b995-4277-ab30-bda752bdda3b"
+  ],
+  "wactimmvaovr": [
+   "winst_en_verliesrekening_en_balans#_7d21eb1f-3786-4bd0-96a5-791d9d7c0559"
+  ],
+  "wactmatvapan": [
+   "winst_en_verliesrekening_en_balans#_6a05d59c-bc86-4b45-8a22-f8b2c17e4e8c"
+  ],
+  "wactmatvageb": [
+   "winst_en_verliesrekening_en_balans#_9976c941-8a34-452a-a25c-82f40117f80d"
+  ],
+  "wactmatvamach": [
+   "winst_en_verliesrekening_en_balans#_1d5f3dd6-6a68-4bc3-b849-cefa371969df"
+  ],
+  "wactmatvaovr": [
+   "winst_en_verliesrekening_en_balans#_6a05d59c-bc86-4b45-8a22-f8b2c17e4e8c"
+  ],
+  "activainvoer_activainvoer#_wactmatvaspeckop": [
+   "winst_en_verliesrekening_en_balans#_9976c941-8a34-452a-a25c-82f40117f80d"
+  ],
+  "wactmatvaspeceigen": [
+   "winst_en_verliesrekening_en_balans#_9976c941-8a34-452a-a25c-82f40117f80d"
+  ],
+  "wactmatvaspectbs": [
+   "winst_en_verliesrekening_en_balans#_9976c941-8a34-452a-a25c-82f40117f80d"
+  ],
+  "wactmatvaspecmil": [
+   "winst_en_verliesrekening_en_balans#_58c5226f-7a49-4ca0-8345-1ce57ae880ec"
+  ],
+  "wactmatvaspecgaf": [
+   "winst_en_verliesrekening_en_balans#_9976c941-8a34-452a-a25c-82f40117f80d"
+  ],
+  "wactmatvaspecterr": [
+   "winst_en_verliesrekening_en_balans#_9976c941-8a34-452a-a25c-82f40117f80d"
+  ],
+  "wactvoorpan": [
+   "winst_en_verliesrekening_en_balans#_e49c2350-67db-4e56-a98b-4eb5d0f5e0c2"
+  ],
+  "wactvoorvoor": [
+   "winst_en_verliesrekening_en_balans#_e49c2350-67db-4e56-a98b-4eb5d0f5e0c2"
+  ],
+  "wactvoorond": [
+   "winst_en_verliesrekening_en_balans#_3bbba225-0344-4cb7-84b3-d7be8caf4e57"
+  ],
+  "inktbvali": [
+   "teruggekregen_bedragen_die_u_eerder#_e88a49bd-39dd-41d3-8905-0a4b227ab7ca"
+  ],
+  "inktbvzorgk": [
+   "teruggekregen_bedragen_die_u_eerder#_e88a49bd-39dd-41d3-8905-0a4b227ab7ca"
+  ],
+  "inktbvstud": [
+   "teruggekregen_bedragen_die_u_eerder#_e88a49bd-39dd-41d3-8905-0a4b227ab7ca"
+  ],
+  "inktbvgift": [
+   "teruggekregen_bedragen_die_u_eerder#_e88a49bd-39dd-41d3-8905-0a4b227ab7ca"
+  ],
+  "inktbvaov": [
+   "uitgaven_voor_inkomensvoorzieningen#_1c6198c6-6d23-417e-b41e-0e9dfecd5513"
+  ],
+  "inktbvlijf": [
+   "uitgaven_voor_inkomensvoorzieningen#_1c6198c6-6d23-417e-b41e-0e9dfecd5513"
+  ],
+  "wpasvermegal": [
+   "winst_en_verliesrekening_en_balans#_152ca42c-59f6-46bd-a4a6-1ca7c9f6d481"
+  ],
+  "wpasvermher": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wpasvermoud": [
+   "winst_en_verliesrekening_en_balans#_980c189d-b3f7-43f7-94aa-655253796ad1"
+  ],
+  "passivainvoer_passivainvoer#_wpasvermspeckop": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wpasvermspecoms": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wpastrespan": [
+   "winst_en_verliesrekening_en_balans#_ff410dce-f042-4a7a-926f-9020367f3503"
+  ],
+  "wpastresres": [
+   "winst_en_verliesrekening_en_balans#_ff410dce-f042-4a7a-926f-9020367f3503"
+  ],
+  "wpasvoorzpan": [
+   "winst_en_verliesrekening_en_balans#_80cc2ded-9ae8-43e7-b01c-87ed963c71ca"
+  ],
+  "wpasvoorzgar": [
+   "winst_en_verliesrekening_en_balans#_52243acc-8495-4840-a42b-14ef6dbabc9b"
+  ],
+  "wpasvoorzovr": [
+   "winst_en_verliesrekening_en_balans#_aa16d72f-5a3b-48f8-b23c-646ce01d66bd"
+  ],
+  "passivainvoer_passivainvoer#_wpasvoorzgarspeckop": [
+   "winst_en_verliesrekening_en_balans#_52243acc-8495-4840-a42b-14ef6dbabc9b"
+  ],
+  "wpasvoorzgarspecoms": [
+   "winst_en_verliesrekening_en_balans#_52243acc-8495-4840-a42b-14ef6dbabc9b"
+  ],
+  "passivainvoer_passivainvoer#_wpasvoorzovrspeckop": [
+   "winst_en_verliesrekening_en_balans#_aa16d72f-5a3b-48f8-b23c-646ce01d66bd"
+  ],
+  "wpasvoorzovrspecoms": [
+   "winst_en_verliesrekening_en_balans#_aa16d72f-5a3b-48f8-b23c-646ce01d66bd"
+  ],
+  "onrvrg": [
+   "eigen_woning_en_restschuld_vroegere#_cf88c918-872c-4781-83bd-00e46b9db72f"
+  ],
+  "onrzaaktbs": [
+   "beschikbaar_stellen_van_bezittingen#_0fcbe524-0fb2-4583-a8e5-5556cb35a822",
+   "beschikbaar_stellen_van_bezittingen#_b891853e-91a5-4de6-a71c-22f42854ce7f"
+  ],
+  "onrzaakhfd": [
+   "eigen_woning_en_restschuld_vroegere#_cf88c918-872c-4781-83bd-00e46b9db72f"
+  ],
+  "onrzaakpereigdeel": [
+   "eigen_woning_en_restschuld_vroegere#_b8ad3c65-2acc-421a-8742-39483d7a826f"
+  ],
+  "onrzaakpersit": [
+   "eigen_woning_en_restschuld_vroegere#_cf88c918-872c-4781-83bd-00e46b9db72f"
+  ],
+  "onrzaakbijhfd": [
+   "eigen_woning_en_restschuld_vroegere#_21e8f24a-a04c-4961-9459-832dd1f8c36c"
+  ],
+  "onrzaakwoz": [
+   "eigen_woning_en_restschuld_vroegere#_3d78a87e-bf56-475a-a58b-212d2f71fc88",
+   "bezittingen_en_schulden_box_3_#_eb44f09e-90a3-4521-b50a-b08e01b6557a"
+  ],
+  "onrzaaktbsbdrg": [
+   "beschikbaar_stellen_van_bezittingen#_b891853e-91a5-4de6-a71c-22f42854ce7f"
+  ],
+  "onrzaakwev": [
+   "bezittingen_en_schulden_box_3_#_e8754d15-79bf-4e67-b670-429600afaa2d"
+  ],
+  "onrzaaktbswevdeel": [
+   "beschikbaar_stellen_van_bezittingen#_b891853e-91a5-4de6-a71c-22f42854ce7f"
+  ],
+  "onrzaakvroehfd": [
+   "eigen_woning_en_restschuld_vroegere#_f38dd144-8c95-4973-9c84-0d8844656d37"
+  ],
+  "onrzaaktekoop": [
+   "eigen_woning_en_restschuld_vroegere#_f38dd144-8c95-4973-9c84-0d8844656d37"
+  ],
+  "onrzaaktoehfd": [
+   "eigen_woning_en_restschuld_vroegere#_fe73ae70-e6ee-45b1-9675-0deb7ba4c911"
+  ],
+  "onrzaaktoehfd2": [
+   "eigen_woning_en_restschuld_vroegere#_fe73ae70-e6ee-45b1-9675-0deb7ba4c911",
+   "eigen_woning_en_restschuld_vroegere#_3b6c476d-4e3c-41b8-bdaf-556717fac732"
+  ],
+  "onrzaakverleeg": [
+   "eigen_woning_en_restschuld_vroegere#_341265f0-e05e-452c-859a-a64c758e024a"
+  ],
+  "onrzaakverdat": [
+   "eigen_woning_en_restschuld_vroegere#_341265f0-e05e-452c-859a-a64c758e024a"
+  ],
+  "onrzaakuitg": [
+   "eigen_woning_en_restschuld_vroegere#_ee39b5a7-e3d7-4d0e-a60e-f99e6ef12894"
+  ],
+  "onrzaakoudpart": [
+   "eigen_woning_en_restschuld_vroegere#_87c1a386-0e02-480c-a251-47dc869d509b"
+  ],
+  "onrzaakpereigdeelpart": [
+   "eigen_woning_en_restschuld_vroegere#_b8ad3c65-2acc-421a-8742-39483d7a826f"
+  ],
+  "onrzaakpersitpart": [
+   "eigen_woning_en_restschuld_vroegere#_cf88c918-872c-4781-83bd-00e46b9db72f"
+  ],
+  "onrzaakvroehfdpart": [
+   "eigen_woning_en_restschuld_vroegere#_f38dd144-8c95-4973-9c84-0d8844656d37"
+  ],
+  "onrzaaktekooppart": [
+   "eigen_woning_en_restschuld_vroegere#_f38dd144-8c95-4973-9c84-0d8844656d37"
+  ],
+  "onrzaaktoehfdpart": [
+   "eigen_woning_en_restschuld_vroegere#_fe73ae70-e6ee-45b1-9675-0deb7ba4c911",
+   "eigen_woning_en_restschuld_vroegere#_3b6c476d-4e3c-41b8-bdaf-556717fac732"
+  ],
+  "onrzaakverleegpart": [
+   "eigen_woning_en_restschuld_vroegere#_341265f0-e05e-452c-859a-a64c758e024a"
+  ],
+  "onrzaakverdatpart": [
+   "eigen_woning_en_restschuld_vroegere#_341265f0-e05e-452c-859a-a64c758e024a"
+  ],
+  "onrzaakuitgpart": [
+   "eigen_woning_en_restschuld_vroegere#_ee39b5a7-e3d7-4d0e-a60e-f99e6ef12894"
+  ],
+  "onrzaakoudpartpart": [
+   "eigen_woning_en_restschuld_vroegere#_87c1a386-0e02-480c-a251-47dc869d509b"
+  ],
+  "onrzaaktijdvh": [
+   "eigen_woning_en_restschuld_vroegere#_e380272a-f423-4d62-8c35-5b869bb82964"
+  ],
+  "onrzaaktijdvhwijze": [
+   "eigen_woning_en_restschuld_vroegere#_e380272a-f423-4d62-8c35-5b869bb82964"
+  ],
+  "woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst#_onrzaaktijvhopbrkop": [
+   "eigen_woning_en_restschuld_vroegere#_e380272a-f423-4d62-8c35-5b869bb82964"
+  ],
+  "onrzaaktijvhplatoms": [
+   "eigen_woning_en_restschuld_vroegere#_e380272a-f423-4d62-8c35-5b869bb82964"
+  ],
+  "woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst#_onrzaaktijdvhpartkop": [
+   "eigen_woning_en_restschuld_vroegere#_e380272a-f423-4d62-8c35-5b869bb82964"
+  ],
+  "onrzaaktijvhpartoms": [
+   "eigen_woning_en_restschuld_vroegere#_e380272a-f423-4d62-8c35-5b869bb82964"
+  ],
+  "onrzaaktijvhkst": [
+   "eigen_woning_en_restschuld_vroegere#_e380272a-f423-4d62-8c35-5b869bb82964"
+  ],
+  "woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst#_onrzaaktijvhkstkop": [
+   "eigen_woning_en_restschuld_vroegere#_e380272a-f423-4d62-8c35-5b869bb82964"
+  ],
+  "woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst#_onrzaakowrkop": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "onrzaakwrdeindwoz": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "onrzaakwrdeindwonwev": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "onrzaakwrdbeginwev": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "onrzaakwrdeindwev": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst#_onrzaakhuurpachtkop": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst#_onrzaakhuurkopbegin": [
+   "bezittingen_en_schulden_box_3_#_b452c963-6cef-4f7f-ab7d-d0cfe99d1dca"
+  ],
+  "onrzaakverhuurbegin": [
+   "bezittingen_en_schulden_box_3_#_b452c963-6cef-4f7f-ab7d-d0cfe99d1dca"
+  ],
+  "onrzaakhuurbesbegin": [
+   "bezittingen_en_schulden_box_3_#_b452c963-6cef-4f7f-ab7d-d0cfe99d1dca"
+  ],
+  "onrzaakhuurbeszelfbegin": [
+   "bezittingen_en_schulden_box_3_#_c710b90a-41d8-4516-891d-569cea781bb7"
+  ],
+  "onrzaakhuurbeszakbegin": [
+   "bezittingen_en_schulden_box_3_#_de720e0c-7977-4161-99ce-98a723872725"
+  ],
+  "onrzaakhuurbeslinbegin": [
+   "bezittingen_en_schulden_box_3_#_de720e0c-7977-4161-99ce-98a723872725"
+  ],
+  "onrzaakjrhuurbegin": [
+   "bezittingen_en_schulden_box_3_#_de720e0c-7977-4161-99ce-98a723872725"
+  ],
+  "woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst#_onrzaakpachtkopbegin": [
+   "bezittingen_en_schulden_box_3_#_b452c963-6cef-4f7f-ab7d-d0cfe99d1dca"
+  ],
+  "onrzaakpachtbegin": [
+   "bezittingen_en_schulden_box_3_#_b452c963-6cef-4f7f-ab7d-d0cfe99d1dca"
+  ],
+  "onrzaakpachtduurbegin": [
+   "bezittingen_en_schulden_box_3_#_b452c963-6cef-4f7f-ab7d-d0cfe99d1dca"
+  ],
+  "onrzaakpachtzakbegin": [
+   "bezittingen_en_schulden_box_3_#_de720e0c-7977-4161-99ce-98a723872725"
+  ],
+  "onrzaakpachtontvbegin": [
+   "bezittingen_en_schulden_box_3_#_de720e0c-7977-4161-99ce-98a723872725"
+  ],
+  "onrzaakerfsplitsbegin": [
+   "bezittingen_en_schulden_box_3_#_c710b90a-41d8-4516-891d-569cea781bb7"
+  ],
+  "woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst#_onrzaakhuurkopeind": [
+   "bezittingen_en_schulden_box_3_#_b452c963-6cef-4f7f-ab7d-d0cfe99d1dca"
+  ],
+  "onrzaakverhuureind": [
+   "bezittingen_en_schulden_box_3_#_b452c963-6cef-4f7f-ab7d-d0cfe99d1dca"
+  ],
+  "onrzaakhuurbeseind": [
+   "bezittingen_en_schulden_box_3_#_b452c963-6cef-4f7f-ab7d-d0cfe99d1dca"
+  ],
+  "onrzaakhuurbeszelfeind": [
+   "bezittingen_en_schulden_box_3_#_c710b90a-41d8-4516-891d-569cea781bb7"
+  ],
+  "onrzaakhuurbeszakeind": [
+   "bezittingen_en_schulden_box_3_#_de720e0c-7977-4161-99ce-98a723872725"
+  ],
+  "onrzaakhuurbeslineind": [
+   "bezittingen_en_schulden_box_3_#_de720e0c-7977-4161-99ce-98a723872725"
+  ],
+  "onrzaakjrhuureind": [
+   "bezittingen_en_schulden_box_3_#_de720e0c-7977-4161-99ce-98a723872725"
+  ],
+  "woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst#_onrzaakpachtkopeind": [
+   "bezittingen_en_schulden_box_3_#_b452c963-6cef-4f7f-ab7d-d0cfe99d1dca"
+  ],
+  "onrzaakpachteind": [
+   "bezittingen_en_schulden_box_3_#_b452c963-6cef-4f7f-ab7d-d0cfe99d1dca"
+  ],
+  "onrzaakpachtduureind": [
+   "bezittingen_en_schulden_box_3_#_b452c963-6cef-4f7f-ab7d-d0cfe99d1dca"
+  ],
+  "onrzaakpachtzakeind": [
+   "bezittingen_en_schulden_box_3_#_de720e0c-7977-4161-99ce-98a723872725"
+  ],
+  "onrzaakpachtontveind": [
+   "bezittingen_en_schulden_box_3_#_de720e0c-7977-4161-99ce-98a723872725"
+  ],
+  "onrzaakerfsplitseind": [
+   "bezittingen_en_schulden_box_3_#_c710b90a-41d8-4516-891d-569cea781bb7"
+  ],
+  "woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst#_onrzaakhuurerfkop": [
+   "eigen_woning_en_restschuld_vroegere#_7bb38c9c-ff52-4a98-95aa-db857deaf005"
+  ],
+  "onrzaakerfvrg": [
+   "eigen_woning_en_restschuld_vroegere#_7bb38c9c-ff52-4a98-95aa-db857deaf005"
+  ],
+  "onrzaakerfcan": [
+   "eigen_woning_en_restschuld_vroegere#_7bb38c9c-ff52-4a98-95aa-db857deaf005"
+  ],
+  "onrzaakerfbegin": [
+   "bezittingen_en_schulden_box_3_#_ab59267e-5208-46a8-beae-8f4c3d4fa1a8"
+  ],
+  "onrzaakerfeind": [
+   "bezittingen_en_schulden_box_3_#_ab59267e-5208-46a8-beae-8f4c3d4fa1a8"
+  ],
+  "woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst#_onrzaakhuurbeswevbeginkop": [
+   "bezittingen_en_schulden_box_3_#_6b06d3c9-9f21-405b-a78a-86362e1385c8"
+  ],
+  "onrzaakhuurbeswevbegin": [
+   "bezittingen_en_schulden_box_3_#_6b06d3c9-9f21-405b-a78a-86362e1385c8"
+  ],
+  "onrzaakhuurbeswevbdrgbegin": [
+   "bezittingen_en_schulden_box_3_#_6b06d3c9-9f21-405b-a78a-86362e1385c8"
+  ],
+  "woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst#_onrzaakhuurbesweveindkop": [
+   "bezittingen_en_schulden_box_3_#_6b06d3c9-9f21-405b-a78a-86362e1385c8"
+  ],
+  "onrzaakhuurbesweveind": [
+   "bezittingen_en_schulden_box_3_#_6b06d3c9-9f21-405b-a78a-86362e1385c8"
+  ],
+  "onrzaakhuurbeswevbdrgeind": [
+   "bezittingen_en_schulden_box_3_#_6b06d3c9-9f21-405b-a78a-86362e1385c8"
+  ],
+  "bnblabaandnaam": [
+   "aanmerkelijk_belang#_39bc6121-8a80-4433-8c1d-0ab151932ff3"
+  ],
+  "bnblabreg": [
+   "aanmerkelijk_belang#_bf511706-f2e3-41b8-ac84-efb711bd6a88"
+  ],
+  "bnblabaft": [
+   "aanmerkelijk_belang#_386f2be6-f828-4729-a5fe-9b036668c34d"
+  ],
+  "bnblabdivbel": [
+   "te_verrekenen_belasting#_5644af97-ff05-4f28-8ea1-18cd61dbb899"
+  ],
+  "bnblabbuitbel": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "bnblabactstpv": [
+   "aanmerkelijk_belang#_931460a4-1c7a-4312-8837-7c67ed1d4c13"
+  ],
+  "bnblabactstpa": [
+   "aanmerkelijk_belang#_b8e1bd8d-60d0-4170-893a-3ae02ad0da57"
+  ],
+  "bnblabopbv": [
+   "aanmerkelijk_belang#_8bdcb108-6319-46ea-8069-67c17427132a"
+  ],
+  "bnblabvpbv": [
+   "aanmerkelijk_belang#_aa928a81-feea-4b0b-8efd-bdb8e187610c"
+  ],
+  "bnblabdivbijverk": [
+   "te_verrekenen_belasting#_5644af97-ff05-4f28-8ea1-18cd61dbb899"
+  ],
+  "aanmerkelijkbelangeninvoer_bnblabvenpan#_bnblabexclenkop": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "bnblabexclenschuldaang": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "bnblabexclenschuldpart": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "bnblabexclenschuldewsradio": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "bnblabexclenschuldews": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "bnblabexclenverbperstabellijst": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "aanmerkelijkbelangeninvoer_bnblabexclenkop2": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "bnblabexclenaangpartschuld": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "bnblabexclenverbpersschuld": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "bnblabexclenfictdivradio": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "bnblabexclenfictdiv": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "bnblabexclenbegpartditjr": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "bnblabexclenbegpartditjrbdrg": [
+   "aanmerkelijk_belang#cbd432a3-300d-4bb8-a291-a0caf993ed57"
+  ],
+  "wstakvrg": [
+   "winst_uit_onderneming#_e23717e9-80b3-46c3-8feb-25481ad46e48"
+  ],
+  "wstakonr": [
+   "winst_uit_onderneming#_e23717e9-80b3-46c3-8feb-25481ad46e48"
+  ],
+  "wstakimmact": [
+   "winst_uit_onderneming#_e23717e9-80b3-46c3-8feb-25481ad46e48"
+  ],
+  "wstakovact": [
+   "winst_uit_onderneming#_e23717e9-80b3-46c3-8feb-25481ad46e48"
+  ],
+  "wstakvrijfor": [
+   "winst_en_verliesrekening_en_balans#_bff2e303-1687-4f2a-afbb-d4708f9b8107"
+  ],
+  "wstakvrijovres": [
+   "winst_uit_onderneming#_89235674-7c22-478e-a77a-a0158e2d21d3"
+  ],
+  "wstakdesbij": [
+   "ondernemersaftrek_en_investeringsaftrek#_4733b403-6878-4866-a342-5715f977c467"
+  ],
+  "bnblvarbnk": [
+   "bezittingen_en_schulden_box_3_#_b0024b91-9bfb-4173-b06b-eb4e3554a692"
+  ],
+  "bnblvarbnkgroen": [
+   "bezittingen_en_schulden_box_3_#_600ed136-0b0b-4f2b-bba4-62c4a108e005"
+  ],
+  "bnblvarab": [
+   "aanmerkelijk_belang#_39bc6121-8a80-4433-8c1d-0ab151932ff3"
+  ],
+  "bnblvarbeleg": [
+   "bezittingen_en_schulden_box_3_#_4578229e-a598-4d51-ad3e-1af59babf332"
+  ],
+  "bnblvarbeleggroen": [
+   "bezittingen_en_schulden_box_3_#_600ed136-0b0b-4f2b-bba4-62c4a108e005"
+  ],
+  "bnblvarkap": [
+   "bezittingen_en_schulden_box_3_#_30d2a9db-39e1-4d38-9b9d-82e4ae5da2ad"
+  ],
+  "bnblvardepot": [
+   "eigen_woning_en_restschuld_vroegere#_28736ddb-e193-4d95-8c83-1f9324262eaa"
+  ],
+  "bnblvarcont": [
+   "bezittingen_en_schulden_box_3_#_a1be1673-0fb4-49f4-b2b3-b315e4ff39fa"
+  ],
+  "bnblvarvord": [
+   "bezittingen_en_schulden_box_3_#_eeef30a5-bc19-46a4-bb5e-c5cea3d2c11d"
+  ],
+  "bnblvarrecht": [
+   "bezittingen_en_schulden_box_3_#_f202f576-c877-4fbe-9988-5a91bd220be6"
+  ],
+  "bnblvarprdepot": [
+   "bezittingen_en_schulden_box_3_#_ad2fef70-157a-461d-b854-6715366473fa"
+  ],
+  "bnblvarovbez": [
+   "bezittingen_en_schulden_box_3_#_57236ad0-034f-4858-b43c-671a958e3a49"
+  ],
+  "bnblvarmeer": [
+   "bezittingen_en_schulden_box_3_#_6723119c-68cc-4bc1-91c1-af2dc99a70d0"
+  ],
+  "bnblvardiv": [
+   "te_verrekenen_belasting#_5644af97-ff05-4f28-8ea1-18cd61dbb899"
+  ],
+  "wkiaoms": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wkiaherinvgek": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wkiaherinv": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wkiaverwgek": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wkiaverw": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wkianalatensgek": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wkianalatens": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wkiaherinvpartgek": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wkiaherinvpart": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wkiaverwpartgek": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wkiaverwpart": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wkianalatenspartgek": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wkianalatenspart": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "winstkapitaalaandeelinvoer_wsamenkapaandkop": [
+   "winst_en_verliesrekening_en_balans#_9a86748f-87f8-466a-abcb-0b2600322087"
+  ],
+  "bnblbankrktwrde": [
+   "bezittingen_en_schulden_box_3_#_1bb19809-6f80-4488-8e64-7880ac19d079",
+   "bezittingen_en_schulden_box_3_#_a48b9b10-3518-4626-98f1-f6f35f6f7ca2"
+  ],
+  "bnblbankrktgroen": [
+   "bezittingen_en_schulden_box_3_#_600ed136-0b0b-4f2b-bba4-62c4a108e005"
+  ],
+  "bnblbankrktbron": [
+   "te_verrekenen_belasting#_fe33532f-1d1a-452c-9611-fc79cd4df6e6"
+  ],
+  "bnblbankrktrente": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "wontonrhuur": [
+   "winst_uit_onderneming#_b8a7b5a4-2033-4600-a307-e034827a1242"
+  ],
+  "wontonrres": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wagrnorm": [
+   "winst_uit_onderneming#_a8795a3a-2e6e-4291-b572-e98f5a037632"
+  ],
+  "wagrafwtoel": [
+   "winst_uit_onderneming#_e11c7219-8cee-4deb-9b97-acd80b260d9a"
+  ],
+  "wwillafoms": [
+   "winst_en_verliesrekening_en_balans#_37e0871a-781e-45fa-a8cd-157031185d50"
+  ],
+  "wpontwon": [
+   "winst_uit_onderneming#_93a9239f-aa4f-4cd9-9866-2e2c6112028e"
+  ],
+  "priveonttrekkingenenstortingeninvoer_priveonttrekkingenenstortingeninvoer#_priveontwoninginvoerlijst#_wpontwonblok_blokpanel": [
+   "winst_uit_onderneming#_93a9239f-aa4f-4cd9-9866-2e2c6112028e"
+  ],
+  "wpontwonwoz": [
+   "winst_uit_onderneming#_2e5bfe46-d9f1-4562-a108-9aeb17405844"
+  ],
+  "wpontwonwwd": [
+   "winst_uit_onderneming#_2e5bfe46-d9f1-4562-a108-9aeb17405844"
+  ],
+  "wpontwonspgeraang": [
+   "winst_uit_onderneming#_93a9239f-aa4f-4cd9-9866-2e2c6112028e"
+  ],
+  "wpontwonspgerpart": [
+   "winst_uit_onderneming#_93a9239f-aa4f-4cd9-9866-2e2c6112028e"
+  ],
+  "wpontwontot": [
+   "winst_uit_onderneming#_f1b3a796-6cd5-4bbc-9497-79e3717d54db"
+  ],
+  "wpontauttitel": [
+   "winst_uit_onderneming#_0ac04625-6ba2-4cb4-b62e-9385cffd47ee"
+  ],
+  "wpontautmeer1": [
+   "winst_uit_onderneming#_c7d48293-612f-4828-8a58-65c4b670ddde"
+  ],
+  "wpontautsamen500meer": [
+   "winst_uit_onderneming#_cecaddda-f309-4786-ad8e-116213a6d8c6"
+  ],
+  "priveonttrekkingenenstortingeninvoer_priveonttrekkingenenstortingeninvoer#_priveontautoinvoerlijst#_wpontautblok": [
+   "winst_uit_onderneming#_458bd071-5c57-44d1-9eca-19b19cfd01c0"
+  ],
+  "wpontautvervgoed": [
+   "winst_uit_onderneming#_36a997c4-17fe-45d1-ac0a-fadfc1fa502b"
+  ],
+  "wpontautzakgebr": [
+   "winst_uit_onderneming#_b26eaef6-636a-41e8-8b11-998505447a75"
+  ],
+  "wpontautbouw": [
+   "winst_uit_onderneming#_59e5b988-ece7-4802-99d1-4ae40b17d53a"
+  ],
+  "wpontautbijzaang": [
+   "winst_uit_onderneming#_458bd071-5c57-44d1-9eca-19b19cfd01c0",
+   "winst_uit_onderneming#_59e5b988-ece7-4802-99d1-4ae40b17d53a"
+  ],
+  "wpontautbijzpart": [
+   "winst_uit_onderneming#_458bd071-5c57-44d1-9eca-19b19cfd01c0",
+   "winst_uit_onderneming#_59e5b988-ece7-4802-99d1-4ae40b17d53a"
+  ],
+  "wpontautosplitsvraag": [
+   "winst_uit_onderneming#_cfb15d00-1b6c-4295-9c2e-e31351308c03"
+  ],
+  "wpontautstandcata": [
+   "winst_uit_onderneming#_69dabf75-d480-4b9d-803d-dea5361dce8e"
+  ],
+  "wpontautstandper": [
+   "winst_uit_onderneming#_9f96b83b-7d58-4399-b28c-e0d4bddfd506"
+  ],
+  "wpontaut500meer": [
+   "winst_uit_onderneming#_cecaddda-f309-4786-ad8e-116213a6d8c6"
+  ],
+  "wpontautrit": [
+   "winst_uit_onderneming#_cecaddda-f309-4786-ad8e-116213a6d8c6",
+   "winst_uit_onderneming#_c1e3045e-5f55-44da-96c5-cb8cbd595a8b"
+  ],
+  "wpontauttoegel": [
+   "winst_uit_onderneming#_458bd071-5c57-44d1-9eca-19b19cfd01c0"
+  ],
+  "wpontauttenaamgest": [
+   "winst_uit_onderneming#_458bd071-5c57-44d1-9eca-19b19cfd01c0"
+  ],
+  "wpontautenergie": [
+   "winst_uit_onderneming#_458bd071-5c57-44d1-9eca-19b19cfd01c0"
+  ],
+  "wpontauttoegelbeginovergang": [
+   "winst_uit_onderneming#_cfb15d00-1b6c-4295-9c2e-e31351308c03"
+  ],
+  "wpontautnaambeginovergang": [
+   "winst_uit_onderneming#_cfb15d00-1b6c-4295-9c2e-e31351308c03"
+  ],
+  "wpontautkosthoog": [
+   "winst_uit_onderneming#_458bd071-5c57-44d1-9eca-19b19cfd01c0"
+  ],
+  "wpontautkost": [
+   "winst_uit_onderneming#_458bd071-5c57-44d1-9eca-19b19cfd01c0"
+  ],
+  "wpontauttot": [
+   "winst_uit_onderneming#_0ac04625-6ba2-4cb4-b62e-9385cffd47ee"
+  ],
+  "priveonttrekkingenenstortingeninvoer_wpontstortkop": [
+   "winst_uit_onderneming#_38c21337-3978-40be-94ca-183615fcee33"
+  ],
+  "wpontonrstort": [
+   "winst_uit_onderneming#_38c21337-3978-40be-94ca-183615fcee33"
+  ],
+  "wpontstort": [
+   "winst_uit_onderneming#_38c21337-3978-40be-94ca-183615fcee33"
+  ],
+  "wpstortbdrg": [
+   "winst_uit_onderneming#_38c21337-3978-40be-94ca-183615fcee33"
+  ],
+  "bnblkapvpan": [
+   "bezittingen_en_schulden_box_3_#_30d2a9db-39e1-4d38-9b9d-82e4ae5da2ad"
+  ],
+  "bnblkapvew": [
+   "verzekeren_of_sparen_voor_de_aflossing#_dffac906-bf6d-4036-b3ef-98790eaeb7b2",
+   "verzekeren_of_sparen_voor_de_aflossing#_cba3d5dc-1ae8-404f-9612-6e602801c056"
+  ],
+  "bnblkapvaov": [
+   "bezittingen_en_schulden_box_3_#_c6ca5777-9d3c-4b1e-8450-a17d02d3ab8a"
+  ],
+  "bnblkapvuitv": [
+   "bezittingen_en_schulden_box_3_#_f2c84833-e118-4f8c-986d-0742d577ca63"
+  ],
+  "bnblkapvuitvverzbedr": [
+   "bezittingen_en_schulden_box_3_#_f2c84833-e118-4f8c-986d-0742d577ca63"
+  ],
+  "bnblkapvuitvvrij": [
+   "bezittingen_en_schulden_box_3_#_f2c84833-e118-4f8c-986d-0742d577ca63"
+  ],
+  "bnblkapvuitvbedr": [
+   "bezittingen_en_schulden_box_3_#_f2c84833-e118-4f8c-986d-0742d577ca63"
+  ],
+  "bnblkapvwaarde": [
+   "bezittingen_en_schulden_box_3_#_30d2a9db-39e1-4d38-9b9d-82e4ae5da2ad"
+  ],
+  "bnblkapv1999": [
+   "bezittingen_en_schulden_box_3_#_3d8de6bb-aa39-46a0-9ff1-95e707e9b865"
+  ],
+  "bnblkapv2001": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_6e680ee9-9fcd-4e82-87b9-fe43631ea777"
+  ],
+  "bnblkapv1999verh": [
+   "bezittingen_en_schulden_box_3_#_3d8de6bb-aa39-46a0-9ff1-95e707e9b865"
+  ],
+  "bnblkapv1999verl": [
+   "bezittingen_en_schulden_box_3_#_3d8de6bb-aa39-46a0-9ff1-95e707e9b865"
+  ],
+  "bnblkapvuitk": [
+   "verzekeren_of_sparen_voor_de_aflossing#_0d8b67d9-8dbe-458f-8c80-59f0b42b6b67"
+  ],
+  "bnblkapvbandb1": [
+   "verzekeren_of_sparen_voor_de_aflossing#_dffac906-bf6d-4036-b3ef-98790eaeb7b2"
+  ],
+  "bnblkapvbandb5": [
+   "verzekeren_of_sparen_voor_de_aflossing#_090d9e21-58f9-45b0-9ba0-8f77200f6749"
+  ],
+  "bnblkapvbedruitk": [
+   "verzekeren_of_sparen_voor_de_aflossing#_0d8b67d9-8dbe-458f-8c80-59f0b42b6b67"
+  ],
+  "bnblkapvwie": [
+   "verzekeren_of_sparen_voor_de_aflossing#_c5418c60-ba88-47a1-8556-64c71960ef8a"
+  ],
+  "bnblkapvdubvrijst": [
+   "verzekeren_of_sparen_voor_de_aflossing#_c5418c60-ba88-47a1-8556-64c71960ef8a"
+  ],
+  "bnblkapvoverl": [
+   "verzekeren_of_sparen_voor_de_aflossing#_e3b80f1f-a14e-47d2-9243-7d7179d00621"
+  ],
+  "bnblkapvews": [
+   "verzekeren_of_sparen_voor_de_aflossing#_0d8b67d9-8dbe-458f-8c80-59f0b42b6b67"
+  ],
+  "bnblkapvdeelews": [
+   "verzekeren_of_sparen_voor_de_aflossing#_0d8b67d9-8dbe-458f-8c80-59f0b42b6b67"
+  ],
+  "bnblkapv1992": [
+   "verzekeren_of_sparen_voor_de_aflossing#_13ce18e1-de30-4e4a-9fa2-83259ab139de"
+  ],
+  "bnblkapv1992verh": [
+   "verzekeren_of_sparen_voor_de_aflossing#_13ce18e1-de30-4e4a-9fa2-83259ab139de"
+  ],
+  "bnblkapv2001ew": [
+   "verzekeren_of_sparen_voor_de_aflossing#_bb5fa1d2-9514-4616-8e50-5386b229e95a"
+  ],
+  "bnblkapvprem": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_e2a5e074-7bc1-4c50-8f2c-01357e23d45c"
+  ],
+  "bnblkapveerder": [
+   "verzekeren_of_sparen_voor_de_aflossing#_0d8b67d9-8dbe-458f-8c80-59f0b42b6b67"
+  ],
+  "bnblkapvvrijstlalleaang": [
+   "verzekeren_of_sparen_voor_de_aflossing#_0d8b67d9-8dbe-458f-8c80-59f0b42b6b67"
+  ],
+  "bnblkapvvrijstlallepart": [
+   "verzekeren_of_sparen_voor_de_aflossing#_0d8b67d9-8dbe-458f-8c80-59f0b42b6b67"
+  ],
+  "bnblkapvvrijstoverlkew": [
+   "verzekeren_of_sparen_voor_de_aflossing#_0d8b67d9-8dbe-458f-8c80-59f0b42b6b67"
+  ],
+  "wmiaeiakeuze": [
+   "ondernemersaftrek_en_investeringsaftrek#_d07a9129-30d4-45de-8510-7df4bb7b5447",
+   "ondernemersaftrek_en_investeringsaftrek#_03948393-27a4-45e5-8ec1-fb83b4690aa2"
+  ],
+  "wmiaeiainvbedr": [
+   "ondernemersaftrek_en_investeringsaftrek#_d07a9129-30d4-45de-8510-7df4bb7b5447",
+   "ondernemersaftrek_en_investeringsaftrek#_03948393-27a4-45e5-8ec1-fb83b4690aa2"
+  ],
+  "wmiaeiaherinvgek": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wmiaeiaherinv": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wmiaeiaverwgek": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wmiaeiaverw": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wmiaeianalatensgek": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wmiaeianalatens": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wmiaeiaherinvpartgek": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wmiaeiaherinvpart": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wmiaeiaverwpartgek": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wmiaeiaverwpart": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wmiaeianalatenspartgek": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "wmiaeianalatenspart": [
+   "ondernemersaftrek_en_investeringsaftrek#_e094e8ea-e19c-405b-b3bf-304d24347f7a"
+  ],
+  "hypschuldrest": [
+   "eigen_woning_en_restschuld_vroegere#_a6d2cb9b-072b-4700-82ff-ea18287f9c70"
+  ],
+  "hypschuldrestdatum": [
+   "eigen_woning_en_restschuld_vroegere#_a6d2cb9b-072b-4700-82ff-ea18287f9c70"
+  ],
+  "hypschuldtoek": [
+   "eigen_woning_en_restschuld_vroegere#_020fb146-44f8-44f9-9f78-b0187bd3f684"
+  ],
+  "hypwon": [
+   "eigen_woning_en_restschuld_vroegere#_cf88c918-872c-4781-83bd-00e46b9db72f"
+  ],
+  "hypstartjaar": [
+   "eigen_woning_en_restschuld_vroegere#_7846414a-2577-493a-a38c-766edc31c75b"
+  ],
+  "hypovkhfd": [
+   "eigen_woning_en_restschuld_vroegere#_ef99f1b6-4d2a-486a-afde-ffed42cc9966"
+  ],
+  "hyprente": [
+   "eigen_woning_en_restschuld_vroegere#_78fe054c-8cba-4ac3-ac36-15637166f1cc"
+  ],
+  "hypgez": [
+   "eigen_woning_en_restschuld_vroegere#_ef99f1b6-4d2a-486a-afde-ffed42cc9966"
+  ],
+  "hypdlwrde0101": [
+   "eigen_woning_en_restschuld_vroegere#_ef99f1b6-4d2a-486a-afde-ffed42cc9966"
+  ],
+  "hypdlhfd": [
+   "eigen_woning_en_restschuld_vroegere#_ef99f1b6-4d2a-486a-afde-ffed42cc9966"
+  ],
+  "hypdlwrde3112": [
+   "eigen_woning_en_restschuld_vroegere#_ef99f1b6-4d2a-486a-afde-ffed42cc9966"
+  ],
+  "hypdlrente": [
+   "eigen_woning_en_restschuld_vroegere#_ef99f1b6-4d2a-486a-afde-ffed42cc9966"
+  ],
+  "hypdoel": [
+   "eigen_woning_en_restschuld_vroegere#_64a5c8f3-56a1-4e5c-b00f-66f583218418"
+  ],
+  "hypdoeloverw": [
+   "eigen_woning_met_overwaarde_verkocht#_cd0df195-5134-44d3-b251-458f64fb9bf9",
+   "eigen_woning_met_overwaarde_verkocht#_19e3ef84-aaaa-4419-b95e-7b04e599a60d"
+  ],
+  "hypdoelbijleen1": [
+   "eigen_woning_met_overwaarde_verkocht#_36a7bd59-a0f6-40c2-991e-1c0ea9e0fc4a"
+  ],
+  "hypdoelbijleen3": [
+   "eigen_woning_met_overwaarde_verkocht#_dc7f4b7e-d8c9-49b9-87f6-54d6d90823de"
+  ],
+  "hypdoelbijleen4": [
+   "eigen_woning_met_overwaarde_verkocht#_dc7f4b7e-d8c9-49b9-87f6-54d6d90823de"
+  ],
+  "hypdoelbijleen5": [
+   "eigen_woning_met_overwaarde_verkocht#_dc7f4b7e-d8c9-49b9-87f6-54d6d90823de"
+  ],
+  "hypdoeloverwheel": [
+   "eigen_woning_met_overwaarde_verkocht#_8bdd040d-a417-4f73-9288-5b5bece9b813"
+  ],
+  "hypaflsrt": [
+   "eigen_woning_en_restschuld_vroegere#_7846414a-2577-493a-a38c-766edc31c75b"
+  ],
+  "hypaflstart": [
+   "eigen_woning_en_restschuld_vroegere#_b6b17edb-d794-4c58-afeb-78475b5f876e"
+  ],
+  "hypaflbank": [
+   "eigen_woning_en_restschuld_vroegere#_e83d4eb4-0e30-45d6-ae03-29461938e442",
+   "eigen_woning_en_restschuld_vroegere#_f0326022-27ec-4e19-91a9-48b0711e9d6b"
+  ],
+  "hypaflsvn": [
+   "eigen_woning_en_restschuld_vroegere#_f0326022-27ec-4e19-91a9-48b0711e9d6b"
+  ],
+  "schuldeninvoer_schuldlijst#_hyprestkop": [
+   "eigen_woning_en_restschuld_vroegere#_a6d2cb9b-072b-4700-82ff-ea18287f9c70"
+  ],
+  "hyprestverk": [
+   "eigen_woning_en_restschuld_vroegere#_a6d2cb9b-072b-4700-82ff-ea18287f9c70"
+  ],
+  "hyprest": [
+   "eigen_woning_en_restschuld_vroegere#_a6d2cb9b-072b-4700-82ff-ea18287f9c70"
+  ],
+  "hyprestlen": [
+   "eigen_woning_en_restschuld_vroegere#_a6d2cb9b-072b-4700-82ff-ea18287f9c70"
+  ],
+  "hyprestheel": [
+   "eigen_woning_en_restschuld_vroegere#_a6d2cb9b-072b-4700-82ff-ea18287f9c70"
+  ],
+  "schuldeninvoer_schuldlijst#_hypspeckop": [
+   "eigen_woning_en_restschuld_vroegere#_e83d4eb4-0e30-45d6-ae03-29461938e442"
+  ],
+  "schuldeninvoer_schuldlijst#_hypspecverstrkop": [
+   "eigen_woning_en_restschuld_vroegere#_e83d4eb4-0e30-45d6-ae03-29461938e442"
+  ],
+  "hypspecnat": [
+   "eigen_woning_en_restschuld_vroegere#_e83d4eb4-0e30-45d6-ae03-29461938e442"
+  ],
+  "hypspecaflwijze": [
+   "eigen_woning_en_restschuld_vroegere#_7846414a-2577-493a-a38c-766edc31c75b"
+  ],
+  "hypowrsoort": [
+   "bezittingen_en_schulden_box_3_#_67e542a4-c08c-438b-b37b-b1ae2ce00986"
+  ],
+  "hypowrrente": [
+   "eigen_woning_en_restschuld_vroegere#_78fe054c-8cba-4ac3-ac36-15637166f1cc"
+  ],
+  "schuldeninvoer_hypdoelfinkop": [
+   "eigen_woning_en_restschuld_vroegere#_020fb146-44f8-44f9-9f78-b0187bd3f684"
+  ],
+  "hypdoelfinkos": [
+   "eigen_woning_en_restschuld_vroegere#_020fb146-44f8-44f9-9f78-b0187bd3f684"
+  ],
+  "hypdoelfinkostax": [
+   "eigen_woning_en_restschuld_vroegere#_020fb146-44f8-44f9-9f78-b0187bd3f684"
+  ],
+  "hypdoelfinkosnot": [
+   "eigen_woning_en_restschuld_vroegere#_020fb146-44f8-44f9-9f78-b0187bd3f684"
+  ],
+  "hypdoelfinkosnhg": [
+   "eigen_woning_en_restschuld_vroegere#_020fb146-44f8-44f9-9f78-b0187bd3f684"
+  ],
+  "hypdoelfinkosbem": [
+   "eigen_woning_en_restschuld_vroegere#_020fb146-44f8-44f9-9f78-b0187bd3f684"
+  ],
+  "hypdoelfinkosand": [
+   "eigen_woning_en_restschuld_vroegere#_020fb146-44f8-44f9-9f78-b0187bd3f684"
+  ],
+  "hypondverb": [
+   "eigen_woning_en_restschuld_vroegere#_ca391ece-b1ca-426e-85cf-235e6257dba9"
+  ],
+  "hypondverbbdrg": [
+   "eigen_woning_en_restschuld_vroegere#_ca391ece-b1ca-426e-85cf-235e6257dba9"
+  ],
+  "hypbijzsitjr2": [
+   "eigen_woning_en_restschuld_vroegere#_ba14836b-ddda-4e70-a44e-0c73b0ea771c"
+  ],
+  "hypbijzsitjr2wrd": [
+   "eigen_woning_en_restschuld_vroegere#_ba14836b-ddda-4e70-a44e-0c73b0ea771c"
+  ],
+  "hypbijzsitjr1": [
+   "eigen_woning_en_restschuld_vroegere#_ba14836b-ddda-4e70-a44e-0c73b0ea771c"
+  ],
+  "hypbijzsitjr1wrd": [
+   "eigen_woning_en_restschuld_vroegere#_ba14836b-ddda-4e70-a44e-0c73b0ea771c"
+  ],
+  "wagrwrdagrsub_label": [
+   "winst_uit_onderneming#_a59834b5-e185-414b-90c1-f3d16bf77e3d"
+  ],
+  "wagrwrdafschprod_label": [
+   "winst_uit_onderneming#_e11c7219-8cee-4deb-9b97-acd80b260d9a"
+  ],
+  "wagrwrdprod": [
+   "winst_uit_onderneming#_e11c7219-8cee-4deb-9b97-acd80b260d9a"
+  ],
+  "wagrwrdagrdier": [
+   "winst_uit_onderneming#_e11c7219-8cee-4deb-9b97-acd80b260d9a"
+  ],
+  "wagrwrdagrplant": [
+   "winst_uit_onderneming#_e11c7219-8cee-4deb-9b97-acd80b260d9a"
+  ],
+  "wagrwrdagrovr": [
+   "winst_uit_onderneming#_e11c7219-8cee-4deb-9b97-acd80b260d9a"
+  ],
+  "wagrwrdvoordier": [
+   "winst_uit_onderneming#_e11c7219-8cee-4deb-9b97-acd80b260d9a"
+  ],
+  "wagrwrdvoorbloem": [
+   "winst_uit_onderneming#_e11c7219-8cee-4deb-9b97-acd80b260d9a"
+  ],
+  "wagrwrdvoorcham": [
+   "winst_uit_onderneming#_e11c7219-8cee-4deb-9b97-acd80b260d9a"
+  ],
+  "wagrwrdvoorveld": [
+   "winst_uit_onderneming#_f915a4cc-7385-4588-9749-02ae1343c31e"
+  ],
+  "wagrwrdvoorovr": [
+   "winst_uit_onderneming#_e11c7219-8cee-4deb-9b97-acd80b260d9a"
+  ],
+  "wnafkostboe": [
+   "winst_en_verliesrekening_en_balans#_d4fadf13-5814-4d4a-8fdb-285b7accdddc"
+  ],
+  "wnafkostovr": [
+   "winst_en_verliesrekening_en_balans#_d4fadf13-5814-4d4a-8fdb-285b7accdddc",
+   "winst_en_verliesrekening_en_balans#_5b4284c9-5f8d-4d13-801e-2e2818ca6fc7"
+  ],
+  "wnafkostovrged": [
+   "winst_en_verliesrekening_en_balans#_ad0df70a-992f-421c-937a-2874c68b76d3",
+   "winst_en_verliesrekening_en_balans#_54e77729-eed8-4622-9538-1be237fd459c"
+  ],
+  "wzeeverr": [
+   "winst_uit_onderneming#_99f1375f-4289-43e4-8913-d9ad187d27e2"
+  ],
+  "wzeenetto": [
+   "winst_uit_onderneming#_c9dbcfdd-a934-45d0-a8b0-fa0d9a89c238"
+  ],
+  "wzeevlag": [
+   "winst_uit_onderneming#_c9dbcfdd-a934-45d0-a8b0-fa0d9a89c238"
+  ],
+  "wzeevlagton": [
+   "winst_uit_onderneming#_c9dbcfdd-a934-45d0-a8b0-fa0d9a89c238"
+  ],
+  "wzeevlag5": [
+   "winst_uit_onderneming#_c9dbcfdd-a934-45d0-a8b0-fa0d9a89c238"
+  ],
+  "wzeeelimaang": [
+   "winst_uit_onderneming#_c9dbcfdd-a934-45d0-a8b0-fa0d9a89c238"
+  ],
+  "wzeeelimpart": [
+   "winst_uit_onderneming#_c9dbcfdd-a934-45d0-a8b0-fa0d9a89c238"
+  ],
+  "wvrijwbbos": [
+   "winst_uit_onderneming#_273b3d67-ff91-4584-b60f-d5caa0384a30",
+   "winst_uit_onderneming#_0cfb949c-728e-49c5-90ee-c433b6fa513b"
+  ],
+  "wwvrijwbkw": [
+   "winst_uit_onderneming#_bbece183-8549-40d7-9a34-aa91303f8a77"
+  ],
+  "wvrijwbov": [
+   "winst_uit_onderneming#_fbc598d5-94d9-4d56-b162-f29aa27dd44b"
+  ],
+  "bnblbelgrktgroen": [
+   "bezittingen_en_schulden_box_3_#_600ed136-0b0b-4f2b-bba4-62c4a108e005"
+  ],
+  "bnblbelgrktwrde": [
+   "bezittingen_en_schulden_box_3_#_06109a8d-b96a-4679-a112-d0e786fabd60"
+  ],
+  "bnblbelgrktwrde3112": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bnblbelgaankoop": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bnblbelgverkoop": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bnblbelgdividend": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bnblbelgrktbuitbel": [
+   "te_verrekenen_belasting#_5644af97-ff05-4f28-8ea1-18cd61dbb899"
+  ],
+  "bnblbelgrktbron": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "bnblbelgrktregelland": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "aftvarlijf": [
+   "uitgaven_voor_inkomensvoorzieningen#_c3cf5d79-93ff-497e-9e1f-fa98f88a35d6"
+  ],
+  "aftvaruitgikv": [
+   "uitgaven_voor_inkomensvoorzieningen#_bbd4ac78-5275-4b11-bcc5-5f54b68af0c5"
+  ],
+  "aftvarzorg": [
+   "aftrek_specifieke_zorgkosten#_fc81f408-c428-4336-a98b-e7d995d7afdb"
+  ],
+  "aftvargift": [
+   "aftrek_giften#_24be2256-d3ef-4a9d-b4b0-fdf3daea8f59"
+  ],
+  "aftvarstud": [
+   "aftrek_studiekosten#_820492b4-409c-49f9-ab26-8c5989d18c62"
+  ],
+  "aftvaralim": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "aftvargeha": [
+   "aftrek_voor_tijdelijk_verblijf_thuis#_984388f2-9db2-4f8b-bb94-f41c78ee17cb"
+  ],
+  "aftvarrest": [
+   "belastingberekening#_5fb51d25-339c-4e4b-a81e-9bd260296a78"
+  ],
+  "wdestot": [
+   "ondernemersaftrek_en_investeringsaftrek#_cf42e706-1b9a-493d-b560-b92fc49425a3",
+   "ondernemersaftrek_en_investeringsaftrek#_1d24cdb1-24fb-4704-a397-251ecec6d600"
+  ],
+  "bnblcryptowrde0101": [
+   "bezittingen_en_schulden_box_3_#_711738ea-c979-487a-ae5b-118fd9b93ef1"
+  ],
+  "bnblcryptowrde3112": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bnblcryptoaankoop": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bnblcryptoverkoop": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bnblcryptoopbr": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "aanvgegafwpraow": [
+   "premie_volksverzekeringen#_736208b5-9140-4bcd-ae85-8e7f214a6234"
+  ],
+  "aanvgegafwprawbz": [
+   "premie_volksverzekeringen#_736208b5-9140-4bcd-ae85-8e7f214a6234"
+  ],
+  "aanvgegafwprniet": [
+   "premie_volksverzekeringen#_6da3a023-9637-46ad-a675-68510c4fa831"
+  ],
+  "aanvgegafwprwelradio": [
+   "premie_volksverzekeringen#_e6a66b9a-5ccb-4cbb-8773-900c4c482556"
+  ],
+  "aanvgegafwprnietnlszradio": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_a9f39609-d6a9-46d0-89bb-b89080c5f243"
+  ],
+  "aanvgegafwprwel": [
+   "premie_volksverzekeringen#_e6a66b9a-5ccb-4cbb-8773-900c4c482556"
+  ],
+  "aanvgegafwprmilitair": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_42029321-ffd1-449e-9126-3e96d87b91eb"
+  ],
+  "aanvgegafwprdeelv": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_8aadb539-6cf6-4b07-a846-5e80feb3d89d"
+  ],
+  "aanvgegafwprdeelvink": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_8aadb539-6cf6-4b07-a846-5e80feb3d89d"
+  ],
+  "wtoeresafeg": [
+   "winst_en_verliesrekening_en_balans#_152ca42c-59f6-46bd-a4a6-1ca7c9f6d481"
+  ],
+  "wtoeresafher": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "wtoeresafoud": [
+   "winst_en_verliesrekening_en_balans#_bff2e303-1687-4f2a-afbb-d4708f9b8107"
+  ],
+  "wtoerestoeveg": [
+   "winst_en_verliesrekening_en_balans#_152ca42c-59f6-46bd-a4a6-1ca7c9f6d481"
+  ],
+  "wtoerestoevher": [
+   "winst_en_verliesrekening_en_balans#_05f7033e-0871-4822-97f5-5d24fa7c7a2a"
+  ],
+  "aanvgeginkhoger": [
+   "heffingskortingen#_04d7dc3f-741c-475a-99ab-e56e6bad7820"
+  ],
+  "aanvgeginkdremploon": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_cad24131-0896-43c4-a7e4-946b2cc0e751"
+  ],
+  "aanvgeginkdrempbtl": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_94452f4a-d569-4cb4-90ec-cb1c4663e52f"
+  ],
+  "aanvgeginkdremppens": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_b48ef538-9500-4b35-82d9-589145242ecd"
+  ],
+  "aanvgeginkdremppensbtl": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_94452f4a-d569-4cb4-90ec-cb1c4663e52f"
+  ],
+  "aanvgeginkdrempwinst": [
+   "winst_uit_onderneming#_ef6c7861-d36b-4fbc-a831-830e366bb6cf"
+  ],
+  "aanvgeginkdrempovw": [
+   "inkomsten_uit_overig_werk#_377a2805-c1c8-4b34-b9f8-b91b34ffa589"
+  ],
+  "aanvgeginkdremptbs": [
+   "beschikbaar_stellen_van_bezittingen#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "aanvgeginkdrempperu": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_35d5186b-a381-4b8e-9467-e42a05028c73"
+  ],
+  "aanvgeginkdrempalim": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_163b0c93-de45-4aec-9939-e86443b32c13"
+  ],
+  "aanvgeginkdrempkapvz": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_e2a5e074-7bc1-4c50-8f2c-01357e23d45c"
+  ],
+  "aanvgeginkdremptrgink": [
+   "teruggekregen_bedragen_die_u_eerder#_e88a49bd-39dd-41d3-8905-0a4b227ab7ca"
+  ],
+  "aanvgeginkdrempreis": [
+   "reisaftrek_openbaar_vervoer#_5630d4fd-c13c-4c85-b162-e55de8131426"
+  ],
+  "aanvgeginkdrempinkvz": [
+   "uitgaven_voor_inkomensvoorzieningen#_bbd4ac78-5275-4b11-bcc5-5f54b68af0c5"
+  ],
+  "aftgiftanb": [
+   "aftrek_giften#_336d133f-530d-42f3-834d-7d01f3bf88c9"
+  ],
+  "aftgiftnaamanbi": [
+   "aftrek_giften#_336d133f-530d-42f3-834d-7d01f3bf88c9"
+  ],
+  "aftgiftnaam": [
+   "aftrek_giften#_24be2256-d3ef-4a9d-b4b0-fdf3daea8f59",
+   "aftrek_giften#_d9ec71e7-bc6d-4770-8095-dd06eb1b717b"
+  ],
+  "aftgifttot": [
+   "aftrek_giften#_bdeb318e-bd46-4c1e-beb7-d857630f1823"
+  ],
+  "aftgiftper": [
+   "aftrek_giften#_d9ec71e7-bc6d-4770-8095-dd06eb1b717b"
+  ],
+  "aftgiftsteun": [
+   "aftrek_giften#_3f6bee40-499a-400e-89cc-25b5f3c1acac"
+  ],
+  "aftgiftver": [
+   "aftrek_giften#_ad369f86-a2b3-4b54-8427-75f968eccbff"
+  ],
+  "aftgiftver25": [
+   "aftrek_giften#_ad369f86-a2b3-4b54-8427-75f968eccbff"
+  ],
+  "aftgiftverrb": [
+   "aftrek_giften#_ad369f86-a2b3-4b54-8427-75f968eccbff"
+  ],
+  "aftgiftvervpb": [
+   "aftrek_giften#_ad369f86-a2b3-4b54-8427-75f968eccbff"
+  ],
+  "aftgiftvernl": [
+   "aftrek_giften#_ad369f86-a2b3-4b54-8427-75f968eccbff"
+  ],
+  "aftgiftvereu": [
+   "aftrek_giften#_ad369f86-a2b3-4b54-8427-75f968eccbff"
+  ],
+  "aftgiftcult": [
+   "aftrek_giften#_873abadb-162d-4598-a68a-b0bb6b90dc3d"
+  ],
+  "aftgiftanr": [
+   "aftrek_giften#_e7abcef7-0dfe-49b4-b7f1-861187ede9f0"
+  ],
+  "aanvgegvarva": [
+   "te_verrekenen_belasting#_88fa8542-83f3-4399-b1e9-d4201dadad70"
+  ],
+  "aanvgegvarverlies": [
+   "te_verrekenen_verliezen#_df5ff9f3-ff06-47fd-91d9-a083d21a4e02"
+  ],
+  "aanvgegvarafwpr": [
+   "premie_volksverzekeringen#_736208b5-9140-4bcd-ae85-8e7f214a6234"
+  ],
+  "aanvgegvarafksanc": [
+   "bezittingen_en_schulden_box_3_#_19f10232-0bb0-4f8f-8e0b-9babd5e59898"
+  ],
+  "aanvgegvarcons": [
+   "te_conserveren_inkomen#_6e129715-e80b-4287-99c4-7d96bd0584f8"
+  ],
+  "aanvgegvarapv": [
+   "afgezonderd_particulier_vermogen#_4c2effa3-dca3-43fc-973d-4d665cfb4d70"
+  ],
+  "aanvgegvarbuit": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "aanvgegvararbitrage": [
+   "regels_voor_het_tijdelijk_verplaatsen_van_bezittingen_en_schulden#_e5943135-0874-44c6-8f8f-878732f0e8a2"
+  ],
+  "aftzorggenees": [
+   "aftrek_specifieke_zorgkosten#_8c19dce4-cd76-4cfc-8895-13814f4655f1"
+  ],
+  "aftzorgreisk": [
+   "aftrek_specifieke_zorgkosten#_488ba001-7bb1-4e8c-892f-4976d080c196"
+  ],
+  "aftzorgmedic": [
+   "aftrek_specifieke_zorgkosten#_24ad0d22-66a5-4c6c-9f87-a840efb20ad6"
+  ],
+  "aftzorghulpm": [
+   "aftrek_specifieke_zorgkosten#_1023e679-3cf3-4fe6-b14f-5123506e3af2"
+  ],
+  "aftzorgverv": [
+   "aftrek_specifieke_zorgkosten#_b71768b7-4c74-451e-bddd-5e53143aec5d"
+  ],
+  "aftzorgkled": [
+   "aftrek_specifieke_zorgkosten#_bb597716-c724-4a8a-a610-ef6960a6377c"
+  ],
+  "aftzorggezinsh": [
+   "aftrek_specifieke_zorgkosten#_49b34613-f237-48be-a453-586fa4357568"
+  ],
+  "zorgkosteninvoer_aftzorgdieetkop": [
+   "aftrek_specifieke_zorgkosten#_d625d90f-1dca-4e73-82fa-58e87f31d50c"
+  ],
+  "aftzorgdieetvrg": [
+   "aftrek_specifieke_zorgkosten#_d625d90f-1dca-4e73-82fa-58e87f31d50c"
+  ],
+  "aftzorgdieettyp": [
+   "aftrek_specifieke_zorgkosten#_d625d90f-1dca-4e73-82fa-58e87f31d50c"
+  ],
+  "wberprivestort": [
+   "winst_uit_onderneming#_38c21337-3978-40be-94ca-183615fcee33"
+  ],
+  "wberniet": [
+   "winst_en_verliesrekening_en_balans#_5b4284c9-5f8d-4d13-801e-2e2818ca6fc7"
+  ],
+  "wbervrij": [
+   "winst_uit_onderneming#_6e47fc94-1f38-4862-8a33-f1064b671e9d"
+  ],
+  "aanvgegarbitrageverk": [
+   "regels_voor_het_tijdelijk_verplaatsen_van_bezittingen_en_schulden#_e5943135-0874-44c6-8f8f-878732f0e8a2"
+  ],
+  "aanvgegarbitrageaanw": [
+   "regels_voor_het_tijdelijk_verplaatsen_van_bezittingen_en_schulden#_e5943135-0874-44c6-8f8f-878732f0e8a2"
+  ],
+  "aanvgegarbitragebedrag": [
+   "regels_voor_het_tijdelijk_verplaatsen_van_bezittingen_en_schulden#_db15751c-615c-4fbd-a93d-4a2d985f35f6"
+  ],
+  "wbuitvrij": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "wbuitvrijdoor": [
+   "te_verrekenen_belasting#_299651e2-709c-4c48-b623-342dda863f19"
+  ],
+  "wbuitbron": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "wbuitverboek": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "afttoeovinvakkbedr": [
+   "uitgaven_voor_inkomensvoorzieningen#_76f4f41c-316f-4a09-9115-162b0484ce76"
+  ],
+  "andereinkomensvoorzieningeninvoer_afttoeovaovz": [
+   "uitgaven_voor_inkomensvoorzieningen#_45672ce8-8bb2-46ef-b26d-918ffe237063"
+  ],
+  "afttoeovaovzvm": [
+   "uitgaven_voor_inkomensvoorzieningen#_45672ce8-8bb2-46ef-b26d-918ffe237063"
+  ],
+  "bouwdepotsoort": [
+   "eigen_woning_en_restschuld_vroegere#_351f0f31-c079-43d6-b630-cd35f1adc125",
+   "eigen_woning_en_restschuld_vroegere#_722ae8a7-e7b8-4196-ab59-2b65ae5b0ab4"
+  ],
+  "bouwdepotbox1of3": [
+   "eigen_woning_en_restschuld_vroegere#_28736ddb-e193-4d95-8c83-1f9324262eaa"
+  ],
+  "bouwdepotovk": [
+   "eigen_woning_en_restschuld_vroegere#_5847d349-b77d-4eab-a142-734e5b46698e"
+  ],
+  "bouwdepotannovk": [
+   "eigen_woning_en_restschuld_vroegere#_5847d349-b77d-4eab-a142-734e5b46698e"
+  ],
+  "bouwdepotstop": [
+   "eigen_woning_en_restschuld_vroegere#_351f0f31-c079-43d6-b630-cd35f1adc125",
+   "eigen_woning_en_restschuld_vroegere#_722ae8a7-e7b8-4196-ab59-2b65ae5b0ab4"
+  ],
+  "bouwdepotrente": [
+   "eigen_woning_en_restschuld_vroegere#_351f0f31-c079-43d6-b630-cd35f1adc125",
+   "eigen_woning_en_restschuld_vroegere#_722ae8a7-e7b8-4196-ab59-2b65ae5b0ab4"
+  ],
+  "bouwdepotdeel": [
+   "eigen_woning_en_restschuld_vroegere#_351f0f31-c079-43d6-b630-cd35f1adc125",
+   "eigen_woning_en_restschuld_vroegere#_722ae8a7-e7b8-4196-ab59-2b65ae5b0ab4"
+  ],
+  "bouwdepotowrrente": [
+   "eigen_woning_en_restschuld_vroegere#_351f0f31-c079-43d6-b630-cd35f1adc125",
+   "eigen_woning_en_restschuld_vroegere#_722ae8a7-e7b8-4196-ab59-2b65ae5b0ab4"
+  ],
+  "aanvgegbuitmeer": [
+   "te_verrekenen_belasting#_88a87146-144b-4dca-b7cd-00148d88734c"
+  ],
+  "aanvgegbuitpers": [
+   "te_verrekenen_belasting#_88a87146-144b-4dca-b7cd-00148d88734c"
+  ],
+  "aanvgegbuitbox1aang": [
+   "te_verrekenen_belasting#_299651e2-709c-4c48-b623-342dda863f19"
+  ],
+  "aanvgegbuitaangbdrg": [
+   "te_verrekenen_belasting#_299651e2-709c-4c48-b623-342dda863f19"
+  ],
+  "aanvgegbuitbox1part": [
+   "te_verrekenen_belasting#_299651e2-709c-4c48-b623-342dda863f19"
+  ],
+  "aanvgegbuitpartbdrg": [
+   "te_verrekenen_belasting#_299651e2-709c-4c48-b623-342dda863f19"
+  ],
+  "owrverzoek": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "afttoelijfinleg": [
+   "uitgaven_voor_inkomensvoorzieningen#_c3cf5d79-93ff-497e-9e1f-fa98f88a35d6"
+  ],
+  "afttoelijfinlegvolg": [
+   "uitgaven_voor_inkomensvoorzieningen#a412199f-7f44-452d-bd0e-fcdd56a99c27"
+  ],
+  "uitgavenvoorlijfrenteinvoer_afttoelijfomzforstakkop": [
+   "uitgaven_voor_inkomensvoorzieningen#_d763b0ad-86de-4838-8a91-2efd8d97e454"
+  ],
+  "afttoelijfomzfornietstak": [
+   "uitgaven_voor_inkomensvoorzieningen#a412199f-7f44-452d-bd0e-fcdd56a99c27"
+  ],
+  "afttoelijfomzforstak": [
+   "uitgaven_voor_inkomensvoorzieningen#_d763b0ad-86de-4838-8a91-2efd8d97e454"
+  ],
+  "afttoelijfomzstakingswinst": [
+   "uitgaven_voor_inkomensvoorzieningen#3dd08473-dc0e-47ee-85a8-70321b873a45"
+  ],
+  "afttoelijfomzfornietstakvlgdjr": [
+   "uitgaven_voor_inkomensvoorzieningen#a412199f-7f44-452d-bd0e-fcdd56a99c27"
+  ],
+  "afttoelijfomzforstakvlgdjr": [
+   "uitgaven_voor_inkomensvoorzieningen#_d763b0ad-86de-4838-8a91-2efd8d97e454"
+  ],
+  "afttoelijfomzstakingswinstvlgdjr": [
+   "uitgaven_voor_inkomensvoorzieningen#3dd08473-dc0e-47ee-85a8-70321b873a45"
+  ],
+  "uitgavenvoorlijfrenteinvoer_afttoelijfjaarkop": [
+   "uitgaven_voor_inkomensvoorzieningen#_abbaf603-391f-4816-991f-559f411f5168"
+  ],
+  "afttoelijfjaarpan": [
+   "uitgaven_voor_inkomensvoorzieningen#_abbaf603-391f-4816-991f-559f411f5168"
+  ],
+  "afttoelijfjaarkeuze": [
+   "uitgaven_voor_inkomensvoorzieningen#_abbaf603-391f-4816-991f-559f411f5168"
+  ],
+  "afttoelijfjaarzelf": [
+   "uitgaven_voor_inkomensvoorzieningen#_abbaf603-391f-4816-991f-559f411f5168"
+  ],
+  "afttoelijfjaarbedrzelf": [
+   "uitgaven_voor_inkomensvoorzieningen#_abbaf603-391f-4816-991f-559f411f5168"
+  ],
+  "afttoelijfjaarpenswg": [
+   "uitgaven_voor_inkomensvoorzieningen#_abbaf603-391f-4816-991f-559f411f5168"
+  ],
+  "afttoelijfjaarfacta": [
+   "uitgaven_voor_inkomensvoorzieningen#_abbaf603-391f-4816-991f-559f411f5168"
+  ],
+  "afttoelijfprembedra": [
+   "uitgaven_voor_inkomensvoorzieningen#_abbaf603-391f-4816-991f-559f411f5168"
+  ],
+  "afttoelijfjaarpoppp": [
+   "uitgaven_voor_inkomensvoorzieningen#_abbaf603-391f-4816-991f-559f411f5168"
+  ],
+  "afttoelijfjaarafgetr": [
+   "uitgaven_voor_inkomensvoorzieningen#_abbaf603-391f-4816-991f-559f411f5168"
+  ],
+  "afttoelijfjaarafgetrbedr": [
+   "uitgaven_voor_inkomensvoorzieningen#_abbaf603-391f-4816-991f-559f411f5168"
+  ],
+  "afttoelijfjaarafnfor": [
+   "winst_en_verliesrekening_en_balans#_bff2e303-1687-4f2a-afbb-d4708f9b8107"
+  ],
+  "afttoelijfjaarafnforverpl": [
+   "winst_en_verliesrekening_en_balans#_bff2e303-1687-4f2a-afbb-d4708f9b8107"
+  ],
+  "afttoelijfjaarpantoev": [
+   "uitgaven_voor_inkomensvoorzieningen#_abbaf603-391f-4816-991f-559f411f5168"
+  ],
+  "afttoelijfovztotaftr_label": [
+   "uitgaven_voor_inkomensvoorzieningen#_c3cf5d79-93ff-497e-9e1f-fa98f88a35d6",
+   "uitgaven_voor_inkomensvoorzieningen#89149101-1269-4295-b0d6-c2b65c16f02d"
+  ],
+  "bnbluitgeldoms": [
+   "bezittingen_en_schulden_box_3_#_eeef30a5-bc19-46a4-bb5e-c5cea3d2c11d",
+   "bezittingen_en_schulden_box_3_#_d9b33ad3-735c-48d9-b306-9353003140f6"
+  ],
+  "bnbluitgeldwrd0101": [
+   "bezittingen_en_schulden_box_3_#_eeef30a5-bc19-46a4-bb5e-c5cea3d2c11d"
+  ],
+  "bnbluitgeldwrd3112": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "verdeelrendvtoets1": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "overzichtbelastingenpremiesuitvoer_ovzbrkkopib": [
+   "belastingberekening#_e958c1e7-a6ac-4466-8cf5-c55a2995e2a1"
+  ],
+  "overzichtbelastingenpremiesuitvoer_ovzbrkkoprevisie": [
+   "revisierente#_f2d0bb5f-68a6-48c9-b453-36ca209913ea"
+  ],
+  "overzichtbelastingenpremiesuitvoer_ovzbrkkopzvw": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_b8294d53-0f18-405d-afe5-070b076f883a"
+  ],
+  "overzichtbelastingenpremiesuitvoer_ovzbrkrtsz": [
+   "aftrek_specifieke_zorgkosten#_5f908f0e-7bfb-47f5-bf48-484be762a999"
+  ],
+  "overzichtbelastingenpremiesuitvoer_ovzbrkkopvrijstgrbelg": [
+   "heffingskortingen#_cc688891-5bb7-47b7-8d44-6a7f4aea2b26"
+  ],
+  "wondaftuur": [
+   "ondernemersaftrek_en_investeringsaftrek#_6af31cc5-f8c5-4f3f-be20-ee5e547fd1d3"
+  ],
+  "wondaftpergeen": [
+   "ondernemersaftrek_en_investeringsaftrek#_a94563aa-c91c-427b-bc5a-207df9c48281"
+  ],
+  "wondaftmeer": [
+   "ondernemersaftrek_en_investeringsaftrek#_6af31cc5-f8c5-4f3f-be20-ee5e547fd1d3"
+  ],
+  "ondernemersaftrek_wondaftzelfkop": [
+   "ondernemersaftrek_en_investeringsaftrek#_1382e0d2-0797-46eb-9994-64a14ebf27a8"
+  ],
+  "wondaftzelfmeer": [
+   "ondernemersaftrek_en_investeringsaftrek#_a94563aa-c91c-427b-bc5a-207df9c48281"
+  ],
+  "wondaftzelfvorig": [
+   "ondernemersaftrek_en_investeringsaftrek#_0e335c74-bd34-4498-89aa-b918a74c9b51"
+  ],
+  "wondaftzelfvorigbdrg": [
+   "ondernemersaftrek_en_investeringsaftrek#_0e335c74-bd34-4498-89aa-b918a74c9b51"
+  ],
+  "ondernemersaftrek_wondaftsokop": [
+   "ondernemersaftrek_en_investeringsaftrek#_b061bc93-2994-4a32-a819-7479cadd35ed"
+  ],
+  "wondaftsoverkl": [
+   "ondernemersaftrek_en_investeringsaftrek#_b061bc93-2994-4a32-a819-7479cadd35ed"
+  ],
+  "wondaftso500": [
+   "ondernemersaftrek_en_investeringsaftrek#_b061bc93-2994-4a32-a819-7479cadd35ed"
+  ],
+  "wondaftsomeer": [
+   "ondernemersaftrek_en_investeringsaftrek#_26eb5ea4-4bbb-407b-b6bc-d9eccb922ceb"
+  ],
+  "ondernemersaftrek_wondaftwao": [
+   "ondernemersaftrek_en_investeringsaftrek#_7c7273c4-b45d-401b-aba6-7e15c0de063d"
+  ],
+  "wondaftwaorecht": [
+   "ondernemersaftrek_en_investeringsaftrek#0e428294-ff3e-48f5-971f-83dfdb1f926f"
+  ],
+  "wondaftpergeenao": [
+   "ondernemersaftrek_en_investeringsaftrek#_7c7273c4-b45d-401b-aba6-7e15c0de063d"
+  ],
+  "wondaftwao800": [
+   "ondernemersaftrek_en_investeringsaftrek#_3b89f1f2-b964-4365-bc81-13dfef2fadec"
+  ],
+  "wondaftwaoeerder": [
+   "ondernemersaftrek_en_investeringsaftrek#_7c7273c4-b45d-401b-aba6-7e15c0de063d"
+  ],
+  "wondaftwaohoev": [
+   "ondernemersaftrek_en_investeringsaftrek#_7c7273c4-b45d-401b-aba6-7e15c0de063d"
+  ],
+  "ondernemersaftrek_wondaftmeekop": [
+   "ondernemersaftrek_en_investeringsaftrek#_95b2595c-fc38-4e5e-be3d-9a769c96ed7b"
+  ],
+  "wondaftmee525": [
+   "ondernemersaftrek_en_investeringsaftrek#_95b2595c-fc38-4e5e-be3d-9a769c96ed7b"
+  ],
+  "wondaftmeeverg": [
+   "ondernemersaftrek_en_investeringsaftrek#_95b2595c-fc38-4e5e-be3d-9a769c96ed7b"
+  ],
+  "wondaftmeeeind": [
+   "ondernemersaftrek_en_investeringsaftrek#_95b2595c-fc38-4e5e-be3d-9a769c96ed7b"
+  ],
+  "wondaftmeeeindbdrg": [
+   "ondernemersaftrek_en_investeringsaftrek#_95b2595c-fc38-4e5e-be3d-9a769c96ed7b"
+  ],
+  "wondaftmeeuur": [
+   "ondernemersaftrek_en_investeringsaftrek#_95b2595c-fc38-4e5e-be3d-9a769c96ed7b"
+  ],
+  "ondernemersaftrek_wondaftstakop": [
+   "ondernemersaftrek_en_investeringsaftrek#_2e79e1e3-7ce4-4b93-a5fe-4ac838322dc9"
+  ],
+  "wondaftstaeerder": [
+   "ondernemersaftrek_en_investeringsaftrek#_2e79e1e3-7ce4-4b93-a5fe-4ac838322dc9"
+  ],
+  "wondaftstaeerderbdrg": [
+   "ondernemersaftrek_en_investeringsaftrek#_2e79e1e3-7ce4-4b93-a5fe-4ac838322dc9"
+  ],
+  "wondaftstaafn": [
+   "winst_en_verliesrekening_en_balans#_bff2e303-1687-4f2a-afbb-d4708f9b8107"
+  ],
+  "ondernemersaftrek_wondaftwajongkop": [
+   "heffingskortingen#_2f4bf43a-18ae-49a7-a45d-a50a98669c88"
+  ],
+  "wondaftwajong": [
+   "heffingskortingen#_2f4bf43a-18ae-49a7-a45d-a50a98669c88"
+  ],
+  "aftalimsoort": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "alimentatiesinvoer_alimentatielijst#_aftalimwongenkop": [
+   "aftrek_betaalde_partneralimentatie#_04d419b4-7b3b-46f2-b908-b3be7c712211"
+  ],
+  "aftalimwoongen": [
+   "aftrek_betaalde_partneralimentatie#_04d419b4-7b3b-46f2-b908-b3be7c712211"
+  ],
+  "aftalimwoongenper": [
+   "aftrek_betaalde_partneralimentatie#_04d419b4-7b3b-46f2-b908-b3be7c712211"
+  ],
+  "aftalimwoongenhuur": [
+   "aftrek_betaalde_partneralimentatie#_04d419b4-7b3b-46f2-b908-b3be7c712211"
+  ],
+  "aftalimwoongenhelehuur": [
+   "aftrek_betaalde_partneralimentatie#_04d419b4-7b3b-46f2-b908-b3be7c712211"
+  ],
+  "aftalimwoongenwoz": [
+   "aftrek_betaalde_partneralimentatie#_04d419b4-7b3b-46f2-b908-b3be7c712211"
+  ],
+  "aftalimwoongeneigperc": [
+   "aftrek_betaalde_partneralimentatie#_04d419b4-7b3b-46f2-b908-b3be7c712211"
+  ],
+  "alimentatiesinvoer_alimentatielijst#_aftalimrentekop": [
+   "eigen_woning_en_restschuld_vroegere#_1cd76e5b-95b0-46b5-ba62-01ecf84a0129"
+  ],
+  "aftalimrentevrg": [
+   "eigen_woning_en_restschuld_vroegere#_1cd76e5b-95b0-46b5-ba62-01ecf84a0129"
+  ],
+  "aftalimrentebdrg": [
+   "eigen_woning_en_restschuld_vroegere#_1cd76e5b-95b0-46b5-ba62-01ecf84a0129"
+  ],
+  "alimentatiesinvoer_alimentatielijst#_aftaliminkkop": [
+   "aftrek_betaalde_partneralimentatie#_e608142b-815e-4969-88e9-c1aa05c0b3d6"
+  ],
+  "aftaliminkvrg": [
+   "aftrek_betaalde_partneralimentatie#_e608142b-815e-4969-88e9-c1aa05c0b3d6"
+  ],
+  "aftalimink": [
+   "aftrek_betaalde_partneralimentatie#_e608142b-815e-4969-88e9-c1aa05c0b3d6"
+  ],
+  "alimentatiesinvoer_alimentatielijst#_aftalimafkkop": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "aftalimafkvrg": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "aftalimafk": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "alimentatiesinvoer_alimentatielijst#_aftalimbetverrkop": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "aftalimbetverrvrg": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "aftalimbetverr": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "alimentatiesinvoer_alimentatielijst#_aftalimbijstkop": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "aftalimbijst": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "alimentatiesinvoer_alimentatielijst#_aftalimovonkop": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "aftalimovon": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "aftgehanpanel": [
+   "aftrek_voor_tijdelijk_verblijf_thuis#_5730b29b-7d85-4024-891a-c5b8b33e7624"
+  ],
+  "aftgehangebd": [
+   "aftrek_voor_tijdelijk_verblijf_thuis#_a2d4f298-f046-4547-97d9-b32123664ae4"
+  ],
+  "aftgehanthuis": [
+   "aftrek_voor_tijdelijk_verblijf_thuis#_16baddbb-8764-4fbd-9371-ce2c41a91de4"
+  ],
+  "aftgehankm": [
+   "aftrek_voor_tijdelijk_verblijf_thuis#_16baddbb-8764-4fbd-9371-ce2c41a91de4"
+  ],
+  "aftgehanverg": [
+   "aftrek_voor_tijdelijk_verblijf_thuis#_a2d4f298-f046-4547-97d9-b32123664ae4"
+  ],
+  "aftstudjaar3": [
+   "aftrek_studiekosten#_d449dd3b-ca6a-46ba-a0f9-c65560a20cdb"
+  ],
+  "aftstuddeflen3": [
+   "aftrek_studiekosten#_d449dd3b-ca6a-46ba-a0f9-c65560a20cdb"
+  ],
+  "bnblcontantbdrg": [
+   "bezittingen_en_schulden_box_3_#_a1be1673-0fb4-49f4-b2b3-b315e4ff39fa"
+  ],
+  "brkbx1": [
+   "belastingberekening#_b9278b53-0778-4989-8087-8b24faf3ede2"
+  ],
+  "bx1ondwi_label": [
+   "winst_uit_onderneming#_ef6c7861-d36b-4fbc-a831-830e366bb6cf"
+  ],
+  "bx1ondaf_label": [
+   "ondernemersaftrek_en_investeringsaftrek#_3bcb3665-7b9a-4fdf-846c-f036ff32c234"
+  ],
+  "bx1mkbvrst_label": [
+   "ondernemersaftrek_en_investeringsaftrek#_d044737a-9205-481f-b729-0bf06e2600fe"
+  ],
+  "bx1wer_label": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_cad24131-0896-43c4-a7e4-946b2cc0e751"
+  ],
+  "bx1pen": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_b48ef538-9500-4b35-82d9-589145242ecd"
+  ],
+  "bx1bgb_label": [
+   "beschikbaar_stellen_van_bezittingen#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx1tgbv_label": [
+   "teruggekregen_bedragen_die_u_eerder#_e88a49bd-39dd-41d3-8905-0a4b227ab7ca"
+  ],
+  "bx1neguitinkv_label": [
+   "uitgaven_voor_inkomensvoorzieningen#_afcd1539-9f67-4d46-8d52-b044a8ab4ffa"
+  ],
+  "bx1uitkkv_label": [
+   "loon_pensioen_uitkeringen_en_afkoopsommen#_e2a5e074-7bc1-4c50-8f2c-01357e23d45c"
+  ],
+  "bx1eig_label": [
+   "eigen_woning_en_restschuld_vroegere#_4244721c-dffb-484f-aeda-f8becca725a2"
+  ],
+  "bx1aftrew_label": [
+   "eigen_woning_en_restschuld_vroegere#_202b19d7-e2f0-43ae-b760-e13bf7cda878"
+  ],
+  "bx1toe_label": [
+   "uitgaven_voor_inkomensvoorzieningen#_bbd4ac78-5275-4b11-bcc5-5f54b68af0c5"
+  ],
+  "bx1aftzorg_label": [
+   "aftrek_specifieke_zorgkosten#_3bb35f7c-9f09-4224-9f41-84c2c9351baf"
+  ],
+  "bx1aftgif_label": [
+   "aftrek_giften#_f9dafd4f-8a90-4a8c-abc3-d811b11fd83f"
+  ],
+  "bx1aftstu_label": [
+   "aftrek_studiekosten#_d449dd3b-ca6a-46ba-a0f9-c65560a20cdb"
+  ],
+  "bx1aftali_label": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "bx1aftij_label": [
+   "aftrek_voor_tijdelijk_verblijf_thuis#_0f7539ed-6d34-4784-87a8-24026d487535"
+  ],
+  "bx1aftnog_label": [
+   "belastingberekening#_5fb51d25-339c-4e4b-a81e-9bd260296a78"
+  ],
+  "bx1verlies_label": [
+   "te_verrekenen_verliezen#_df5ff9f3-ff06-47fd-91d9-a083d21a4e02"
+  ],
+  "bx1totiww_label": [
+   "belastingberekening#_b9278b53-0778-4989-8087-8b24faf3ede2"
+  ],
+  "bx1invafreg": [
+   "ondernemersaftrek_en_investeringsaftrek#_3bcb3665-7b9a-4fdf-846c-f036ff32c234"
+  ],
+  "brkbx2": [
+   "belastingberekening#_7f90d96a-8104-48b9-9379-284f97265557"
+  ],
+  "bx2vdab": [
+   "aanmerkelijk_belang#_c1ea1c4b-a956-4a10-a2b1-4ff86f405418"
+  ],
+  "bx2vdab_label": [
+   "aanmerkelijk_belang#_c1ea1c4b-a956-4a10-a2b1-4ff86f405418"
+  ],
+  "bx2aftzorg_label": [
+   "aftrek_specifieke_zorgkosten#_3bb35f7c-9f09-4224-9f41-84c2c9351baf"
+  ],
+  "bx2aftgif_label": [
+   "aftrek_giften#_f9dafd4f-8a90-4a8c-abc3-d811b11fd83f"
+  ],
+  "bx2aftstu_label": [
+   "aftrek_studiekosten#_d449dd3b-ca6a-46ba-a0f9-c65560a20cdb"
+  ],
+  "bx2aftali_label": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "bx2aftij_label": [
+   "aftrek_voor_tijdelijk_verblijf_thuis#_0f7539ed-6d34-4784-87a8-24026d487535"
+  ],
+  "bx2aftnog_label": [
+   "belastingberekening#_5fb51d25-339c-4e4b-a81e-9bd260296a78"
+  ],
+  "bx2aftbox1_label": [
+   "belastingberekening#_5fb51d25-339c-4e4b-a81e-9bd260296a78"
+  ],
+  "bx2aftbox3_label": [
+   "belastingberekening#_5fb51d25-339c-4e4b-a81e-9bd260296a78"
+  ],
+  "bx2aftver_label": [
+   "belastingberekening#_5fb51d25-339c-4e4b-a81e-9bd260296a78"
+  ],
+  "bx2aftverliesbox2_label": [
+   "aanmerkelijk_belang#_a29a4a79-eaa0-4bf2-9101-b239aaf8aaef"
+  ],
+  "bx2totab_label": [
+   "belastingberekening#_7f90d96a-8104-48b9-9379-284f97265557"
+  ],
+  "brkbx3": [
+   "bezittingen_en_schulden_box_3_#_6723119c-68cc-4bc1-91c1-af2dc99a70d0"
+  ],
+  "bx3bank_label": [
+   "bezittingen_en_schulden_box_3_#_b0024b91-9bfb-4173-b06b-eb4e3554a692"
+  ],
+  "bx3beleg_label": [
+   "bezittingen_en_schulden_box_3_#_4578229e-a598-4d51-ad3e-1af59babf332"
+  ],
+  "bx3onrz_label": [
+   "bezittingen_en_schulden_box_3_#_e8754d15-79bf-4e67-b670-429600afaa2d"
+  ],
+  "bx3kap_label": [
+   "bezittingen_en_schulden_box_3_#_30d2a9db-39e1-4d38-9b9d-82e4ae5da2ad"
+  ],
+  "bx3ovbezcont_label": [
+   "bezittingen_en_schulden_box_3_#_352e395d-10af-431a-b3a0-0cd95f3e408e"
+  ],
+  "bx3ovbezuitg_label": [
+   "bezittingen_en_schulden_box_3_#_eeef30a5-bc19-46a4-bb5e-c5cea3d2c11d"
+  ],
+  "bx3ovbezper_label": [
+   "bezittingen_en_schulden_box_3_#_5317e995-2598-46aa-ab6c-2cd4ab1f0a68"
+  ],
+  "bx3ovbezafknl_label": [
+   "bezittingen_en_schulden_box_3_#_19f10232-0bb0-4f8f-8e0b-9babd5e59898"
+  ],
+  "bx3ovbez_label": [
+   "bezittingen_en_schulden_box_3_#_57236ad0-034f-4858-b43c-671a958e3a49"
+  ],
+  "bx3ovbezdepot_label": [
+   "bezittingen_en_schulden_box_3_#_ad2fef70-157a-461d-b854-6715366473fa"
+  ],
+  "bx3totsch_label": [
+   "bezittingen_en_schulden_box_3_#_67e542a4-c08c-438b-b37b-b1ae2ce00986"
+  ],
+  "bx3hefv_label": [
+   "bezittingen_en_schulden_box_3_#_6723119c-68cc-4bc1-91c1-af2dc99a70d0"
+  ],
+  "bx3gezgrdsl_label": [
+   "belastingberekening#_c4457b94-a5e7-427c-ad89-b9e3b5df0093"
+  ],
+  "bx3voordvet_label": [
+   "belastingberekening#_c4457b94-a5e7-427c-ad89-b9e3b5df0093"
+  ],
+  "bx3ficteldbelaang_label": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "bx3ficttotaang_label": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "bx3ficteldbelpart_label": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "bx3ficttotpart_label": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "bx3wrbank_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrbeleg_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wronrnl_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wronrbtl_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrkap_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrcont_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrcrypto_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wruitg_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrperuitk_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrafknl_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrovbez_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrdepot_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrschonrnl_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrschonrbtl_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrschoverig_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrschandere_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrtotaangvooreldbelaang_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wreldbelaang_label": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "bx3wrtotaang_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wrtotaangvooreldbelpart_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3wreldbelpart_label": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "bx3wrtotpart_label": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bx3aftzorg_label": [
+   "aftrek_specifieke_zorgkosten#_3bb35f7c-9f09-4224-9f41-84c2c9351baf"
+  ],
+  "bx3aftgif_label": [
+   "aftrek_giften#_f9dafd4f-8a90-4a8c-abc3-d811b11fd83f"
+  ],
+  "bx3aftstu_label": [
+   "aftrek_studiekosten#_d449dd3b-ca6a-46ba-a0f9-c65560a20cdb"
+  ],
+  "bx3aftali_label": [
+   "aftrek_betaalde_partneralimentatie#_6981618e-dc55-4f30-b8ca-fe0ddf7d56fd"
+  ],
+  "bx3aftij_label": [
+   "aftrek_voor_tijdelijk_verblijf_thuis#_0f7539ed-6d34-4784-87a8-24026d487535"
+  ],
+  "bx3aftnog_label": [
+   "belastingberekening#_5fb51d25-339c-4e4b-a81e-9bd260296a78"
+  ],
+  "bx3aftbox1_label": [
+   "belastingberekening#_5fb51d25-339c-4e4b-a81e-9bd260296a78"
+  ],
+  "bx3aftver_label": [
+   "belastingberekening#_5fb51d25-339c-4e4b-a81e-9bd260296a78"
+  ],
+  "bx3totsb_label": [
+   "belastingberekening#_c4457b94-a5e7-427c-ad89-b9e3b5df0093"
+  ],
+  "brkinksch1": [
+   "belastingberekening#_b9278b53-0778-4989-8087-8b24faf3ede2"
+  ],
+  "brkinksch2": [
+   "belastingberekening#_b9278b53-0778-4989-8087-8b24faf3ede2"
+  ],
+  "brkinkbx1taraanp": [
+   "belastingberekening#_b9278b53-0778-4989-8087-8b24faf3ede2"
+  ],
+  "brkinkbx1vrij": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "brkinkbx1bblp": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "brkinkbx1bbart": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "brkinkbx1tot": [
+   "belastingberekening#_b9278b53-0778-4989-8087-8b24faf3ede2"
+  ],
+  "brkinkbx2schijf1": [
+   "belastingberekening#_7f90d96a-8104-48b9-9379-284f97265557"
+  ],
+  "brkinkbx2bb": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "brkinkbx2tot": [
+   "belastingberekening#_7f90d96a-8104-48b9-9379-284f97265557"
+  ],
+  "brkinkbx3subtot": [
+   "bezittingen_en_schulden_box_3_#_6723119c-68cc-4bc1-91c1-af2dc99a70d0"
+  ],
+  "brkinkbx3vrij": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "brkinkbx3bb": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "brkinkbx3tot": [
+   "bezittingen_en_schulden_box_3_#_6723119c-68cc-4bc1-91c1-af2dc99a70d0"
+  ],
+  "brkinkbx2schijf2": [
+   "belastingberekening#_7f90d96a-8104-48b9-9379-284f97265557"
+  ],
+  "brkinksch3": [
+   "belastingberekening#_b9278b53-0778-4989-8087-8b24faf3ede2"
+  ],
+  "brkpv": [
+   "premie_volksverzekeringen#_e9986f1b-7316-40c1-92a7-e602236f35d4"
+  ],
+  "brkpvaow_label": [
+   "premie_volksverzekeringen#_693d3921-fc47-41cb-b8c7-55629dafe776"
+  ],
+  "brkpvanw_label": [
+   "premie_volksverzekeringen#_693d3921-fc47-41cb-b8c7-55629dafe776"
+  ],
+  "brkpvawbz_label": [
+   "premie_volksverzekeringen#_693d3921-fc47-41cb-b8c7-55629dafe776"
+  ],
+  "brkpvtot_label": [
+   "premie_volksverzekeringen#_693d3921-fc47-41cb-b8c7-55629dafe776"
+  ],
+  "brkvaontv_label": [
+   "te_verrekenen_belasting#_88fa8542-83f3-4399-b1e9-d4201dadad70"
+  ],
+  "brkbx2belkort_label": [
+   "aanmerkelijk_belang#_6fc73b96-a4ee-43d1-bfce-ae9383ba8a01"
+  ],
+  "brkhef": [
+   "heffingskortingen#_2a509dc2-b61c-4fb8-bee0-a51ea9980639"
+  ],
+  "brkhkalg_label": [
+   "heffingskortingen#_45f59e31-f537-40a5-a790-a738a5f7c8a2"
+  ],
+  "brkhkarb_label": [
+   "heffingskortingen#_b0f81007-b767-4448-8aaa-4dd2beeb5f01"
+  ],
+  "brkhkiack_label": [
+   "heffingskortingen#_761df6f5-cd99-44c6-bb32-bdc89469fc9d",
+   "heffingskortingen#_4c367589-2bfb-4cbf-b9fa-bf82db73cd35"
+  ],
+  "brkhkjgk_label": [
+   "heffingskortingen#_2f4bf43a-18ae-49a7-a45d-a50a98669c88"
+  ],
+  "brkhkoud_label": [
+   "heffingskortingen#_9d7fede9-1c60-405c-85c2-bd51f6a3f106"
+  ],
+  "brkhkaanok_label": [
+   "heffingskortingen#_d630a46c-1ba7-4d02-bb0e-26f355a6bc55"
+  ],
+  "brkhkmaats_label": [
+   "heffingskortingen#_cc688891-5bb7-47b7-8d44-6a7f4aea2b26"
+  ],
+  "brkhktothk_label": [
+   "heffingskortingen#_2a509dc2-b61c-4fb8-bee0-a51ea9980639"
+  ],
+  "brkhkmaxhk_label": [
+   "heffingskortingen#_2a509dc2-b61c-4fb8-bee0-a51ea9980639"
+  ],
+  "brklh_label": [
+   "te_verrekenen_belasting#_ce608c18-098e-4ccf-92bc-e64d15f6ff4d"
+  ],
+  "brkingdiv": [
+   "te_verrekenen_belasting#_5644af97-ff05-4f28-8ea1-18cd61dbb899"
+  ],
+  "brkingdivomsch": [
+   "te_verrekenen_belasting#_5644af97-ff05-4f28-8ea1-18cd61dbb899"
+  ],
+  "brkingdivtot_label": [
+   "te_verrekenen_belasting#_5644af97-ff05-4f28-8ea1-18cd61dbb899"
+  ],
+  "brkingkanssb_label": [
+   "te_verrekenen_belasting#_5644af97-ff05-4f28-8ea1-18cd61dbb899",
+   "te_verrekenen_belasting#_7e7315fe-9e3b-43b7-a0bc-77071dde1968"
+  ],
+  "brktotaal_label": [
+   "belastingberekening#_346f19b4-25ad-4068-a9b1-7ff259c5aad7"
+  ],
+  "brkvabet_label": [
+   "te_verrekenen_belasting#_88fa8542-83f3-4399-b1e9-d4201dadad70"
+  ],
+  "brkaanslag_label": [
+   "belastingberekening#_346f19b4-25ad-4068-a9b1-7ff259c5aad7"
+  ],
+  "bnblovbovbe": [
+   "bezittingen_en_schulden_box_3_#_57236ad0-034f-4858-b43c-671a958e3a49",
+   "bezittingen_en_schulden_box_3_#_70f17355-c52e-44a1-a78d-02397f40e8a8"
+  ],
+  "bnblovbwrd3112": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "bnblovbroybronoms": [
+   "te_verrekenen_belasting#807d8a87-b542-4a9b-89db-0c6177443ded"
+  ],
+  "bnblovbvvdb": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "bnblovbvvdbregel": [
+   "te_verrekenen_belasting#_05c0a5da-aacb-43b3-ba3f-6ccf09f6929f"
+  ],
+  "aanvgegverliesbdrg": [
+   "te_verrekenen_verliezen#_df5ff9f3-ff06-47fd-91d9-a083d21a4e02"
+  ],
+  "aanvgegverliesbox2bdrg": [
+   "aanmerkelijk_belang#_a29a4a79-eaa0-4bf2-9101-b239aaf8aaef"
+  ],
+  "aanvgegbelkortbox2bdrg": [
+   "aanmerkelijk_belang#_6fc73b96-a4ee-43d1-bfce-ae9383ba8a01"
+  ],
+  "aftvoorrest": [
+   "belastingberekening#_5fb51d25-339c-4e4b-a81e-9bd260296a78"
+  ],
+  "bnblprdepotwrd0101": [
+   "bezittingen_en_schulden_box_3_#_ad2fef70-157a-461d-b854-6715366473fa"
+  ],
+  "aanvgegvaib": [
+   "te_verrekenen_belasting#_88fa8542-83f3-4399-b1e9-d4201dadad70"
+  ],
+  "bnblpuwrd0101": [
+   "bezittingen_en_schulden_box_3_#_5317e995-2598-46aa-ab6c-2cd4ab1f0a68"
+  ],
+  "bnblpuwrd3112": [
+   "Box_3_Werkelijk_rendement#_a738a131-114c-4396-b06a-12d19f64cb4c"
+  ],
+  "aanvgegafksancink": [
+   "bezittingen_en_schulden_box_3_#_19f10232-0bb0-4f8f-8e0b-9babd5e59898"
+  ],
+  "aanvgegapvland": [
+   "afgezonderd_particulier_vermogen#_4c2effa3-dca3-43fc-973d-4d665cfb4d70"
+  ],
+  "aanvgegapvrechtsv": [
+   "afgezonderd_particulier_vermogen#_4c2effa3-dca3-43fc-973d-4d665cfb4d70"
+  ],
+  "aanvgegapvond": [
+   "afgezonderd_particulier_vermogen#_8876341b-b2e4-45c3-bc3f-a9fe0fae1c12"
+  ],
+  "aanvgegapveigenv": [
+   "afgezonderd_particulier_vermogen#_512437ea-6e49-45dd-abe8-dabe4c96ed0d"
+  ],
+  "aanvgegapvincb": [
+   "afgezonderd_particulier_vermogen#_512437ea-6e49-45dd-abe8-dabe4c96ed0d"
+  ],
+  "aanvgegapvcourb": [
+   "afgezonderd_particulier_vermogen#_512437ea-6e49-45dd-abe8-dabe4c96ed0d"
+  ],
+  "aanvgegapvbx1": [
+   "afgezonderd_particulier_vermogen#_512437ea-6e49-45dd-abe8-dabe4c96ed0d"
+  ],
+  "aanvgegapvbx2": [
+   "afgezonderd_particulier_vermogen#_512437ea-6e49-45dd-abe8-dabe4c96ed0d"
+  ],
+  "aanvgegapvbx2w": [
+   "afgezonderd_particulier_vermogen#_512437ea-6e49-45dd-abe8-dabe4c96ed0d"
+  ],
+  "aanvgegapvbx3": [
+   "afgezonderd_particulier_vermogen#_512437ea-6e49-45dd-abe8-dabe4c96ed0d"
+  ],
+  "brkzvwtotaalpos_label": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_26c6b5ed-82c8-4fe7-a510-e51ff377682b"
+  ],
+  "brkzvwink": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_b2477c98-0d4c-49c9-895d-e703da44cf0d"
+  ],
+  "brkzvwinkvermbi": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_83bbaa8c-9ebe-4a49-b997-96226f298eac"
+  ],
+  "brkzvwinkcorrbi": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_c7ac748a-262a-40d4-9efa-8179e6fdb4b9"
+  ],
+  "brkzvwinkmax": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_b2477c98-0d4c-49c9-895d-e703da44cf0d"
+  ],
+  "brkzvwinkloon": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_bc97cf7f-beac-4350-84b5-79d314f1ba79"
+  ],
+  "brkzvwinktotink": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_26c6b5ed-82c8-4fe7-a510-e51ff377682b"
+  ],
+  "brkzvwversch": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_26c6b5ed-82c8-4fe7-a510-e51ff377682b"
+  ],
+  "brkzvwva": [
+   "inkomensafhankelijke_bijdrage_zorgverzekeringswet#_a6f6b437-1f78-45ab-9b75-4c7f0f5dfd4e"
+  ],
+  "aanvgegconsink": [
+   "te_conserveren_inkomen#_4605de4e-9fea-4820-9e7b-e7df45985afd"
+  ],
+  "verdeeloptimaalopt": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeeloptimaaleig": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeelew": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeelgkwes": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeelbox2": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeelbox3": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeelvtoets": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeelgrbel": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeelalim": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeelzorg": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeelgeha": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeelgift": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeelstud": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeelafvo": [
+   "fiscaal_partnerschap#_c06f564c-1e93-4781-91c7-321f6a368a52"
+  ],
+  "verdeeldivb": [
+   "fiscaal_partnerschap#_05d19b72-347a-421b-aa1f-faa37e696db2"
+  ]
+ }
+}
