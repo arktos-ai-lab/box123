@@ -5084,7 +5084,6 @@
 "Datum van overlijden15-03-2025": "Date of death15-03-2025",
 "Had u in 2025 een echtgenoot of huisgenoot?": "Did you have a spouse or housemate in 2025?",
 "Woonde {{}} minstens 6 maanden op hetzelfde adres als u?": "Did {{}} live at the same address as you for at least 6 months?",
-"?pgkindpseudopartsain?": "?pgkindpseudopartsain?",
 "Ondernemingen": "Businesses",
 "Had u een onderneming in Nederland?": "Did you have a business in the Netherlands?",
 "Had u of {{}} een onderneming in Nederland?": "Did you or {{}} have a business in the Netherlands?",
@@ -5228,10 +5227,6 @@
 "Premie volksverzekeringen (AOW, Anw, Wlz) en Zorgverzekeringswet (Zvw)": "National insurance contributions (AOW, Anw, Wlz) and Healthcare Insurance Act (Zvw)",
 "Te conserveren inkomen, zoals aanspraken op pensioen of lijfrente die ondergebracht zijn buiten Nederland": "Income on a protective assessment, such as entitlements to pension or annuity that are held outside the Netherlands",
 "Vink dit onderwerp aan als u vóór en ná 1 januari 2025 binnen een periode van 3 maanden bezittingen in box 3 verkocht en weer kocht.": "Tick this subject if you sold and bought back assets in box 3 within a period of 3 months before and after 1 January 2025.",
-"?hlpvfipisregeling?PROFIEL3": "?hlpvfipisregeling?PROFIEL3",
-"?hlpvfipisregeling?PROFIEL9": "?hlpvfipisregeling?PROFIEL9",
-"?hlpvfipisregeling?PROFIEL2": "?hlpvfipisregeling?PROFIEL2",
-"?hlpvfipisregeling?PROFIEL1": "?hlpvfipisregeling?PROFIEL1",
 "Vorming negatieve terugkeerreserve": "Formation of negative return reserve",
 "Specificeer de agrarische waarden die u eerder in de balans en in de winst-en-verliesrekening hebt ingevuld.": "Specify the agricultural values that you entered earlier in the balance sheet and in the profit and loss account.",
 "Subsidie agrarisch natuurbeheer": "Subsidy for agricultural nature management",
@@ -5860,5 +5855,8 @@
 "Zou de pensioenuitkering hoger zijn dan € 613,52 per jaar?": "Would the pension payment be higher than € 613,52 per year?",
 "Berekening nog niet beschikbaar": "Calculation not yet available",
 "Was de waarde van de kapitaal­verzekering op {{}} hoger dan € 123.428?": "Was the value of the endowment policy on {{}} higher than € 123.428?",
-"Is de afkoopsom van deze lijfrente hoger dan € 5.599?": "Is the surrender payment of this annuity higher than € 5.599?"
+"Is de afkoopsom van deze lijfrente hoger dan € 5.599?": "Is the surrender payment of this annuity higher than € 5.599?",
+"Partner heeft een verzamelinkomen van {{}}. U hebt daarom recht op uitbetaling van een deel van de heffingskortingen. U moet dan wel samen dit verzoek invullen. Ga terug naar het scherm 'Hebt u een fiscale partner?' en kies 'Ja' bij de vraag 'Wil Partner ook een voorlopige aanslag 2025 aanvragen of wijzigen met dit formulier?'.": "Partner has a total income (verzamelinkomen) of {{}}. You are therefore entitled to payment of part of the tax credits. You must, however, fill in this request together. Go back to the screen 'Do you have a tax partner?' and choose 'Yes' for the question 'Does Partner also want to request or change a provisional assessment 2025 with this form?'.",
+"Partner heeft een verzamelinkomen van {{}}. U hebt daarom recht op uitbetaling van een deel van de heffingskortingen. U moet dan wel samen dit verzoek invullen. Ga terug naar het scherm 'Hebt u een fiscale partner?' en kies 'Ja' bij de vraag 'Wil Partner ook een voorlopige aanslag 2026 aanvragen of wijzigen met dit formulier?'.": "Partner has a total income (verzamelinkomen) of {{}}. You are therefore entitled to payment of part of the tax credits. You must, however, fill in this request together. Go back to the screen 'Do you have a tax partner?' and choose 'Yes' for the question 'Does Partner also want to request or change a provisional assessment 2026 with this form?'.",
+"Partner heeft een verzamelinkomen van {{}}. U hebt daarom misschien recht op uitbetaling van een deel van de heffingskortingen. U moet dan wel samen dit verzoek invullen. Ga terug naar het scherm 'Hebt u een fiscale partner?' en kies 'Ja' bij de vraag 'Wil Partner ook een voorlopige aanslag 2027 aanvragen of wijzigen met dit formulier?'.": "Partner has a total income (verzamelinkomen) of {{}}. You may therefore be entitled to payment of part of the tax credits. You do then have to fill in this request together. Go back to the screen 'Do you have a tax partner?' and choose 'Yes' for the question 'Does Partner also want to request or change a provisional assessment 2027 with this form?'."
 }

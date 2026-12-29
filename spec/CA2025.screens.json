@@ -9097,13 +9097,6 @@
         "fipnaam"
        ]
       ]
-     },
-     {
-      "text": "?pgkindpseudopartsain?",
-      "by": {
-       "a1": 0.319,
-       "a2": 0.462
-      }
      }
     ],
     "text": "Voldeed u samen met {{}} aan 1 van de volgende voorwaarden:\n- U had samen een notarieel samenlevingscontract.\n- U had samen een kind.\n- 1 van u heeft een kind van de ander erkend.\n- U was bij een pensioenfonds aangemeld als pensioenpartners.\n- U was samen eigenaar van een woning, waarin u beiden woonde."
@@ -60538,34 +60531,6 @@
     "seen": 498,
     "shown": 117,
     "text": "Aanvragen uitspraak van de Belastingdienst"
-   },
-   {
-    "t": "text",
-    "key": "t:?hlpvfipisregeling?PROFIEL3",
-    "seen": 4,
-    "shown": 0,
-    "text": "?hlpvfipisregeling?PROFIEL3"
-   },
-   {
-    "t": "text",
-    "key": "t:?hlpvfipisregeling?PROFIEL9",
-    "seen": 25,
-    "shown": 0,
-    "text": "?hlpvfipisregeling?PROFIEL9"
-   },
-   {
-    "t": "text",
-    "key": "t:?hlpvfipisregeling?PROFIEL2",
-    "seen": 25,
-    "shown": 0,
-    "text": "?hlpvfipisregeling?PROFIEL2"
-   },
-   {
-    "t": "text",
-    "key": "t:?hlpvfipisregeling?PROFIEL1",
-    "seen": 444,
-    "shown": 0,
-    "text": "?hlpvfipisregeling?PROFIEL1"
    }
   ],
   "pos": 1.5228915662650584
