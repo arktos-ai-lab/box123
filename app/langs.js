@@ -7,7 +7,7 @@ export const PAGES = { start: { nl: '/nl/', en: '/en/' }, about: { nl: '/nl/over
 export const page = (name, l) => (H().hasAttribute('data-built') ? PAGES[name][l] : { start: `/?lang=${l}`, about: `/app/over.html?lang=${l}`, info: `/app/info.html?lang=${l}`, licence: `/app/licence.html?lang=${l}` }[name]);
 const alt = (l) => H().getAttribute('data-alt-' + l);
 // the language of a static page, else the one asked for in the address, else the last one chosen, else Dutch
-export function chosen() { if (LANGS[H().getAttribute('data-lang')]) return H().getAttribute('data-lang'); let l = new URLSearchParams(location.search).get('lang'); if (!LANGS[l]) { try { l = localStorage.getItem('taal'); } catch { l = null; } } return LANGS[l] ? l : 'nl'; }
+export function chosen() { if (LANGS[H().getAttribute('data-lang')]) return H().getAttribute('data-lang'); let l = new URLSearchParams(location.search).get('lang'); if (!LANGS[l]) { try { l = localStorage.getItem('taal'); } catch { l = null; } } return LANGS[l] ? l : 'en'; }   // English is the standard language (user 2026-12-28)
 export function remember(l) { try { localStorage.setItem('taal', l); } catch { /* storage off */ } }
 // the language switch: with two languages a button to the other one, with more a list
 export function switcher(box, now, go) { const other = Object.keys(LANGS).filter((l) => l !== now);

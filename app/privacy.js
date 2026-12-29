@@ -37,7 +37,8 @@ export function privacyMap(screens) { const out = new Map(), code = (k) => k.spl
 export function dummy(kind, n, S) { const t = (k) => (S[k] || k).replace('{n}', n);
   switch (kind) {
     case 'iban': return 'NL91ABNA0417164300';   // the usual documentation example, also in app/examples
-    case 'bsn': case 'rsin': return '111111110';   // passes the 11 test, as the form's own test person
+    case 'bsn': return String((n % 8) + 2).repeat(8) + '0';   // 222222220, 333333330, ...: pass the 11 test and differ from the filer's own 111111110 (partner, child, ex-partner, lender)
+    case 'rsin': return '111111110';   // passes the 11 test
     case 'tin': return '000000000';
     case 'phone': return '0600000000';
     case 'becon': return '000000';

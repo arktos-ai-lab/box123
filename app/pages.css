@@ -17,3 +17,6 @@
 a#lang{margin-left:auto}#back+a#lang{margin-left:0}
 @media(max-width:600px){.land h1{font-size:26px}.land{padding-top:18px}}
 @media print{.sitefoot,.crumbs{display:none}}
+
+/* one footer: the legal lines sit inside the site footer, not as a second block */
+.sitefoot .legal{background:none;border-top:1px solid var(--line);margin-top:14px;padding:12px 0 0}.sitefoot .legal .wrap{padding:0;max-width:none}

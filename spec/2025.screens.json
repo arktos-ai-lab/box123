@@ -7257,30 +7257,6 @@
           "=Bakker"
          ]
         ]
-       },
-       {
-        "text": "Reiskosten {{}}}",
-        "by": {
-         "a1": 3
-        },
-        "vars": [
-         [
-          "=${7*7",
-          "=${Bakker",
-          "=$ {Bakker"
-         ]
-        ]
-       },
-       {
-        "text": "Reiskosten {{}} ${7*7} %s%s}}",
-        "by": {
-         "a1": 1
-        },
-        "vars": [
-         [
-          "=7*7"
-         ]
-        ]
        }
       ],
       "text": "Reiskosten {{}}"
@@ -7586,30 +7562,6 @@
         "inkwerkwg",
         "=0",
         "=Bakker"
-       ]
-      ]
-     },
-     {
-      "text": "Werkgever: {{}}}",
-      "by": {
-       "a1": 3
-      },
-      "vars": [
-       [
-        "=${7*7",
-        "=${Bakker",
-        "=$ {Bakker"
-       ]
-      ]
-     },
-     {
-      "text": "Werkgever: {{}} ${7*7} %s%s}}",
-      "by": {
-       "a1": 1
-      },
-      "vars": [
-       [
-        "=7*7"
        ]
       ]
      }

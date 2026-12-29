@@ -3,6 +3,9 @@
 // The other forms (app/forms.js) open with ?form=<key>; each keeps its own answers in this browser.
 import { chosen, switcher, page } from '/app/langs.js'; import { FORMS } from '/app/forms.js'; import { whichForm, rulingBox } from '/app/which.js'; import { addFooter } from '/app/foot.js';
 const $ = (s) => document.querySelector(s), KEY = 'oefenaangifte-2025', FORM_URL = (l, f) => '/app/index.html?' + (f ? `form=${f}&` : '') + 'lang=' + l; let lang = chosen();
+{ // the root (/) is the English page; ?lang or an earlier choice of another language goes to that language's own page (build/seo.py)
+  const H = document.documentElement; if (H.hasAttribute('data-root')) { let want = new URLSearchParams(location.search).get('lang'); if (!want) { try { want = localStorage.getItem('taal'); } catch { want = null; } }
+    if (want && want !== lang && H.getAttribute('data-alt-' + want)) location.replace(H.getAttribute('data-alt-' + want)); } }
 const mine = (key = KEY) => { try { const s = JSON.parse(localStorage.getItem(key) || 'null'); return s && Array.isArray(s.vals) && s.vals.length ? s : null; } catch { return null; } };
 const el = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [n, v] of Object.entries(a)) if (n === 'onclick') e.onclick = v; else e.setAttribute(n, v); e.append(...k.filter((x) => x != null)); return e; };
 const card = (title, text, onclick, cls, extra) => el('li', cls ? { class: cls } : {}, el('button', { type: 'button', ...(cls === 'off' ? { 'aria-disabled': 'true' } : {}), onclick }, el('b', {}, title), el('span', {}, text), extra || null));
