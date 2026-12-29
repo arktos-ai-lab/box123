@@ -38,8 +38,14 @@
   [
    "April 2026",
    "The documents arrive",
-   "More than a year after my request, I received the documents from the Belastingdienst. Now I could finally do it properly.",
-   ""
+   "More than a year after my request, I received the documents from the Belastingdienst. Now I could finally do it properly. And something else came along, a little gift, more than I asked for: RegelRecht, the government's engine for calculating with laws, is open on GitHub. This site calculates with it.",
+   "{regelrecht|RegelRecht on GitHub}"
+  ],
+  [
+   "December 2026",
+   "Online, with the engine in the open",
+   "Box123 is online. The engine and the law files this site calculates with are open on GitHub, so anyone can check how a result comes about.",
+   "{engine|See the engine on GitHub}"
   ],
   [
    "Now",
