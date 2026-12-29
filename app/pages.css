@@ -20,3 +20,4 @@ a#lang{margin-left:auto}#back+a#lang{margin-left:0}
 
 /* one footer: the legal lines sit inside the site footer, not as a second block */
 .sitefoot .legal{background:none;border-top:1px solid var(--line);margin-top:14px;padding:12px 0 0}.sitefoot .legal .wrap{padding:0;max-width:none}
+.top strong.brand{display:inline-flex;align-items:center;gap:8px}.top img.logo{width:24px;height:24px;flex:none}.top a.brandlink{color:inherit;text-decoration:none}

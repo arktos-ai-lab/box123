@@ -1,5 +1,5 @@
 {
-"at": 99,
+"at": 0,
 "done": [
 "introinvoer/introg",
 "aangeverinvoer/pgaangtitelg",
@@ -31,7 +31,7 @@
 ],
 [
 "g|fiscaalpartnersinvoer_fippan1_fipnaam",
-"Robin"
+"Partner"
 ],
 [
 "g|fiscaalpartnersinvoer_fippan1_fipsain",
@@ -39,7 +39,7 @@
 ],
 [
 "g|fiscaalpartnersinvoer_fippartbsn",
-"123456782"
+"222222220"
 ],
 [
 "g|fiscaalpartnersinvoer_fipgez",
@@ -75,7 +75,7 @@
 ],
 [
 "a|inkomstenuitwerkinvoer_looninvoerlijst1_inkwerkwg",
-"Voorbeeldbedrijf"
+"Werkgever 1"
 ],
 [
 "a|inkomstenuitwerkinvoer_looninvoerlijst1_inkwerknlloon",
@@ -107,7 +107,7 @@
 ],
 [
 "p|inkomstenuitwerkinvoer_looninvoerlijst1_inkwerkwg",
-"Voorbeeldschool"
+"Werkgever 1"
 ],
 [
 "p|inkomstenuitwerkinvoer_looninvoerlijst1_inkwerknlloon",
@@ -151,7 +151,7 @@
 ],
 [
 "g|woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst1_onrzaakgem",
-"Voorbeeldstad"
+"Plaats 1"
 ],
 [
 "g|woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst1_onrzaaksitaangstart",
@@ -203,11 +203,11 @@
 ],
 [
 "g|schuldeninvoer_schuldlijst1_hypnaam",
-"Voorbeeldbank"
+"Geldverstrekker 1"
 ],
 [
 "g|schuldeninvoer_schuldlijst1_hypreknr",
-"HYP000001"
+"000000001"
 ],
 [
 "g|schuldeninvoer_schuldlijst1_hypwon",
@@ -282,8 +282,12 @@
 "Ja"
 ],
 [
+"g|gifteninvoer_aftgiftlijst1_aftgiftcult",
+"Nee"
+],
+[
 "g|gifteninvoer_aftgiftlijst1_aftgiftnaamanbi",
-"BELGISCH RODE KRUIS"
+"Instelling 1"
 ],
 [
 "g|gifteninvoer_aftgiftlijst1_aftgifttot",
@@ -298,6 +302,18 @@
 "Nee"
 ]
 ],
+"dummy": {
+"g|fiscaalpartnersinvoer_fippan1_fipnaam": "Partner",
+"g|fiscaalpartnersinvoer_fippartbsn": "222222220",
+"a|inkomstenuitwerkinvoer_looninvoerlijst1_inkwerkwg": "Werkgever 1",
+"p|inkomstenuitwerkinvoer_looninvoerlijst1_inkwerkwg": "Werkgever 1",
+"g|woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst1_onrzaakpc": "1234AB",
+"g|woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst1_onrzaakhuis": "1",
+"g|woningenandereonroerendezakeninvoer_onroerendezaakinvoerlijst1_onrzaakgem": "Plaats 1",
+"g|schuldeninvoer_schuldlijst1_hypnaam": "Geldverstrekker 1",
+"g|schuldeninvoer_schuldlijst1_hypreknr": "000000001",
+"g|gifteninvoer_aftgiftlijst1_aftgiftnaamanbi": "Instelling 1"
+},
 "count": {
 "g|fiscaalpartnersinvoer/fiptit|||fippan": 1,
 "a|inkomstenuitwerkinvoer/inkwerktit|||looninvoerlijst": 1,

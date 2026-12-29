@@ -67,3 +67,5 @@ table.copy{width:100%;border-collapse:collapse;font-size:14px}table.copy th,tabl
 /* back to the start page from a return (user 2026-12-29) */
 .top a.brandlink{color:inherit;text-decoration:none}.top a.tohome{margin-left:auto;color:var(--blue);font-size:15px}.top a.tohome+button.priv,.top a.tohome+#lang{margin-left:12px}@media print{.top a.tohome{display:none}}
 .busy progress{display:block;width:100%;max-width:360px;height:8px;margin:4px 0 8px;accent-color:var(--bright)}.busy .small{font-size:14px;color:#555}
+.top strong.brand{display:inline-flex;align-items:center;gap:8px}.top img.logo{width:24px;height:24px;flex:none}
+.top a.tohome{border:1px solid var(--blue);border-radius:4px;padding:5px 12px;text-decoration:none;font-weight:600;white-space:nowrap}.top a.tohome::before{content:"\2302\00a0"}.top a.tohome:hover,.top a.tohome:focus{background:var(--blue);color:#fff}

@@ -34,10 +34,18 @@ export function privacyMap(screens) { const out = new Map(), code = (k) => k.spl
   for (const s of screens) walk(s.body, s.key); return out; }
 
 // the made-up value of a kind; n: the number of the block the field is in (employer 1, 2, ...); S: the texts of this site in the page language
-export function dummy(kind, n, S) { const t = (k) => (S[k] || k).replace('{n}', n);
+// one made-up BSN per person, the same on every screen: the filer 111111110, the partner 222222220, child 1, 2, ... 333333330,
+// 444444440, ...; ex-partners and lenders their own series. All pass the 11 test.
+const eleven = (p) => { let t = 0; for (let i = 0; i < 8; i++) t += (9 - i) * +p[i]; const c = t % 11; return c === 10 ? null : p + c; };
+export function bsnOf(id, n) { const c = String(id || '').split('_').pop().replace(/~[be]$/, '');
+  if (/partbsn$/.test(c)) return '222222220';
+  if (/kindbsn$/.test(c)) return n <= 7 ? String(n + 2).repeat(8) + '0' : eleven('3000' + String(n).padStart(4, '0')) || eleven('3001' + String(n).padStart(4, '0'));
+  const base = /alimbsn$/.test(c) ? '5000' : /hyp\w*bsn$/.test(c) ? '6000' : '7000';   // ex-partner, lender, anyone else
+  for (let k = 0; ; k++) { const b = eleven(base + String(n * 10 + k).padStart(4, '0')); if (b) return b; } }
+export function dummy(kind, n, S, id) { const t = (k) => (S[k] || k).replace('{n}', n);
   switch (kind) {
     case 'iban': return 'NL91ABNA0417164300';   // the usual documentation example, also in app/examples
-    case 'bsn': return String((n % 8) + 2).repeat(8) + '0';   // 222222220, 333333330, ...: pass the 11 test and differ from the filer's own 111111110 (partner, child, ex-partner, lender)
+    case 'bsn': return bsnOf(id, n);
     case 'rsin': return '111111110';   // passes the 11 test
     case 'tin': return '000000000';
     case 'phone': return '0600000000';

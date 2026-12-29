@@ -864,14 +864,14 @@
    "id": "lijfrente",
    "slug": "annuity-lijfrente-premiums-as-an-expat",
    "title": "Annuity (lijfrente) premiums as an expat",
-   "desc": "No Dutch employer pension, or a small one? Annuity premiums can be deductible within your annual allowance. The 2025 calculation.",
-   "answer": "Premiums for an annuity (lijfrente) are deductible as far as you have room in your annual allowance (jaarruimte). That works for residents and for qualifying non-resident taxpayers. In 2025 the annual allowance is 30% of your 2024 income above € 18.475, counting income up to € 137.800, minus a reduction for pension you build up through work.",
+   "desc": "No Dutch employer pension, or a small one? Annuity premiums can be deductible within your annual margin (jaarruimte). The 2025 calculation.",
+   "answer": "Premiums for an annuity (lijfrente) are deductible as far as you have room in your annual margin (jaarruimte). That works for residents and for qualifying non-resident taxpayers. In 2025 the annual margin is 30% of your 2024 income above € 18.475, counting income up to € 137.800, minus a reduction for pension you build up through work.",
    "body": [
     "## Why it matters for expats",
-    "Many expats have no Dutch employer pension, or only a short one. The annual allowance lets you save for retirement with tax relief: you deduct the premiums now and pay tax on the annuity payments later.",
-    "## The annual allowance",
+    "Many expats have no Dutch employer pension, or only a short one. The annual margin lets you save for retirement with tax relief: you deduct the premiums now and pay tax on the annuity payments later.",
+    "## The annual margin",
     "The room for 2025 is based on your income in 2024: 30% of the income above € 18.475, counting income up to € 137.800 at most. A reduction is taken off for pension you built up through your job in 2024. The Belastingdienst (the Dutch tax authority) has a tool that does the calculation.",
-    "Room you did not use in the previous 10 years can be used as well (carried-forward annual allowance), up to € 42.108 in 2025.",
+    "Room you did not use in the previous 10 years, the reserve margin (reserveringsruimte), can be used as well, up to € 42.108 in 2025.",
     "## Who can deduct",
     "- Residents of the Netherlands.\n- Qualifying non-resident taxpayers. See [qualifying non-resident taxpayer](guide:qualifying).",
     "Non-residents who do not qualify cannot deduct annuity premiums in the Netherlands.",
@@ -1053,7 +1053,7 @@
     "Chiara arrives on 1 July 2025 and lives here for half the year. The maximum general tax credit of € 3.068 becomes at most about € 1.534 for her. Her labour tax credit is not cut in half: it depends on the income from work she earns in the Netherlands from July to December."
    ],
    "fill": [
-    "You do not enter the credits yourself; you enter dates and income. The practice [income tax return 2025](form:2025) and [C form](form:CA2025) show the credits in the calculation at the end. The practice [M form](form:MIG2025) shows the total income (verzamelinkomen) only, as the practice M form of the Belastingdienst does."
+    "You do not enter the credits yourself; you enter dates and income. The practice [income tax return 2025](form:2025) and [C form](form:CA2025) show the credits in the calculation at the end. The practice [M form](form:MIG2025) shows the aggregate income (verzamelinkomen) only, as the practice M form of the Belastingdienst does."
    ],
    "sources": [
     "IB 2.7",

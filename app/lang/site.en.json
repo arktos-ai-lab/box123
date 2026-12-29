@@ -57,7 +57,7 @@
 
  "est": "This is an estimate. In our tests {what} matched the official practice form to the euro in {same} of {total} test returns ({pct}%).",
  "est_amount": "the outcome",
- "est_income": "the total income",
+ "est_income": "the aggregate income",
  "est_copy": "Copy your answers, not this amount: the Belastingdienst calculates your tax itself. If its result differs from ours, trust the Belastingdienst's and compare your answers line by line with the copy sheet.",
  "rules": "{year} rules, checked against the official practice form on {date}.",
  "general": "General information, built from public information.",
