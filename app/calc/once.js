@@ -28,21 +28,29 @@ export function calculator(module, { laws, outputs }, shapes) {
     groups.forEach((g, i) => { if (!g.some((p) => CARE.some((k) => +(p[k] || 0)))) return; const without = g.map((p) => ({ ...p, ...Object.fromEntries(CARE.map((k) => [k, 0])) })); for (const p of g) if (p.bsn !== NOBODY) { jobs.push([`${i}|${p.bsn}`, without, p.bsn]); to.set(`${i}|${p.bsn}`, p); } });
     if (jobs.length) for (const [k, a] of Object.entries(ask(['toon_gecombineerde_inkomensheffing'], jobs))) { if (a.error) throw new Error(a.error); to.get(k).inkomensheffing_zonder_zorgkosten = a.outputs.toon_gecombineerde_inkomensheffing; }
   };
+  const PAY = ['toon_te_betalen'], caseOf = (answers) => toCase(answers, shapes);
+  const group = (case_, s) => { const given = case_.divide || {}, share = Object.fromEntries(KEYS.map((k, i) => [k, float(s[i])])); return people({ ...case_, divide: { ...given, alim: share.alimentatie, weekend: share.weekend, studie: share.studie, restant: share.restant } }, Object.fromEntries(JOINT.map((k) => [k, share[k]]))); };
+  // The engine's figures for some splits of one return: per split the outputs per person. full: all figures, else only the amount to
+  // pay, which is all the search compares (about half the engine's work per case). made: the records of a split already made here,
+  // with the care costs factor in them. Runs on this engine or in a helper (app/calc/pool.js), which makes its own records.
+  const work = ({ answers, splits, full }, case_ = caseOf(answers), made = new Map()) => {
+    const groups = splits.map((s) => made.get(s.join()) || group(case_, s)); whatIf(groups.filter((g, i) => !made.has(splits[i].join()))); splits.forEach((s, i) => made.set(s.join(), groups[i]));
+    const got = ask(full ? outputs : PAY, groups.flatMap((g, i) => g.filter((p) => p.bsn !== NOBODY).map((p) => [`${i}|${p.bsn}`, g, p.bsn]))), out = Object.fromEntries(splits.map((s) => [s.join(), {}]));
+    for (const [k, a] of Object.entries(got)) { if (a.error) throw new Error(a.error); const [i, bsn] = k.split('|'); out[splits[i].join()][bsn] = a.outputs; }
+    return out;
+  };
 
-  return ({ answers, split }) => {
-    const case_ = toCase(answers, shapes), given = case_.divide || {}, known = new Map(); let first;
-    const solve = (splits) => {
-      const fresh = splits.filter((s) => !known.has(s.join())), groups = fresh.map((s) => { const share = Object.fromEntries(KEYS.map((k, i) => [k, float(s[i])])); return people({ ...case_, divide: { ...given, alim: share.alimentatie, weekend: share.weekend, studie: share.studie, restant: share.restant } }, Object.fromEntries(JOINT.map((k) => [k, share[k]]))); });
-      if (groups.length) {
-        whatIf(groups); first ??= groups[0];
-        const got = ask(outputs, groups.flatMap((g, i) => g.filter((p) => p.bsn !== NOBODY).map((p) => [`${i}|${p.bsn}`, g, p.bsn])));
-        fresh.forEach((s) => known.set(s.join(), {}));
-        for (const [k, a] of Object.entries(got)) { if (a.error) throw new Error(a.error); const [i, bsn] = k.split('|'); known.get(fresh[i].join())[bsn] = a.outputs; }
-      }
-      return splits.map((s) => add(Object.values(known.get(s.join())).map((o) => o.toon_te_betalen)));
+  // One return as a generator: it yields the splits the engine must work out ({answers, splits, full}, with case_ and made for work()
+  // here) and gets their figures back, so the same steps run on this engine (figures below) or spread over several (app/calc/pool.js).
+  const steps = function* ({ answers, split }) {
+    const case_ = caseOf(answers), known = new Map(), made = new Map();   // known: per split the outputs per person, all figures or only the amount to pay
+    const solve = function* (splits, full) {
+      const fresh = splits.filter((s) => !known.has(s.join()) || (full && !known.get(s.join()).full));
+      if (fresh.length) { const got = yield { answers, splits: fresh, full, case_, made }; fresh.forEach((s) => known.set(s.join(), { full, out: got[s.join()] })); }
+      return splits.map((s) => add(Object.values(known.get(s.join()).out).map((o) => o.toon_te_betalen)));
     };
-    const half = KEYS.map((k) => +(split?.[k] ?? 50)); solve([half]);
-    const at = Object.values(known.get(half.join())), couple = PARTNER in known.get(half.join()), joined = answers.map((a) => a.id).join('');
+    const half = KEYS.map((k) => +(split?.[k] ?? 50)); yield* solve([half], true); const first = made.get(half.join()) ?? group(case_, half);
+    const at = Object.values(known.get(half.join()).out), couple = PARTNER in known.get(half.join()).out, joined = answers.map((a) => a.id).join('');
     let items = {};
     if (couple) {
       for (const k of JOINT) items[k] = add(at.flatMap((o) => AMOUNT[k].map((n) => n[0] === '-' ? -o['toon_' + n.slice(1)] : o['toon_' + n]))) / 100;   // '-': taken off (a pre-2001 policy payout is in saldo_eigen_woning but not divided, LS_r42_a5)
@@ -58,12 +66,22 @@ export function calculator(module, { laws, outputs }, shapes) {
     if (Object.keys(items).length && !split) for (const [n, step] of [[0, 25, 50, 75, 100], [-10, 10], [-5, 5], [-1, 1]].entries()) for (let round = 0; round < 6; round++) {
       const near = new Map([[best.join(), best]]);
       KEYS.forEach((k, i) => { if (k in items) for (const d of step) { const s = best.with(i, n ? Math.min(100, Math.max(0, best[i] + d)) : d); if (!near.has(s.join())) near.set(s.join(), s); } });
-      const list = [...near.values()].sort((a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i]; return 0; }), tried = solve(list), now = tried[list.indexOf(best)], low = Math.min(...tried);
+      const list = [...near.values()].sort((a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i]; return 0; }), tried = yield* solve(list, false), now = tried[list.indexOf(best)], low = Math.min(...tried);
       if (low >= now) break;
       best = list[tried.indexOf(low)];
     }
-    const figures = {}; for (const [bsn, o] of Object.entries(known.get(best.join()))) figures[bsn === PARTNER ? 'p' : 'a'] = Object.fromEntries(Object.entries(o).filter(([k, v]) => k.startsWith('toon_') && typeof v === 'number').map(([k, v]) => [k.slice(5), v / 100]));
+    yield* solve([best], true);   // all figures of the split found (nothing new to work out when it is the even split)
+    const figures = {}; for (const [bsn, o] of Object.entries(known.get(best.join()).out)) figures[bsn === PARTNER ? 'p' : 'a'] = Object.fromEntries(Object.entries(o).filter(([k, v]) => k.startsWith('toon_') && typeof v === 'number').map(([k, v]) => [k.slice(5), v / 100]));
     if (answers.some((a) => a.id.endsWith('_aanvgeginkdremp') && a.v === 'Ja')) delete figures.p; // what the partner earned was only asked for thresholds and credits; the partner files a return of their own
     return { people: figures, split: Object.fromEntries(KEYS.map((k, i) => [k, best[i]]).filter(([k]) => k in items)), items };
   };
+
+  // The same question twice is answered once: the result, split and print screens ask the same, and the steps of app/forms/calc.js
+  // repeat their small sums (a wage of 50,000) on every request. Each caller gets its own copy.
+  const memo = new Map(), keep = (key, got) => { memo.delete(key); memo.set(key, got); if (memo.size > 200) memo.delete(memo.keys().next().value); return structuredClone(got); };
+  const keyOf = ({ answers, split }) => JSON.stringify([answers, split ?? null]);
+  const figures = (asked) => { const key = keyOf(asked); if (memo.has(key)) return keep(key, memo.get(key));
+    const run = steps(asked); let r = run.next(); while (!r.done) r = run.next(work(r.value, r.value.case_, r.value.made)); return keep(key, r.value); };
+  Object.assign(figures, { steps, work, caseOf, keyOf, memo, keep });   // for app/calc/pool.js
+  return figures;
 }

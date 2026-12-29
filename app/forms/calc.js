@@ -11,6 +11,11 @@
 // These need the engine (app/calc/, app/engine/, owned by the IH calculation work): listed for that work, not changed here.
 import { FORMS } from '../forms.js';
 const BORN = { a: 'aangeverinvoer_pgaanggebd', p: 'partnerinvoer_pgpartgebd' };
+// A couple's figures at the even split, without the search for the cheapest one (app/calc/once.js): for the steps below that read only
+// the profit, the entrepreneur's deduction or the travel deduction of a person. Those come before the joint items a couple divides
+// (art. 2.17 Wet IB 2001: own home, box 2, box 3, personal deductions, dividend tax), so every split gives the same figure; the search
+// made each such step take seconds for a couple (checked on every recorded walk, 2026-12-29: no result changed).
+const EVEN = {};
 const CREDITS = ['algemene_heffingskorting', 'arbeidskorting', 'ouderenkorting', 'alleenstaande_ouderenkorting', 'jonggehandicaptenkorting'];
 const amount = (v) => Number(String(v ?? '').replace(/\./g, '')) || 0;
 // VA: every income with Dutch wage tax (a wage in the Netherlands, a Dutch pension, annuity or benefit) and the field of the
@@ -278,7 +283,7 @@ const ovOnly = (answers) => { const rows = new Set(answers.filter((a) => /_inkwe
 //   (ovOnly takes it out of box 1): LG_r21_2025btl_t_winst, t_mdg: 2,209, 2026: 2,249, 2027: 2,291, the travel caps of those years;
 // - a profit as entrepreneur abroad counts after the MKB exemption (12.7%, whole euros up; LG_r2_2025btl_01: 3,600 less 458).
 const worldFix = (before, answers, calc) => { const add = new Map();
-  if (answers !== before) { let g = null; try { g = calc({ answers: travelCap(before, calc), split: null }).people; } catch { /* no correction */ }
+  if (answers !== before) { let g = null; try { g = calc({ answers: travelCap(before, calc), split: EVEN }).people; } catch { /* no correction */ }
     for (const w of ['a', 'p']) if (g?.[w]?.reisaftrek) add.set(w, -g[w].reisaftrek); }
   const mkb = answers.filter((a) => /_aanvgegkwalifvamkb$/.test(a.id) && amount(a.v));
   if (mkb.length) { let pct = 0; try { pct = calc({ answers: [{ who: 'a', id: BORN.a, type: 'text', v: '01-01-1980', text: null }, ...WAGE(50000)], split: null }).people.a.percentage_mkb_winstvrijstelling || 0; } catch { /* none */ }
@@ -379,7 +384,7 @@ const foreignProfit = (answers, calc) => { let out = answers;
     const rows = new Map(); for (const a of answers) { const m = MDG.exec(a.id); if (a.who === who && m) { if (!rows.has(m[2])) rows.set(m[2], {}); rows.get(m[2])[a.id.slice(m[0].length)] = a.v; } }
     const biz = [...rows.values()].filter((r) => amount(r.inkwinstondbdrg)), abroad = biz.filter((r) => (r.inkwinstland || 'NLD') !== 'NLD');
     if (!abroad.length) continue;
-    let winst; try { winst = calc({ answers: out, split: null }).people[who]?.belastbare_winst; } catch { continue; }
+    let winst; try { winst = calc({ answers: out, split: EVEN }).people[who]?.belastbare_winst; } catch { continue; }
     if (!winst) continue;
     const part = Math.round(winst * abroad.reduce((t, r) => t + amount(r.inkwinstondbdrg), 0) / biz.reduce((t, r) => t + amount(r.inkwinstondbdrg), 0));
     out = [...out, { who, id: 'vawinstbuitenlandinvoer_wbuitvrij', type: 'radio', v: 'Ja', text: null }, { who, id: 'vawinstbuitenlandinvoer_wbuitvrijpan1_wbuitvrijval', type: 'amount', v: String(part), text: null }, { who, id: 'vawinstbuitenlandinvoer_wbuitvrijpan1_wbuitvrijkoers', type: 'text', v: '1', text: null }]; }
@@ -427,14 +432,14 @@ const zwParts = (answers) => { const hits = answers.filter((a) => ZW_PARTS.test(
 const bizShare = (answers, calc) => { let out = answers;
   for (const a of answers.filter((x) => /_wondaftperc$/.test(x.id) && x.v !== '')) {
     if (!answers.some((x) => x.who === a.who && /_inkwinstland$/.test(x.id) && x.v && x.v !== 'NLD')) continue;
-    let all; try { all = calc({ answers, split: null }).people[a.who]; } catch { continue; }
+    let all; try { all = calc({ answers, split: EVEN }).people[a.who]; } catch { continue; }
     const pct = Number(String(a.v).replace(',', '.')), X = all?.ondernemersaftrek; if (X == null || !Number.isFinite(pct)) continue;
     const put = (k, v) => ({ who: a.who, id: 'vawinstaftrekinvoer_inkwinst' + k, type: 'amount', v: String(v), text: null });
     out = [...out, put('ondaftrekdeel', Math.round(X * pct / 100)), put('ondaftrektotaal', X)];
     // the foreign businesses count in the world income at what is left of the taxable profit of all businesses, after the Dutch
     // part (LG_r23_2025btl_t_winst2: -14,787 for both, -7,394 in the Netherlands, -7,393 abroad); their MKB exemption joins the
     // base of the rate cut only when the profit of all businesses after the deduction is positive (form: 19,338 + 8,400 + 18,068)
-    let nl; try { nl = calc({ answers: abroad(out), split: null }).people[a.who]?.belastbare_winst; } catch { continue; }
+    let nl; try { nl = calc({ answers: abroad(out), split: EVEN }).people[a.who]?.belastbare_winst; } catch { continue; }
     if (nl == null) continue;
     out = [...out, put('btlnetto', Math.round((all.belastbare_winst || 0) - nl)), ...((all.winst_na_ondernemersaftrek || 0) <= 0 ? [put('btlgeenmkb', 1)] : [])]; }
   return out; };
