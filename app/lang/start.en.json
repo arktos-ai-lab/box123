@@ -30,15 +30,15 @@
    "For people who lived abroad and had income from the Netherlands (C form)."
   ]
  },
- "h_va": "Apply for or change a provisional assessment",
- "s_va": "With a provisional assessment you get money back or pay every month, instead of everything after the return.",
+ "h_va": "Apply for or change a provisional tax assessment",
+ "s_va": "With a provisional tax assessment you get money back or pay every month, instead of everything after the return.",
  "va": {
   "NL": [
-   "Provisional assessment {year}",
+   "Provisional tax assessment {year}",
    "You live in the Netherlands."
   ],
   "BTL": [
-   "Provisional assessment {year}, living outside the Netherlands",
+   "Provisional tax assessment {year}, living outside the Netherlands",
    "You do not live in the Netherlands and have income from the Netherlands."
   ]
  },

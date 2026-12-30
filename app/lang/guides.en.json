@@ -134,7 +134,7 @@
    "https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/content/kan-ik-nog-uitstel-aanvragen-belastingaangifte"
   ],
   "va": [
-   "Belastingdienst: why apply for a provisional assessment (in Dutch)",
+   "Belastingdienst: why apply for a provisional tax assessment (in Dutch)",
    "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/waarom-zou-ik-een-voorlopige-aanslag-aanvragen"
   ],
   "vdb": [
@@ -372,7 +372,7 @@
     "When you emigrate, the Belastingdienst can impose a protective assessment (conserverende aanslag). It records the tax on the value of certain things you take with you: pension rights built up with tax relief, annuity (lijfrente) products whose premiums you deducted, and a substantial interest of 5% or more in a company.",
     "You do not pay this assessment straight away. You pay if, for example, you surrender (cash in) the pension or annuity in the years that follow. For pension and annuity you can usually ask for the remaining amount to be cancelled after 10 years. For a substantial interest the assessment does not lapse. See [pension and annuity when you emigrate](guide:pension-emig).",
     "## Also in the year you leave",
-    "- Tax credits are reduced in proportion to the months you lived here, except the labour tax credit. See [tax credits for part of the year](guide:credits).\n- National insurance contributions usually stop when you emigrate. See [national insurance for part of the year](guide:nic).\n- A Dutch home you keep: see [keeping your Dutch home](guide:keep-home) and [mortgage interest relief](guide:mortgage).\n- A provisional assessment with monthly refunds for 2025 is set off in the final assessment. Change it when you leave; see [provisional assessment](guide:va).",
+    "- Tax credits are reduced in proportion to the months you lived here, except the labour tax credit. See [tax credits for part of the year](guide:credits).\n- National insurance contributions usually stop when you emigrate. See [national insurance for part of the year](guide:nic).\n- A Dutch home you keep: see [keeping your Dutch home](guide:keep-home) and [mortgage interest relief](guide:mortgage).\n- A provisional tax assessment with monthly refunds for 2025 is set off in the final assessment. Change it when you leave; see [provisional tax assessment](guide:va).",
     "## Deadline",
     "The M form for 2025 is due before 1 July 2026."
    ],
@@ -427,7 +427,7 @@
     "If Lukas lived and worked in Germany and only owned a holiday home in Zeeland, he would file the C form for box 3 on that home, without the advantages of the 90% rule."
    ],
    "fill": [
-    "In the [C form](form:CA2025), Personal details asks whether you were insured for Dutch national insurance, whether 90% or more of your income was taxed in the Netherlands, and whether you send an income statement. Wages go on Income from employment, a Dutch property on Homes and other properties, and a provisional assessment you already had on Provisional assessment 2025."
+    "In the [C form](form:CA2025), Personal details asks whether you were insured for Dutch national insurance, whether 90% or more of your income was taxed in the Netherlands, and whether you send an income statement. Wages go on Income from employment, a Dutch property on Homes and other properties, and a provisional tax assessment you already had on Provisional tax assessment 2025."
    ],
    "sources": [
     "c",
@@ -491,26 +491,26 @@
   {
    "id": "va",
    "slug": "provisional-assessment-monthly-refund",
-   "title": "Provisional assessment: get your refund every month",
-   "desc": "A provisional assessment spreads your expected refund or payment over the year, for example for mortgage interest. How it works.",
-   "answer": "A provisional assessment (voorlopige aanslag) spreads your expected refund or payment over the year. If you expect money back, for example because of mortgage interest, you can receive it monthly instead of after filing. The return later settles the difference.",
+   "title": "Provisional tax assessment: get your refund every month",
+   "desc": "A provisional tax assessment spreads your expected refund or payment over the year, for example for mortgage interest. How it works.",
+   "answer": "A provisional tax assessment (voorlopige aanslag) spreads your expected refund or payment over the year. If you expect money back, for example because of mortgage interest, you can receive it monthly instead of after filing. The return later settles the difference.",
    "body": [
     "## How it works",
     "You estimate your income and deductible items for the year. The Belastingdienst (the Dutch tax authority) works out what you will probably pay or get back after the payroll tax your employer withholds. A refund is paid in monthly parts for the rest of the year; an amount to pay is collected in monthly instalments.",
     "After the year ends you file the return as usual. The final assessment takes the provisional amounts into account, so you only pay or receive the difference.",
     "## When it is useful",
-    "- You have an owner-occupied home with a mortgage: the interest deduction comes back monthly.\n- You pay annuity (lijfrente) premiums or have other deductible items.\n- You have income without payroll tax, such as profit or foreign wages, and want to avoid a large bill afterwards.\n- Your situation changes, for example because you move abroad. Change the provisional assessment so it matches.",
+    "- You have an owner-occupied home with a mortgage: the interest deduction comes back monthly.\n- You pay annuity (lijfrente) premiums or have other deductible items.\n- You have income without payroll tax, such as profit or foreign wages, and want to avoid a large bill afterwards.\n- Your situation changes, for example because you move abroad. Change the provisional tax assessment so it matches.",
     "## Two versions",
     "There is one form for people who live in the Netherlands and one for people who live abroad and have Dutch income. Our practice forms cover 2025, 2026 and 2027 in both versions.",
     "## Keep it up to date",
-    "If your income or situation changes, change the provisional assessment. Otherwise you may have to pay back money in the final assessment, possibly with tax interest."
+    "If your income or situation changes, change the provisional tax assessment. Otherwise you may have to pay back money in the final assessment, possibly with tax interest."
    ],
    "example": [
     "Tom lives in the Netherlands and earns € 60.000. In 2025 he pays € 12.000 mortgage interest on his home, which has a WOZ value of € 400.000. The notional rental value (eigenwoningforfait) is 0,35% of € 400.000, or € 1.400. His net deduction is € 10.600.",
-    "His income is in the second bracket, so the deduction saves 37,48%: about € 3.973. With a provisional assessment requested at the start of the year, that is roughly € 331 a month, instead of one sum after he files his tax return in 2026."
+    "His income is in the second bracket, so the deduction saves 37,48%: about € 3.973. With a provisional tax assessment requested at the start of the year, that is roughly € 331 a month, instead of one sum after he files his tax return in 2026."
    ],
    "fill": [
-    "In the practice [provisional assessment 2026](form:VA2026NL): your expected wage on Income from employment, the home on Homes and other properties, the loan and interest on Mortgages and other debts, annuity premiums on Payments for annuities. The screen Provisional assessments 2026 asks what you already have. Living abroad: [provisional assessment 2026, living outside the Netherlands](form:VA2026BTL)."
+    "In the practice [provisional tax assessment 2026](form:VA2026NL): your expected wage on Income from employment, the home on Homes and other properties, the loan and interest on Mortgages and other debts, annuity premiums on Payments for annuities. The screen Provisional tax assessments 2026 asks what you already have. Living abroad: [provisional tax assessment 2026, living outside the Netherlands](form:VA2026BTL)."
    ],
    "sources": [
     "va",
@@ -542,7 +542,7 @@
     "The law requires the deadline to be at least one month after the invitation. If you miss it, the Belastingdienst first sends a reminder, then a formal demand (aanmaning) with a new term of 10 working days. If that passes too, it can impose a fine and estimate your income itself. For 2025 the law caps this fine at € 6.709. The Belastingdienst can also stop paying a provisional refund.",
     "## Earlier years",
     "Were you not invited, but are you due a refund for an earlier year? You can still file, with that year's form and rules. For the C form the Belastingdienst says you can file up to 5 years back: the return for 2021 until 31 December 2026, the return for 2025 until 31 December 2030. Paper M forms for 2021 to 2025 can be requested from the Belastingdienst.",
-    "Our practice forms show the 2025 rules, and the provisional assessment for 2025 to 2027.",
+    "Our practice forms show the 2025 rules, and the provisional tax assessment for 2025 to 2027.",
     "## How long the Belastingdienst can take",
     "The Belastingdienst has 3 years to impose the final assessment: for 2025, until 31 December 2028. Any extension you had is added to that term.",
     "## Small amounts",
@@ -679,7 +679,7 @@
     "Nadia lives in Antwerp and works full time in Rotterdam. She earns € 42.000 there and has no Belgian income. All her income is taxed in the Netherlands, so she is a qualifying non-resident taxpayer. In her Dutch C form she can deduct the mortgage interest on her home in Antwerp as an owner-occupied home."
    ],
    "fill": [
-    "In the [C form](form:CA2025): Personal details for insurance, the 90% question and the income statement; Income from employment for the Dutch wage; Homes and other properties and Mortgages and other debts for your home abroad if you qualify. For monthly relief during the year: [provisional assessment 2026, living outside the Netherlands](form:VA2026BTL)."
+    "In the [C form](form:CA2025): Personal details for insurance, the 90% question and the income statement; Income from employment for the Dutch wage; Homes and other properties and Mortgages and other debts for your home abroad if you qualify. For monthly relief during the year: [provisional tax assessment 2026, living outside the Netherlands](form:VA2026BTL)."
    ],
    "sources": [
     "be",
@@ -839,7 +839,7 @@
     "Her net deduction is € 6.640, worth up to 37,48%: about € 2.489. In November she buys a home in Lyon. As she does not qualify as a non-resident taxpayer, the Lyon mortgage does not count in the Netherlands."
    ],
    "fill": [
-    "In the [M form](form:MIG2025) or the [C form](form:CA2025): Homes and other properties and Mortgages and other debts. For monthly relief during the year: [provisional assessment 2026, living outside the Netherlands](form:VA2026BTL), Mortgages and other debts."
+    "In the [M form](form:MIG2025) or the [C form](form:CA2025): Homes and other properties and Mortgages and other debts. For monthly relief during the year: [provisional tax assessment 2026, living outside the Netherlands](form:VA2026BTL), Mortgages and other debts."
    ],
    "sources": [
     "IB 3.111",
@@ -886,7 +886,7 @@
     "Her income is in the second bracket, taxed at 37,48%, so the deduction saves about € 3.748."
    ],
    "fill": [
-    "In the [income tax return 2025](form:2025), the [M form](form:MIG2025) or the [C form](form:CA2025): Payments for annuities. For monthly relief during the year: [provisional assessment 2026](form:VA2026NL), Payments for annuities."
+    "In the [income tax return 2025](form:2025), the [M form](form:MIG2025) or the [C form](form:CA2025): Payments for annuities. For monthly relief during the year: [provisional tax assessment 2026](form:VA2026NL), Payments for annuities."
    ],
    "sources": [
     "IB 3.124",
