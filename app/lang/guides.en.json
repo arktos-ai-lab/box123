@@ -458,7 +458,7 @@
     "- You live in a member state of the EU, in Liechtenstein, Norway, Iceland or Switzerland, or on Bonaire, Sint Eustatius or Saba.\n- At least 90% of your worldwide income is taxed in the Netherlands. Worldwide income means your income from the Netherlands and abroad together, measured by Dutch rules.\n- Or: you have a pension or benefit from the Netherlands and pay no tax in your own country because your total income is low.\n- You send an income statement (inkomensverklaring), signed by the tax authority of the country you live in. You do not need one if you were already a qualifying non-resident taxpayer in 2024.",
     "If you have a partner, the 90% test can be met on your joint income.",
     "## What you gain",
-    "- Your partner can be your tax partner, so you can divide joint income and deductible items. See [tax partners](guide:partners).\n- Your main residence abroad counts as an owner-occupied home, so mortgage interest on it can be deductible in the Netherlands. See [mortgage interest relief](guide:mortgage).\n- Payments for annuities (lijfrente) and other income provisions are deductible. See [annuity premiums](guide:lijfrente).\n- Personal deductions, such as healthcare costs and gifts, apply.\n- You get the tax part of all tax credits, as a resident does.",
+    "- Your partner can be your tax partner, so you can divide joint income and deductible items. See [tax partners](guide:partners).\n- Your main residence abroad counts as an owner-occupied home, so mortgage interest on it can be deductible in the Netherlands. See [mortgage interest relief](guide:mortgage).\n- Payments for annuities (lijfrente) and other income provisions are deductible. See [annuity premiums](guide:lijfrente).\n- Personal deductions, such as healthcare costs and donations, apply.\n- You get the tax part of all tax credits, as a resident does.",
     "There is one limit: you only get a benefit if you do not already get a comparable one in your country of residence.",
     "## One year at a time",
     "Qualifying status applies per calendar year. In a year you move to or from the Netherlands, the M form asks the same questions for the months you lived abroad.",
@@ -506,7 +506,7 @@
     "If your income or situation changes, change the provisional tax assessment. Otherwise you may have to pay back money in the final assessment, possibly with tax interest."
    ],
    "example": [
-    "Tom lives in the Netherlands and earns € 60.000. In 2025 he pays € 12.000 mortgage interest on his home, which has a WOZ value of € 400.000. The notional rental value (eigenwoningforfait) is 0,35% of € 400.000, or € 1.400. His net deduction is € 10.600.",
+    "Tom lives in the Netherlands and earns € 60.000. In 2025 he pays € 12.000 mortgage interest on his home, which has a WOZ value of € 400.000. The imputed rental value (eigenwoningforfait) is 0,35% of € 400.000, or € 1.400. His net deduction is € 10.600.",
     "His income is in the second bracket, so the deduction saves 37,48%: about € 3.973. With a provisional tax assessment requested at the start of the year, that is roughly € 331 a month, instead of one sum after he files his tax return in 2026."
    ],
    "fill": [
@@ -797,7 +797,7 @@
     "Whether a home abroad counts in the Netherlands depends on qualifying non-resident status. See [mortgage interest relief when you move abroad](guide:mortgage)."
    ],
    "example": [
-    "Joost and Emma move to Canada on 1 June 2025. Their home in Haarlem stands empty and is for sale; it is sold in March 2026. Until the sale it counts as their owner-occupied home. They deduct the mortgage interest in their M form for 2025 and in their C form for 2026. For January to May 2025, when they lived there, the notional rental value is added; for the empty months it is not."
+    "Joost and Emma move to Canada on 1 June 2025. Their home in Haarlem stands empty and is for sale; it is sold in March 2026. Until the sale it counts as their owner-occupied home. They deduct the mortgage interest in their M form for 2025 and in their C form for 2026. For January to May 2025, when they lived there, the imputed rental value is added; for the empty months it is not."
    ],
    "fill": [
     "In the [M form](form:MIG2025) and the [C form](form:CA2025), the home goes on Homes and other real estate, and the loan and interest on Mortgages and other debts."
@@ -827,7 +827,7 @@
    "answer": "After you move abroad, mortgage interest on your Dutch home stays deductible only while the home still counts as your owner-occupied home, for example while it stands empty and is for sale. Interest on a home abroad is deductible in the Netherlands only if you are a qualifying non-resident taxpayer.",
    "body": [
     "## The deduction in brief",
-    "Mortgage interest on an owner-occupied home is deductible in box 1. A notional rental value (eigenwoningforfait) is added: 0,35% of the WOZ value for homes between € 75.000 and € 1.330.000 in 2025. In 2025 the deduction saves at most 37,48%, even if part of your income is taxed at 49,50%. For loans taken out from 2013, the loan must be repaid in full within 30 years, at least on an annuity-style or linear basis.",
+    "Mortgage interest on an owner-occupied home is deductible in box 1. A imputed rental value (eigenwoningforfait) is added: 0,35% of the WOZ value for homes between € 75.000 and € 1.330.000 in 2025. In 2025 the deduction saves at most 37,48%, even if part of your income is taxed at 49,50%. For loans taken out from 2013, the loan must be repaid in full within 30 years, at least on an annuity-style or linear basis.",
     "## Your Dutch home after you leave",
     "- Empty and for sale: still an owner-occupied home for up to three years after the year it was last your home. See [keeping your Dutch home](guide:keep-home).\n- Let or used as a holiday home: no longer owner-occupied. The interest is not deductible; the home goes to box 3, where the loan reduces the base.\n- Temporary absence: on request it can stay owner-occupied.",
     "Interest paid in advance for a period after you stopped living in the Netherlands is not deductible.",
@@ -835,7 +835,7 @@
     "A home abroad is an owner-occupied home for Dutch tax only if you are a qualifying non-resident taxpayer. The same conditions apply as for residents, including the repayment rules for loans from 2013. If you do not qualify, your home abroad plays no part in your Dutch return. See [qualifying non-resident taxpayer](guide:qualifying)."
    ],
    "example": [
-    "Lisa leaves for France on 1 July 2025 and keeps her flat in Leiden empty and for sale. The WOZ value is € 320.000 and she pays € 7.200 interest in 2025. For January to June, when she lived there, the notional rental value is 0,35% × € 320.000 × 6/12 = € 560.",
+    "Lisa leaves for France on 1 July 2025 and keeps her flat in Leiden empty and for sale. The WOZ value is € 320.000 and she pays € 7.200 interest in 2025. For January to June, when she lived there, the imputed rental value is 0,35% × € 320.000 × 6/12 = € 560.",
     "Her net deduction is € 6.640, worth up to 37,48%: about € 2.489. In November she buys a home in Lyon. As she does not qualify as a non-resident taxpayer, the Lyon mortgage does not count in the Netherlands."
    ],
    "fill": [
@@ -919,7 +919,7 @@
     "This income is taxed at the highest rate, but the assessment is protective: the Belastingdienst (the Dutch tax authority) records the amount and does not collect it.",
     "## When you pay",
     "You pay all or part of the assessment if, in the years after you leave, you for example surrender the pension or annuity, or transfer it to a foreign insurer that the Belastingdienst does not recognise. For pension and annuity you can usually ask for the remainder to be cancelled after 10 years. For a substantial interest, the assessment does not lapse.",
-    "Surrendering an annuity can also lead to revision interest of 20% of the value.",
+    "Surrendering an annuity can also lead to penalty interest of 20% of the value.",
     "## Moving within the EU or EEA",
     "If you move to another EU or EEA country, payment of the protective assessment is deferred automatically.",
     "## Tax on the payments later",
@@ -1007,7 +1007,7 @@
     "## A year with a move",
     "If one of you moves during the year, you are tax partners for the period you both lived in the Netherlands. Partners for part of the year can normally choose to be treated as partners for the whole year. That choice is not available if one of you was not a resident all year because of emigration or immigration and was not a qualifying non-resident taxpayer either. You can still divide joint items for the period you both lived here.",
     "## What dividing gives you",
-    "Tax partners can divide certain joint items between them as they like: box 3 assets and debts, the income and deductible items for the owner-occupied home, and personal deductions such as gifts. Placing them with the partner for whom they work out best can lower the tax you pay together."
+    "Tax partners can divide certain joint items between them as they like: box 3 assets and debts, the income and deductible items for the owner-occupied home, and personal deductions such as donations. Placing them with the partner for whom they work out best can lower the tax you pay together."
    ],
    "example": [
     "Ahmed moves to Eindhoven for work on 1 March 2025. His wife Leila follows on 1 September. They are tax partners from 1 September. Leila had no Dutch income before September and was not a qualifying non-resident taxpayer for January to August, so they cannot choose to be partners for the whole year. Joint items can be divided only for the period from 1 September."
