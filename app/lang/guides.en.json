@@ -427,7 +427,7 @@
     "If Lukas lived and worked in Germany and only owned a holiday home in Zeeland, he would file the C form for box 3 on that home, without the advantages of the 90% rule."
    ],
    "fill": [
-    "In the [C form](form:CA2025), Personal details asks whether you were insured for Dutch national insurance, whether 90% or more of your income was taxed in the Netherlands, and whether you send an income statement. Wages go on Income from employment, a Dutch property on Homes and other properties, and a provisional tax assessment you already had on Provisional tax assessment 2025."
+    "In the [C form](form:CA2025), Personal details asks whether you were insured for Dutch national insurance, whether 90% or more of your income was taxed in the Netherlands, and whether you send an income statement. Wages go on Income from employment, a Dutch property on Homes and other real estate, and a provisional tax assessment you already had on Provisional tax assessment 2025."
    ],
    "sources": [
     "c",
@@ -510,7 +510,7 @@
     "His income is in the second bracket, so the deduction saves 37,48%: about € 3.973. With a provisional tax assessment requested at the start of the year, that is roughly € 331 a month, instead of one sum after he files his tax return in 2026."
    ],
    "fill": [
-    "In the practice [provisional tax assessment 2026](form:VA2026NL): your expected wage on Income from employment, the home on Homes and other properties, the loan and interest on Mortgages and other debts, annuity premiums on Payments for annuities. The screen Provisional tax assessments 2026 asks what you already have. Living abroad: [provisional tax assessment 2026, living outside the Netherlands](form:VA2026BTL)."
+    "In the practice [provisional tax assessment 2026](form:VA2026NL): your expected wage on Income from employment, the home on Homes and other real estate, the loan and interest on Mortgages and other debts, annuity premiums on Payments for annuities. The screen Provisional tax assessments 2026 asks what you already have. Living abroad: [provisional tax assessment 2026, living outside the Netherlands](form:VA2026BTL)."
    ],
    "sources": [
     "va",
@@ -679,7 +679,7 @@
     "Nadia lives in Antwerp and works full time in Rotterdam. She earns € 42.000 there and has no Belgian income. All her income is taxed in the Netherlands, so she is a qualifying non-resident taxpayer. In her Dutch C form she can deduct the mortgage interest on her home in Antwerp as an owner-occupied home."
    ],
    "fill": [
-    "In the [C form](form:CA2025): Personal details for insurance, the 90% question and the income statement; Income from employment for the Dutch wage; Homes and other properties and Mortgages and other debts for your home abroad if you qualify. For monthly relief during the year: [provisional tax assessment 2026, living outside the Netherlands](form:VA2026BTL)."
+    "In the [C form](form:CA2025): Personal details for insurance, the 90% question and the income statement; Income from employment for the Dutch wage; Homes and other real estate and Mortgages and other debts for your home abroad if you qualify. For monthly relief during the year: [provisional tax assessment 2026, living outside the Netherlands](form:VA2026BTL)."
    ],
    "sources": [
     "be",
@@ -723,7 +723,7 @@
     "His base after the allowance is € 250.000 minus € 57.684, or € 192.316. The taxable benefit is € 14.700 × 192.316 / 250.000 = € 11.308. Tax at 36%: about € 4.071."
    ],
    "fill": [
-    "In the [C form](form:CA2025): Homes and other properties for the property in the Netherlands, Profit rights and other assets for the other items, Mortgages and other debts for a loan on the property, and Actual return if you want to show a lower actual return."
+    "In the [C form](form:CA2025): Homes and other real estate for the property in the Netherlands, Profit rights and other assets for the other items, Mortgages and other debts for a loan on the property, and Actual return if you want to show a lower actual return."
    ],
    "sources": [
     "IB 7.7",
@@ -763,7 +763,7 @@
     "Her base above the allowance is € 80.000 minus € 57.684, or € 22.316. For a full year the benefit would be € 1.096 × 22.316 / 80.000 = € 306. She lived here from 15 March: the full months April to December count, 9 of 12. Her benefit is € 229, and the tax at 36% about € 82."
    ],
    "fill": [
-    "In the [M form](form:MIG2025), Bank accounts and other assets asks for values on 1 January 2025, with separate screens for Bank and savings accounts, Investments, Crypto assets and Other assets. Property goes on Homes and other properties."
+    "In the [M form](form:MIG2025), Bank accounts and other assets asks for values on 1 January 2025, with separate screens for Bank and savings accounts, Investments, Crypto assets and Other assets. Property goes on Homes and other real estate."
    ],
    "sources": [
     "IB 5.2",
@@ -800,7 +800,7 @@
     "Joost and Emma move to Canada on 1 June 2025. Their home in Haarlem stands empty and is for sale; it is sold in March 2026. Until the sale it counts as their owner-occupied home. They deduct the mortgage interest in their M form for 2025 and in their C form for 2026. For January to May 2025, when they lived there, the notional rental value is added; for the empty months it is not."
    ],
    "fill": [
-    "In the [M form](form:MIG2025) and the [C form](form:CA2025), the home goes on Homes and other properties, and the loan and interest on Mortgages and other debts."
+    "In the [M form](form:MIG2025) and the [C form](form:CA2025), the home goes on Homes and other real estate, and the loan and interest on Mortgages and other debts."
    ],
    "sources": [
     "IB 3.111",
@@ -839,7 +839,7 @@
     "Her net deduction is € 6.640, worth up to 37,48%: about € 2.489. In November she buys a home in Lyon. As she does not qualify as a non-resident taxpayer, the Lyon mortgage does not count in the Netherlands."
    ],
    "fill": [
-    "In the [M form](form:MIG2025) or the [C form](form:CA2025): Homes and other properties and Mortgages and other debts. For monthly relief during the year: [provisional tax assessment 2026, living outside the Netherlands](form:VA2026BTL), Mortgages and other debts."
+    "In the [M form](form:MIG2025) or the [C form](form:CA2025): Homes and other real estate and Mortgages and other debts. For monthly relief during the year: [provisional tax assessment 2026, living outside the Netherlands](form:VA2026BTL), Mortgages and other debts."
    ],
    "sources": [
     "IB 3.111",
