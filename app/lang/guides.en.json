@@ -507,7 +507,7 @@
    ],
    "example": [
     "Tom lives in the Netherlands and earns € 60.000. In 2025 he pays € 12.000 mortgage interest on his home, which has a WOZ value of € 400.000. The notional rental value (eigenwoningforfait) is 0,35% of € 400.000, or € 1.400. His net deduction is € 10.600.",
-    "His income is in the second bracket, so the deduction saves 37,48%: about € 3.973. With a provisional assessment requested at the start of the year, that is roughly € 331 a month, instead of one sum after he files in 2026."
+    "His income is in the second bracket, so the deduction saves 37,48%: about € 3.973. With a provisional assessment requested at the start of the year, that is roughly € 331 a month, instead of one sum after he files his tax return in 2026."
    ],
    "fill": [
     "In the practice [provisional assessment 2026](form:VA2026NL): your expected wage on Income from employment, the home on Homes and other properties, the loan and interest on Mortgages and other debts, annuity premiums on Payments for annuities. The screen Provisional assessments 2026 asks what you already have. Living abroad: [provisional assessment 2026, living outside the Netherlands](form:VA2026BTL)."
