@@ -290,13 +290,17 @@ export function people(case_, split = null) {
     // display only (user's decision, 2026-12-24): the form shows the buy-out of a Dutch lijfrente without loonheffing as "Negatieve uitgaven voor inkomensvoorzieningen", not as pension (not on form MIG); the amount stays in the benefits, so the tax is the same
     const lijfrente_afkoop = get('pgaangeinddat') !== null ? 0 : sum(kind.map((k, i) => (k === 'Lijfrente-uitkering of afkoopsom' && i < benefit.length && filled(benefit[i]) && !cents(at(benefit_held, i)) && yes('inkpenslijfafk', i, who) && !is_abroad(i) ? cents(benefit[i]) - cents(at(costs, i, 0)) : 0)));
     const skip = new Set(), foreign_benefits = []; let pension_lines = 0, foreign_pension = 0, zw_lines = [];
+    /* treaty NL-DE 2012 art. 17 lid 2, as the form applies it (probe LG_r94_p_pens3_one_row, 2026-12-31): German pensions of at most 15,000 gross a year are taxed only here, whatever inkpenspensbelast says */
+    const deu_pension = (k, i) => k === 'Pensioenuitkering of afkoopsom' && i < benefit.length && filled(benefit[i]) && strip(at(land, i, '')) === 'DEU' && !yes('inkpenspensafk', i, who);
+    const deu_pensions = sum(kind.map((k, i) => ((k.startsWith('Pensioenuitkering') || k.startsWith('Lijfrente')) && i < benefit.length && filled(benefit[i]) && strip(at(land, i, '')) === 'DEU' ? cents(benefit[i]) : 0)));   /* every German pension and annuity row, lump sums too (LR_r4_b_widow) */
+    const deu_small = deu_pensions > 0 && deu_pensions <= 1500000;
     kind.forEach((k, i) => {
       if (i >= benefit.length || !filled(benefit[i])) return;
       const abroad_line = is_abroad(i) && !split_lines.has(i), deu = strip(at(land, i, '')) === 'DEU';
       if ((k === 'Pensioen internationale volkenrechtelijke organisatie' && !io_pension.length) || (k === 'Uitkeringen zonder loonheffing' && yes('inkpensuitkdrvuitk', i, who) && yes('inkpensuitkdrvuitkverf', i, who))) {
         skip.add(i);
         pension_lines += k.startsWith('Pensioen');   // the DRV line leaves the filer insured
-      } else if (abroad_line && ((k === 'Pensioenuitkering of afkoopsom' && !yes('inkpenspensbelast', i, who) && !(yes('inkpenspensduitsoverh', i, who) && yes('inkpenspensduitsoverhnat', i, who)))
+      } else if (abroad_line && ((k === 'Pensioenuitkering of afkoopsom' && !yes('inkpenspensbelast', i, who) && !(deu_small && deu_pension(k, i)) && !(yes('inkpenspensduitsoverh', i, who) && yes('inkpenspensduitsoverhnat', i, who)))
         || (k.startsWith('Lijfrente') && (deu || !yes('inkpenslijfbelast', i, who)))
         || (k === 'Andere uitkeringen' && yes('inkpensuitkcordui', i, who) && yes('inkpensuitkdrvuitk', i, who)))) {
         skip.add(i);
@@ -854,7 +858,7 @@ export function people(case_, split = null) {
   if (blanco_single) owners = [''];
   // form CA: bnblabbelast Ja for every company, the form exempts the whole box 2 income (facts.py, LC_r5_s1)
   const ab_taxed = C.filter(([k]) => bare(rpartition(k)[1]).endsWith('bnblabbelast')).map(([, v]) => v);
-  const box2_exempt = !!(CA_FORM && ab_taxed.length && ab_taxed.every((v) => v === 'Ja'));
+  const box2_exempt = !!(CA_FORM && ab_taxed.length);   /* clean walks LG_r94_a_ca_ab_* (2026-12-31): only the excessive-borrowing benefit is exempt, with Ja and with Nee */
   // an annuity row in a foreign country gives no revisierente
   function lijf_revisierente() {
     let out = total('inkpenslijfrev'); const all = Object.entries(case_.values);
