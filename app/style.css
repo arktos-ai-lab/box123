@@ -74,3 +74,6 @@ table.copy{width:100%;border-collapse:collapse;font-size:14px}table.copy th,tabl
 @media (max-width:640px){.top .wrap{flex-wrap:wrap;row-gap:6px}.top .wrap>span{order:9;flex-basis:100%}.top button.priv{white-space:nowrap;margin-left:auto}.top strong.brand small{display:inline}}
 @media (max-width:640px){.top .wrap{column-gap:8px}.top button.priv{font-size:12px;padding:4px 6px}.top #lang{font-size:13px;margin-left:0}.top strong.brand small{font-size:11px}}
 @media (max-width:440px){.top strong.brand small{display:none}}
+/* the form seems to deviate from the law (app/law.js): a warning triangle behind the field and a note under it */
+.lawin{display:flex;align-items:center;gap:8px}.lawin>:first-child{flex:0 1 auto;min-width:0}.tri{flex:none;display:inline-block;width:22px;height:20px;background:#f3a500;clip-path:polygon(50% 0,100% 100%,0 100%);color:#000;font:700 13px/24px Arial,sans-serif;text-align:center}.tri:after{content:"!"}.note.law{background:var(--warn)}.note.law:before{content:"!";background:#f3a500;color:#000;clip-path:polygon(50% 0,100% 100%,0 100%);width:20px;height:18px;line-height:22px;top:14px}
+@media print{.tri{print-color-adjust:exact}#paper .note.law:before{top:6px}}

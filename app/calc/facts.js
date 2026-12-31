@@ -28,7 +28,12 @@ export function iso(text) {
 // Capital insurance from before 2001: on a Nee to the question whether the 2001 value was above the remaining exemption
 // (bnblkapvwrd2001extra1/extra2) the form takes the payout as that value. true copies the form; false follows the wording
 // of the question (nothing in box 1). DECISION FOR THE USER, see rebuild/README.md. Same switch as facts.py.
-export const KV_EXTRA_NEE_PAYOUT_AS_VALUE = false; // user 2026-12-21: follow the law, warn in a help note
+/* KIA at exactly EUR 2,900 of investment: art. 3.41 lid 2 Wet IB 2001 gives it only above 2,900, the form gives it at 2,900 (LF_kia_2x1450, T_M_kia_2900).
+   We follow the form (user 2026-12-31): the form's 28% of 2,900 (812) is added to the carried-over KIA, which the law file adds to the deduction as given.
+   Filer's own business only (no walk has a partner at exactly 2,900). Law warning: spec/law_deviations.json */
+export const KIA_AT_LIMIT_AS_FORM = true;
+const kia_limit_extra = (list) => (KIA_AT_LIMIT_AS_FORM && list.length && list.reduce((s, x) => s + x.bedrag, 0) === 290000 ? 81200 : 0);
+export const KV_EXTRA_NEE_PAYOUT_AS_VALUE = true; /* user 2026-12-31: follow the form (the law would tax nothing in box 1); the field carries a law warning. Was false (the law) since 2026-12-21 */
 
 // Default for anyone the form does not ask about (the partner, the empty record): living in the Netherlands, insured.
 const RESIDENT = { woonland: 'NLD', binnenlands_belastingplichtig: true, kwalificerend_buitenlands_belastingplichtig: false,
@@ -521,7 +526,7 @@ export function people(case_, split = null) {
   }
   const [kia_nums, kia_inv_p, kia_rest_p, kia_book_p] = panel_items('wkia');
   const [eia_nums, eia_inv_p, eia_rest_p, eia_book_p] = panel_items('wmiaeia');
-  let panel_restant = 0, kia_panel_amounts = null;
+  let panel_restant = 0, kia_panel_amounts = null, kia_inv = [];
   if (kia_nums.length) {
     kia_panel_amounts = kia_nums.filter((n) => kia_book_p.get(n) !== 'Nee' && !blank(kia_inv_p.get(n))).map((n) => cents(kia_inv_p.get(n)));
     panel_restant += cents_or0(kia_nums.filter((n) => kia_book_p.get(n) === 'Nee').map((n) => or(kia_rest_p.get(n), or(rows('wkiarestvorigaang'), [0])[0])));   // the remainder may be typed without the panel prefix
@@ -602,8 +607,8 @@ export function people(case_, split = null) {
     firm_filer_stort: firm_two ? equity('wpstortbdrgaang') : 0, firm_partner_stort: firm_two ? equity('wpstortbdrgpart') : 0,
     priveonttrekkingen: equities(['wpontcontbdrgaang', 'wpontoverigaang', 'wpontnatgoedovpaang']) - equity('wpstortbdrgaang') + (old_car ? 0 : gc('wpontautbijzaang')) + woning_prive('aang', !firm_two) + onr_drawn('aang'),
     ...(firm_two && !law_rule ? { ondernemingsvermogen_begin: cap('wsamenkapboekbaang'), ondernemingsvermogen_einde: cap('wsamenkapsamovaang') + cap('wsamenovkapaandaang') } : {}),
-    investeringen: kia_panel_amounts !== null ? (firm_two && kia_panel_amounts.length && !blank(get('wkiainvaandaang')) ? [{ bedrag: gc('wkiainvaandaang') }] : kia_panel_amounts.map((b) => ({ bedrag: b }))) : kia_earlier ? [] : rows('wkiainvbedr').map((b) => ({ bedrag: cents(b) })),
-    restant_investeringsaftrek: kia_restant + panel_restant,
+    investeringen: (kia_inv = kia_panel_amounts !== null ? (firm_two && kia_panel_amounts.length && !blank(get('wkiainvaandaang')) ? [{ bedrag: gc('wkiainvaandaang') }] : kia_panel_amounts.map((b) => ({ bedrag: b }))) : kia_earlier ? [] : rows('wkiainvbedr').map((b) => ({ bedrag: cents(b) }))),
+    restant_investeringsaftrek: kia_restant + panel_restant + kia_limit_extra(kia_inv),
     // art. 3.41 lid 3: the KIA band is read on the firm total, each partner gets the share
     investeringsbedrag_samenwerkingsverband: firm_two && kia_panel_amounts?.length && !blank(get('wkiainvaandaang')) && !blank(get('wkiainvaandpart')) ? gc('wkiainvaandaang') + gc('wkiainvaandpart') : 0,
     energie_investeringen: eia_amount.filter((_, i) => at(eia_kind, i, '') === 'Energie-investering').map((b) => ({ bedrag: cents(b) })),

@@ -284,9 +284,10 @@ export function records(case_, split = null) {
   // debts to the own companies (art. 4.14a): the debts to all companies together, less the home loans among them
   const owed = euro('bnblabexclenschuldaang');
   if (owed.length > 1 && yes('bnblabexclenaangpartschuld')) filer.schulden_vennootschap = Math.max(0, sum(owed) + (every.has('fipnaam') ? sum(euro('bnblabexclenschuldpart')) : 0) - sum(euro('bnblabexclenschuldews')));
-  // foreign tax on dividends of the own company: split like the dividend, counts up to 15% of the dividend (art. 19 lid 3 with art. 15 lid 3); the form credits all, we follow the law
+  // foreign tax on dividends of the own company: split like the dividend. The law counts it up to 15% of the dividend (art. 19 lid 3 with art. 15 lid 3 Besluit voorkoming dubbele belasting 2001);
+  // the form credits all of it, and we follow the form (user 2026-12-31; was the law since 2026-12-21). The field carries a law warning (spec/law_deviations.json)
   const typed = euro('bnblabbuitbel'), mine_pct = has(filer, 'aandeel_box2') ? filer.aandeel_box2 : 100;
-  for (const [who, part] of [[filer, mine_pct], [partner, 100 - mine_pct]]) for (const [source, tax] of zip(who.buitenlandse_bronnen_box2 || [], typed)) if (source.dividend) source.belasting = Math.min(round(tax * part / 100), floordiv(source.dividend * 15, 100));
+  for (const [who, part] of [[filer, mine_pct], [partner, 100 - mine_pct]]) for (const [source, tax] of zip(who.buitenlandse_bronnen_box2 || [], typed)) if (source.dividend) source.belasting = round(tax * part / 100);
   homes(filer, answers, partner);
   // a business of both partners: each has the own share of an energy or environmental investment (art. 3.42 and 3.42a)
   const mine = euro('wmiaeiainvaandaang'), theirs = euro('wmiaeiainvaandpart'), kinds = every.get('wmiaeiakeuze') || [];
