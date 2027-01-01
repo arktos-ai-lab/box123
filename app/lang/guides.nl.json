@@ -1,0 +1,1111 @@
+{
+ "_note": "Uitlegpagina's (build/seo.py, guide_pages). Eigen tekst, belastingjaar 2025, gecontroleerd op de datum in 'checked'. Links in de tekst: [tekst](guide:<id>), [tekst](form:<formulier>), [tekst](page:start), [tekst](phish). Bronnen: sleutels in 'src'.",
+ "seg": "uitleg",
+ "crumb": "Uitleg",
+ "index_title": "Uitleg voor expats en grensgevallen: aangifte inkomstenbelasting 2025",
+ "index_h1": "Uitleg bij de aangifte voor expats en grensgevallen",
+ "index_desc": "Korte uitleg over de Nederlandse aangifte 2025 bij immigratie, emigratie, wonen in het buitenland en grenswerk: M-formulier, C-formulier, box 3, hypotheek, pensioen.",
+ "index_lead": "Twintig korte uitlegpagina's over de situaties waarin de Nederlandse aangifte anders loopt dan normaal: komen, vertrekken, in het buitenland wonen en over de grens werken. Elke pagina begint met een kort antwoord en eindigt met de schermen van de oefenformulieren en de bronnen.",
+ "h_answer": "Kort antwoord",
+ "h_example": "Voorbeeld",
+ "h_fill": "Waar u het invult",
+ "h_sources": "Bronnen",
+ "h_related": "Verwante uitleg",
+ "checked": "Laatst gecontroleerd: {date}",
+ "year_note": "Bedragen en regels gelden voor belastingjaar 2025, tenzij er een ander jaar staat.",
+ "start_h": "Uitleg voor expats en grensgevallen",
+ "start_all": "Alle uitlegpagina's",
+ "form_h": "Uitleg bij dit formulier",
+ "foot": "Uitleg",
+ "groups": [
+  [
+   "Welke aangifte",
+   [
+    "which-return",
+    "arriving",
+    "leaving",
+    "c-form",
+    "qualifying"
+   ]
+  ],
+  [
+   "Werk en inkomen",
+   [
+    "ruling",
+    "two-countries",
+    "border",
+    "nic",
+    "credits",
+    "partners"
+   ]
+  ],
+  [
+   "Bezittingen, woning en pensioen",
+   [
+    "box3-nonres",
+    "box3-move",
+    "keep-home",
+    "mortgage",
+    "lijfrente",
+    "pension-emig"
+   ]
+  ],
+  [
+   "Termijnen en betalen",
+   [
+    "va",
+    "late",
+    "phishing"
+   ]
+  ]
+ ],
+ "start_pick": [
+  "which-return",
+  "arriving",
+  "leaving",
+  "c-form",
+  "ruling",
+  "phishing"
+ ],
+ "checked_date": "2026-12-28",
+ "src": {
+  "be": [
+   "Belastingdienst: het belastingverdrag met België",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/belastingverdrag-met-belgie"
+  ],
+  "c": [
+   "Belastingdienst: aangifte inkomstenbelasting doen als buitenlands belastingplichtige",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/buitenlands-belastingplichtig-hoe-doe-ik-aangifte-inkomstenbelasting"
+  ],
+  "cons": [
+   "Belastingdienst: conserverende aanslag bij emigratie",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/conserverende-aanslag-bij-emigratie"
+  ],
+  "de": [
+   "Belastingdienst: wonen in Duitsland, inkomen uit Nederland",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/wonen-in-duitsland-nederlands-inkomen"
+  ],
+  "emi": [
+   "Belastingdienst: emigreren, verhuizen naar het buitenland",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/emigreren-verhuizen-naar-buitenland"
+  ],
+  "hyp": [
+   "Belastingdienst: hypotheekrente aftrekken als kwalificerende buitenlandse belastingplichtige",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/kwalificerend-buitenlands-belastingplichtige-hypotheekrente-aftrekken"
+  ],
+  "imm": [
+   "Belastingdienst: checklist immigreren",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/checklist-immigreren-wat-moet-ik-weten"
+  ],
+  "ink": [
+   "Belastingdienst: inkomensverklaring voor buitenlandse belastingplichtigen",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/inkomensverklaring-aangifte-inkomstenbelasting-buitenlandse-belastingplichtigen"
+  ],
+  "laat": [
+   "Belastingdienst: geen, te late of onvolledige aangifte",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/content/wat-gebeurt-er-als-ik-geen-aangifte-doe-of-te-laat-of-onvolledig"
+  ],
+  "lijf": [
+   "Belastingdienst: hulpmiddel lijfrentepremie",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/content/hulpmiddel-lijfrentepremie-2016-en-daarna"
+  ],
+  "m": [
+   "Belastingdienst: aangifte doen over het jaar van emigratie of immigratie",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/deels-niet-in-nederland-wonen-m-aangifte-doen"
+  ],
+  "part": [
+   "Belastingdienst, partiële buitenlandse belastingplicht",
+   "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/vermogen_en_aanmerkelijk_belang/vermogen/wat_is_uw_vermogen/partiele_buitenlandse_belastingplicht_30_bewijsregel"
+  ],
+  "phish": [
+   "Belastingdienst: nepberichten uit naam van de Belastingdienst herkennen",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/contact/content/valse-whatsapp-berichten-sms-berichten-mails-apps-brieven-of-telefoontjes"
+  ],
+  "r30": [
+   "Belastingdienst: 30%-regeling aanvragen",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/ik-kom-in-nederland-werken-30-procent-regeling-aanvragen"
+  ],
+  "rijks": [
+   "Rijksoverheid, expatregeling",
+   "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers"
+  ],
+  "uitstel": [
+   "Belastingdienst: uitstel aanvragen voor de belastingaangifte",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/content/kan-ik-nog-uitstel-aanvragen-belastingaangifte"
+  ],
+  "va": [
+   "Belastingdienst: waarom een voorlopige aanslag aanvragen",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/waarom-zou-ik-een-voorlopige-aanslag-aanvragen"
+  ],
+  "vdb": [
+   "Belastingdienst: voorkomen dat u dubbel belasting betaalt",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/voorkomen-dubbel-belasting-betalen"
+  ],
+  "vvemi": [
+   "Belastingdienst: uw volksverzekeringen als u emigreert",
+   "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/uw-volksverzekeringen-als-u-emigreert"
+  ],
+  "AWR 13": [
+   "Algemene wet inzake rijksbelastingen, artikel 13",
+   "https://wetten.overheid.nl/BWBR0002320/2025-01-01#HoofdstukIII_Artikel13"
+  ],
+  "AWR 15": [
+   "Algemene wet inzake rijksbelastingen, artikel 15",
+   "https://wetten.overheid.nl/BWBR0002320/2025-01-01#HoofdstukIII_Artikel15"
+  ],
+  "AWR 30i": [
+   "Algemene wet inzake rijksbelastingen, artikel 30i",
+   "https://wetten.overheid.nl/BWBR0002320/2025-01-01#HoofdstukVA_Artikel30i"
+  ],
+  "AWR 67a": [
+   "Algemene wet inzake rijksbelastingen, artikel 67a",
+   "https://wetten.overheid.nl/BWBR0002320/2025-01-01#HoofdstukVIIIA_Afdeling1_Paragraaf1_Artikel67a"
+  ],
+  "AWR 9": [
+   "Algemene wet inzake rijksbelastingen, artikel 9",
+   "https://wetten.overheid.nl/BWBR0002320/2025-01-01#HoofdstukII_Artikel9"
+  ],
+  "BVDB 10": [
+   "Besluit voorkoming dubbele belasting 2001, artikel 10",
+   "https://wetten.overheid.nl/BWBR0012095/2025-01-01#Hoofdstuk2_Afdeling2_Paragraaf1_Artikel10"
+  ],
+  "IB 1.2": [
+   "Wet inkomstenbelasting 2001, artikel 1.2",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk1_Artikel1.2"
+  ],
+  "IB 2.10": [
+   "Wet inkomstenbelasting 2001, artikel 2.10",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk2_Afdeling2.3_Artikel2.10"
+  ],
+  "IB 2.13": [
+   "Wet inkomstenbelasting 2001, artikel 2.13",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk2_Afdeling2.3_Artikel2.13"
+  ],
+  "IB 2.17": [
+   "Wet inkomstenbelasting 2001, artikel 2.17",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk2_Afdeling2.4_Artikel2.17"
+  ],
+  "IB 2.7": [
+   "Wet inkomstenbelasting 2001, artikel 2.7",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk2_Afdeling2.3_Artikel2.7"
+  ],
+  "IB 2.8": [
+   "Wet inkomstenbelasting 2001, artikel 2.8",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk2_Afdeling2.3_Artikel2.8"
+  ],
+  "IB 3.111": [
+   "Wet inkomstenbelasting 2001, artikel 3.111",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk3_Afdeling3.6_Artikel3.111"
+  ],
+  "IB 3.112": [
+   "Wet inkomstenbelasting 2001, artikel 3.112",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk3_Afdeling3.6_Artikel3.112"
+  ],
+  "IB 3.120": [
+   "Wet inkomstenbelasting 2001, artikel 3.120",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk3_Afdeling3.6_Artikel3.120"
+  ],
+  "IB 3.124": [
+   "Wet inkomstenbelasting 2001, artikel 3.124",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk3_Afdeling3.7_Artikel3.124"
+  ],
+  "IB 3.127": [
+   "Wet inkomstenbelasting 2001, artikel 3.127",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk3_Afdeling3.7_Artikel3.127"
+  ],
+  "IB 3.136": [
+   "Wet inkomstenbelasting 2001, artikel 3.136",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk3_Afdeling3.8_Artikel3.136"
+  ],
+  "IB 3.83": [
+   "Wet inkomstenbelasting 2001, artikel 3.83",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk3_Afdeling3.3_Paragraaf3.3.1_Artikel3.83"
+  ],
+  "IB 5.2": [
+   "Wet inkomstenbelasting 2001, artikel 5.2",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk5_Afdeling5.1_Artikel5.2"
+  ],
+  "IB 5.5": [
+   "Wet inkomstenbelasting 2001, artikel 5.5",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk5_Afdeling5.1_Artikel5.5"
+  ],
+  "IB 7.1": [
+   "Wet inkomstenbelasting 2001, artikel 7.1",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk7_Afdeling7.1_Artikel7.1"
+  ],
+  "IB 7.2": [
+   "Wet inkomstenbelasting 2001, artikel 7.2",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk7_Afdeling7.2_Artikel7.2"
+  ],
+  "IB 7.7": [
+   "Wet inkomstenbelasting 2001, artikel 7.7",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk7_Afdeling7.4_Artikel7.7"
+  ],
+  "IB 7.8": [
+   "Wet inkomstenbelasting 2001, artikel 7.8",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk7_Afdeling7.5_Artikel7.8"
+  ],
+  "IB 8.10": [
+   "Wet inkomstenbelasting 2001, artikel 8.10",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk8_Afdeling8.2_Artikel8.10"
+  ],
+  "IB 8.11": [
+   "Wet inkomstenbelasting 2001, artikel 8.11",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk8_Afdeling8.2_Artikel8.11"
+  ],
+  "IB 9.4": [
+   "Wet inkomstenbelasting 2001, artikel 9.4",
+   "https://wetten.overheid.nl/BWBR0011353/2025-01-01#Hoofdstuk9_Afdeling9.1_Artikel9.4"
+  ],
+  "LB 31a": [
+   "Wet op de loonbelasting 1964, artikel 31a",
+   "https://wetten.overheid.nl/BWBR0002471/2025-01-01#HoofdstukV_Afdeling1_Artikel31a"
+  ],
+  "TRB 26": [
+   "Belastingverdrag tussen Nederland en België, artikel 26",
+   "https://zoek.officielebekendmakingen.nl/trb-2001-136.html"
+  ],
+  "WFSV 10": [
+   "Wet financiering sociale verzekeringen, artikel 10",
+   "https://wetten.overheid.nl/BWBR0017745/2025-01-01#Hoofdstuk2_Afdeling2_Paragraaf3_Artikel10"
+  ],
+  "WFSV 8": [
+   "Wet financiering sociale verzekeringen, artikel 8",
+   "https://wetten.overheid.nl/BWBR0017745/2025-01-01#Hoofdstuk2_Afdeling2_Paragraaf2_Artikel8"
+  ]
+ },
+ "guides": [
+  {
+   "id": "which-return",
+   "slug": "welke-aangifte-m-formulier-c-formulier",
+   "title": "Welke aangifte heb ik nodig: M-formulier, C-formulier of de gewone?",
+   "desc": "Heel 2025 in Nederland gewoond, een deel ervan of helemaal niet? Dat beslist tussen de gewone aangifte, het M-formulier en het C-formulier.",
+   "answer": "Heel 2025 in Nederland gewoond: de gewone aangifte inkomstenbelasting. In 2025 naar Nederland gekomen of uit Nederland vertrokken: het M-formulier. Heel 2025 in het buitenland gewoond en inkomen uit Nederland gehad: het C-formulier. Waar u woonde beslist, niet uw nationaliteit.",
+   "body": [
+    "## Waar u woonde beslist",
+    "De aangifte inkomstenbelasting bestaat in drie versies. Welke u nodig hebt, hangt af van waar u in 2025 woonde. Uw nationaliteit doet er niet toe, en het land waar uw werkgever zit ook niet.",
+    "- Van 1 januari tot en met 31 december 2025 in Nederland gewoond: de gewone [aangifte inkomstenbelasting 2025](form:2025).\n- In 2025 naar Nederland gekomen of uit Nederland vertrokken: het [M-formulier](form:MIG2025). M staat voor migratie. Het formulier gaat over het hele jaar: de maanden in Nederland en de maanden in het buitenland.\n- Heel het jaar in het buitenland gewoond en inkomen uit Nederland gehad, zoals loon voor werk hier, een Nederlands pensioen of een onroerende zaak hier: het [C-formulier](form:CA2025).",
+    "## Wat wonen in Nederland betekent",
+    "Waar u voor de belasting woont, hangt af van de feiten: waar uw huis is, waar uw partner en kinderen wonen, waar u werkt en waar uw leven zich afspeelt. Inschrijving bij een gemeente is een van die feiten, maar beslist niet alleen. Een vakantie in het buitenland maakt geen einde aan het wonen in Nederland, en een korte opdracht hier maakt u niet altijd inwoner.",
+    "## Termijnen voor 2025",
+    "- Gewone aangifte en C-formulier: vóór 1 mei 2026.\n- M-formulier: vóór 1 juli 2026.",
+    "Doet u later aangifte, dan kunt u belastingrente moeten betalen. U kunt vóór het einde van de termijn uitstel vragen; zie [te laat of over eerdere jaren aangifte doen](guide:late).",
+    "## Wanneer u aangifte moet doen",
+    "Krijgt u van de Belastingdienst een uitnodiging of een formulier, dan moet u aangifte doen, ook als u verwacht niets te betalen. Zonder uitnodiging moet u aangifte doen als u meer dan € 57 moet betalen. Krijgt u meer dan € 18 terug, dan krijgt u dat geld via de aangifte."
+   ],
+   "example": [
+    "Anna verhuist op 1 september 2025 van Spanje naar Utrecht voor een nieuwe baan. Op 1 januari 2025 woonde ze in Spanje, op 31 december in Nederland. Over 2025 doet ze aangifte met het M-formulier. In 2026 woont ze heel het jaar in Nederland, dus over 2026 doet ze de gewone aangifte."
+   ],
+   "fill": [
+    "Het eerste scherm van elk oefenformulier, Persoonlijke gegevens, vraagt in welk land u op 1 januari 2025 woonde en of u daar heel het jaar woonde. Met die twee antwoorden ziet u welk formulier past. U kunt ze proberen in het [M-formulier](form:MIG2025) en het [C-formulier](form:CA2025). Op de [startpagina](page:start) staat dezelfde vraag stap voor stap."
+   ],
+   "sources": [
+    "m",
+    "c",
+    "emi",
+    "AWR 9"
+   ],
+   "related": [
+    "arriving",
+    "leaving",
+    "c-form",
+    "qualifying"
+   ],
+   "forms": [
+    "IH",
+    "MIG",
+    "CA"
+   ]
+  },
+  {
+   "id": "arriving",
+   "slug": "immigreren-eerste-belastingjaar-m-formulier",
+   "title": "Naar Nederland verhuisd: uw eerste belastingjaar en het M-formulier",
+   "desc": "In 2025 naar Nederland gekomen? U doet aangifte met het M-formulier over het hele jaar. Waarom nieuwkomers vaak geld terugkrijgen, en wat er verandert.",
+   "answer": "In het jaar dat u naar Nederland verhuist, doet u aangifte met het M-formulier. Dat gaat over het hele jaar. Vanaf de dag van aankomst belast Nederland uw inkomen uit de hele wereld; voor de maanden daarvoor telt alleen Nederlands inkomen. Veel nieuwkomers krijgen geld terug, omdat de loonheffing is ingehouden alsof het loon het hele jaar liep.",
+   "body": [
+    "## Eén aangifte, twee periodes",
+    "Het M-formulier knipt 2025 op de dag dat u aankwam. Vanaf die dag bent u binnenlands belastingplichtig: Nederland belast uw inkomen uit de hele wereld, met een vermindering als een belastingverdrag het heffingsrecht aan een ander land geeft. Vóór die dag was u buitenlands belastingplichtig: dan telt alleen inkomen uit Nederland, zoals loon voor werk in Nederland.",
+    "## Waarom u vaak geld terugkrijgt",
+    "Uw werkgever houdt elke maand loonheffing in alsof u dat maandloon twaalf maanden verdient. Komt u in juli, dan gaat de inhouding uit van ongeveer twee keer het inkomen dat u in 2025 hier echt verdient. Een deel van elk salaris valt dan in een hogere schijf dan uw werkelijke jaarinkomen rechtvaardigt. De aangifte zet dat recht, omdat de schijven gelden voor het inkomen van het hele jaar.",
+    "## Wat er verder anders is in het eerste jaar",
+    "- Heffingskortingen: de algemene heffingskorting en de meeste andere kortingen gaan naar verhouding omlaag voor het deel van het jaar dat u hier woonde. De arbeidskorting niet. Zie [heffingskortingen voor een deel van het jaar](guide:credits).\n- Volksverzekeringen: u bent meestal verzekerd vanaf de dag dat u hier gaat wonen of werken. Zie [volksverzekeringen voor een deel van het jaar](guide:nic).\n- Box 3: spaargeld en beleggingen tellen naar de stand op 1 januari 2025, en de uitkomst gaat naar verhouding van de maanden dat u hier woonde. Zie [box 3 in het jaar van immigratie of emigratie](guide:box3-move).\n- 30%-regeling: past uw werkgever die toe, dan vult u daarvoor niets extra in. Zie [de 30%-regeling](guide:ruling).\n- Partner: verhuisde uw partner mee, dan bent u fiscale partners voor de periode dat u allebei hier woonde. Zie [fiscaal partnerschap](guide:partners).",
+    "## Termijn",
+    "Het M-formulier over 2025 moet binnen zijn vóór 1 juli 2026. Meestal stuurt de Belastingdienst het formulier of een uitnodiging in het jaar na uw aankomst."
+   ],
+   "example": [
+    "Ravi verhuist op 1 juli 2025 van India naar Amsterdam. Van juli tot en met december verdient hij € 40.000. Zijn werkgever houdt elke maand loonheffing in alsof hij € 80.000 per jaar verdient, dus een stukje van elk salaris wordt belast tegen 49,50%, het tarief boven € 76.817.",
+    "In zijn M-formulier is zijn Nederlandse inkomen over 2025 € 40.000. Dat valt helemaal in de eerste twee schijven: 35,82% tot € 38.441 en 37,48% daarboven. Zijn Indiase salaris over januari tot en met juni telt niet mee, omdat dat geen Nederlands inkomen is. Het verschil tussen wat is ingehouden en wat hij moet betalen, krijgt hij meestal terug."
+   ],
+   "fill": [
+    "In het [M-formulier](form:MIG2025) vraagt Persoonlijke gegevens in welk land u op 1 januari 2025 woonde en tot welke datum u daar woonde. Loon vult u in bij Inkomsten uit loondienst, zoals het op uw jaaropgaaf staat. Was u niet het hele jaar verzekerd voor de Nederlandse volksverzekeringen, dan vraagt het scherm Niet verzekerd voor volksverzekeringen naar de periode en het inkomen."
+   ],
+   "sources": [
+    "imm",
+    "m",
+    "IB 2.7",
+    "IB 2.10"
+   ],
+   "related": [
+    "which-return",
+    "credits",
+    "box3-move",
+    "ruling",
+    "nic"
+   ],
+   "forms": [
+    "MIG"
+   ]
+  },
+  {
+   "id": "leaving",
+   "slug": "emigreren-jaar-van-vertrek-m-formulier",
+   "title": "Vertrokken uit Nederland: uw emigratiejaar en het M-formulier",
+   "desc": "In 2025 uit Nederland vertrokken? U doet aangifte met het M-formulier. Wat telt vóór en na vertrek, en hoe de conserverende aanslag werkt.",
+   "answer": "In het jaar dat u uit Nederland vertrekt, doet u aangifte met het M-formulier. Tot de dag van vertrek wordt u belast over uw inkomen uit de hele wereld, daarna alleen over Nederlands inkomen. Vertrek kan ook leiden tot een conserverende aanslag op pensioen, lijfrente en een groter aandelenbelang.",
+   "body": [
+    "## Weer twee periodes",
+    "Het M-formulier knipt 2025 op de dag dat u vertrok. Daarvoor was u binnenlands belastingplichtig. Daarna bent u buitenlands belastingplichtig en betaalt u in Nederland alleen belasting over Nederlands inkomen, zoals loon voor werk hier of een onroerende zaak hier. Of een Nederlands pensioen na vertrek hier wordt belast, hangt af van het belastingverdrag met uw nieuwe land.",
+    "## Wanneer bent u vertrokken?",
+    "Voor de belasting vertrekt u als u voorgoed naar het buitenland verhuist. De Belastingdienst kijkt naar de feiten: waar uw huis is, waar uw gezin woont, waar u werkt en hoe lang u wegblijft. Uitschrijven bij uw gemeente is een van die feiten, maar op zichzelf geen bewijs.",
+    "## De conserverende aanslag",
+    "Als u emigreert, kan de Belastingdienst een conserverende aanslag opleggen. Daarmee legt hij de belasting vast over de waarde van bepaalde zaken die u meeneemt: pensioen dat u met belastingvoordeel hebt opgebouwd, lijfrenteproducten waarvan u de premie hebt afgetrokken, en een aanmerkelijk belang van 5% of meer in een vennootschap.",
+    "U betaalt die aanslag niet meteen. U betaalt als u bijvoorbeeld het pensioen of de lijfrente in de jaren daarna afkoopt. Voor pensioen en lijfrente kunt u na 10 jaar meestal vragen het restant kwijt te schelden. Voor een aanmerkelijk belang vervalt de aanslag niet. Zie [pensioen en lijfrente bij emigratie](guide:pension-emig).",
+    "## Verder in het jaar van vertrek",
+    "- Heffingskortingen gaan naar verhouding omlaag voor de maanden dat u hier woonde, behalve de arbeidskorting. Zie [heffingskortingen voor een deel van het jaar](guide:credits).\n- De premie volksverzekeringen stopt meestal als u emigreert. Zie [volksverzekeringen voor een deel van het jaar](guide:nic).\n- Houdt u een Nederlandse woning aan: zie [uw woning aanhouden na vertrek](guide:keep-home) en [hypotheekrenteaftrek](guide:mortgage).\n- Een voorlopige aanslag met maandelijkse teruggaaf over 2025 wordt verrekend in de definitieve aanslag. Pas hem aan als u vertrekt; zie [voorlopige aanslag](guide:va).",
+    "## Termijn",
+    "Het M-formulier over 2025 moet binnen zijn vóór 1 juli 2026."
+   ],
+   "example": [
+    "Sofia vertrekt op 1 oktober 2025 van Rotterdam naar Portugal. Tot en met 30 september werkte ze in Rotterdam, daarna voor een Portugees bedrijf. In haar M-formulier geeft ze haar Nederlandse loon over januari tot en met september aan als binnenlands belastingplichtige. Haar Portugese loon vanaf oktober is geen Nederlands inkomen en telt dus niet mee.",
+    "Ze heeft een lijfrenteverzekering waarvan ze in eerdere jaren de premie heeft afgetrokken. Bij haar vertrek legt de Belastingdienst een conserverende aanslag op over de waarde daarvan. Zolang ze de verzekering niet afkoopt, betaalt ze daar niets over."
+   ],
+   "fill": [
+    "In het [M-formulier](form:MIG2025) vult u bij Persoonlijke gegevens in tot welke datum u in Nederland woonde en naar welk land u verhuisde. Het scherm Te conserveren inkomen vraagt naar pensioen, lijfrente en aanmerkelijk belang op het moment van vertrek."
+   ],
+   "sources": [
+    "emi",
+    "cons",
+    "vvemi",
+    "IB 2.8",
+    "IB 3.83",
+    "IB 3.136"
+   ],
+   "related": [
+    "which-return",
+    "pension-emig",
+    "keep-home",
+    "nic",
+    "credits"
+   ],
+   "forms": [
+    "MIG"
+   ]
+  },
+  {
+   "id": "c-form",
+   "slug": "in-buitenland-wonen-in-nederland-werken-c-formulier",
+   "title": "In het buitenland wonen, in Nederland werken: het C-formulier",
+   "desc": "Heel 2025 in het buitenland gewoond met inkomen uit Nederland? Het C-formulier belast alleen Nederlands inkomen. Wat telt en wat de 90%-regel geeft.",
+   "answer": "Woonde u heel 2025 in het buitenland en had u inkomen uit Nederland, dan hebt u mogelijk het C-formulier nodig. U betaalt in Nederland alleen belasting over Nederlands inkomen, zoals loon voor werk in Nederland of een onroerende zaak hier. Is minstens 90% van uw inkomen hier belast en woont u in de EU of een paar landen daaromheen, dan krijgt u de meeste aftrekposten van een inwoner.",
+   "body": [
+    "## Wie het C-formulier gebruikt",
+    "Het C-formulier is de aangifte voor buitenlands belastingplichtigen: mensen die in 2025 geen moment in Nederland woonden, maar wel inkomen hadden dat Nederland mag belasten. Veel voorkomende gevallen:",
+    "- Loon voor werk in Nederland, bijvoorbeeld als grensarbeider.\n- Een onroerende zaak in Nederland die niet uw hoofdverblijf is, zoals een vakantiewoning of een verhuurd appartement.\n- Een Nederlands pensioen of een Nederlandse uitkering, als het belastingverdrag de heffing aan Nederland laat.\n- Een aanmerkelijk belang van 5% of meer in een Nederlandse vennootschap, of een onderneming in Nederland.",
+    "## Wat wordt belast",
+    "Een buitenlands belastingplichtige betaalt in de drie boxen belasting over alleen Nederlands inkomen:",
+    "- Box 1: loon en winst uit werk in Nederland, en inkomsten uit een vroegere of toekomstige eigen woning in Nederland.\n- Box 2: inkomen uit een aanmerkelijk belang in een Nederlandse vennootschap.\n- Box 3: onroerende zaken in Nederland en bepaalde rechten die daarmee samenhangen. Spaargeld bij een Nederlandse bank valt voor een buitenlands belastingplichtige niet in box 3. Zie [box 3 bij buitenlandse belastingplicht](guide:box3-nonres).",
+    "## De 90%-regel",
+    "Woont u in de EU, Liechtenstein, Noorwegen, IJsland, Zwitserland of op Bonaire, Sint Eustatius of Saba, en is minstens 90% van uw wereldinkomen in Nederland belast, dan bent u kwalificerend buitenlands belastingplichtig. U krijgt dan de aftrekposten van een inwoner, zoals hypotheekrente voor uw woning in het buitenland. Zie [kwalificerende buitenlandse belastingplicht](guide:qualifying).",
+    "## Zonder kwalificerende status",
+    "Kwalificeert u niet, dan krijgt u minder heffingskortingen. Woont u in de EU, de EER, Zwitserland of op de BES-eilanden, dan houdt u het belastingdeel van de arbeidskorting. Bent u verzekerd voor de Nederlandse volksverzekeringen, dan krijgt u ook het premiedeel van de kortingen.",
+    "## Termijn",
+    "Het C-formulier over 2025 moet binnen zijn vóór 1 mei 2026. Volgens de Belastingdienst kunt u met het C-formulier tot 5 jaar terug aangifte doen: over 2025 tot en met 31 december 2030."
+   ],
+   "example": [
+    "Lukas woont in Duitsland vlak bij de grens en werkt heel het jaar in Enschede voor een Nederlandse werkgever. Hij verdient € 50.000 en heeft geen ander inkomen. Al zijn inkomen is in Nederland belast, dus hij voldoet aan de 90%-toets. Hij stuurt een inkomensverklaring mee die de Duitse belastingdienst heeft ondertekend, tenzij hij in 2024 al kwalificerend buitenlands belastingplichtig was, en doet aangifte met het C-formulier als kwalificerend buitenlands belastingplichtige.",
+    "Woonde en werkte Lukas in Duitsland en had hij alleen een vakantiewoning in Zeeland, dan deed hij met het C-formulier aangifte voor box 3 over die woning, zonder de voordelen van de 90%-regel."
+   ],
+   "fill": [
+    "In het [C-formulier](form:CA2025) vraagt Persoonlijke gegevens of u verzekerd was voor de Nederlandse volksverzekeringen, of 90% of meer van uw inkomen in Nederland belast was en of u een inkomensverklaring stuurt. Loon vult u in bij Inkomsten uit loondienst, een onroerende zaak in Nederland bij Woningen en andere onroerende zaken, en een voorlopige aanslag die u al had bij Voorlopige aanslag 2025."
+   ],
+   "sources": [
+    "c",
+    "IB 7.1",
+    "IB 7.2",
+    "IB 7.7",
+    "IB 7.8",
+    "IB 2.7"
+   ],
+   "related": [
+    "qualifying",
+    "border",
+    "box3-nonres",
+    "which-return"
+   ],
+   "forms": [
+    "CA"
+   ]
+  },
+  {
+   "id": "qualifying",
+   "slug": "kwalificerende-buitenlandse-belastingplicht",
+   "title": "Kwalificerende buitenlandse belastingplicht: de 90%-regel",
+   "desc": "Woont u in de EU en is minstens 90% van uw inkomen in Nederland belast? Dan krijgt u de aftrekposten en kortingen van een inwoner. De voorwaarden.",
+   "answer": "U bent kwalificerend buitenlands belastingplichtig als u in de EU, Liechtenstein, Noorwegen, IJsland, Zwitserland of op de BES-eilanden woont en minstens 90% van uw wereldinkomen in Nederland belast is. U krijgt dan de meeste aftrekposten en heffingskortingen van een inwoner. Meestal hebt u een inkomensverklaring nodig van de belastingdienst van uw woonland.",
+   "body": [
+    "## De voorwaarden",
+    "- U woont in een lidstaat van de EU, in Liechtenstein, Noorwegen, IJsland of Zwitserland, of op Bonaire, Sint Eustatius of Saba.\n- Minstens 90% van uw wereldinkomen is in Nederland belast. Met wereldinkomen bedoelen we uw inkomen uit Nederland en het buitenland samen, berekend volgens de Nederlandse regels.\n- Of: u hebt een pensioen of uitkering uit Nederland en betaalt in uw woonland geen belasting omdat uw totale inkomen laag is.\n- U stuurt een inkomensverklaring, ondertekend door de belastingdienst van het land waar u woont. Die is niet nodig als u in 2024 al kwalificerend buitenlands belastingplichtig was.",
+    "Hebt u een partner, dan kunt u de 90%-toets halen met uw inkomens samen.",
+    "## Wat het oplevert",
+    "- Uw partner kan uw fiscale partner zijn, zodat u gezamenlijk inkomen en aftrekposten kunt verdelen. Zie [fiscaal partnerschap](guide:partners).\n- Uw hoofdverblijf in het buitenland telt als eigen woning, zodat de hypotheekrente daarvoor in Nederland aftrekbaar kan zijn. Zie [hypotheekrenteaftrek](guide:mortgage).\n- Uitgaven voor lijfrente en andere inkomensvoorzieningen zijn aftrekbaar. Zie [lijfrentepremie](guide:lijfrente).\n- Persoonsgebonden aftrekposten, zoals zorgkosten en giften, gelden.\n- U krijgt het belastingdeel van alle heffingskortingen, net als een inwoner.",
+    "Er is één grens: u krijgt een voordeel alleen als u in uw woonland niet al een vergelijkbaar voordeel krijgt.",
+    "## Per jaar",
+    "De kwalificerende status geldt per kalenderjaar. In een jaar waarin u naar of uit Nederland verhuist, stelt het M-formulier dezelfde vragen voor de maanden dat u in het buitenland woonde.",
+    "## De inkomensverklaring",
+    "De Belastingdienst heeft hiervoor een formulier: de inkomensverklaring voor buitenlandse belastingplichtigen. De belastingdienst van uw woonland ondertekent die, en u stuurt hem naar het kantoor van de Belastingdienst voor buitenlandse belastingplichtigen in Heerlen."
+   ],
+   "example": [
+    "Marie woont in België en werkt in Breda. Haar Nederlandse loon is € 45.000. Daarnaast heeft ze een kleine baan in België die € 3.000 oplevert. Haar wereldinkomen is € 48.000, waarvan € 45.000, of 94%, in Nederland belast is. Ze kwalificeert.",
+    "Leverde haar Belgische baan € 6.000 op, dan was het Nederlandse deel € 45.000 van € 51.000, of 88%, en kwalificeerde ze niet."
+   ],
+   "fill": [
+    "In het [C-formulier](form:CA2025) en het [M-formulier](form:MIG2025) vraagt Persoonlijke gegevens of u in 2024 kwalificerend buitenlands belastingplichtig was, of 90% of meer van uw inkomen in Nederland belast was en of u een inkomensverklaring stuurt. Het formulier laat dan zien of u kwalificeert."
+   ],
+   "sources": [
+    "IB 7.8",
+    "ink",
+    "c"
+   ],
+   "related": [
+    "c-form",
+    "border",
+    "partners",
+    "mortgage"
+   ],
+   "forms": [
+    "CA",
+    "MIG"
+   ]
+  },
+  {
+   "id": "va",
+   "slug": "voorlopige-aanslag-maandelijks-terugkrijgen",
+   "title": "Voorlopige aanslag: uw teruggaaf elke maand",
+   "desc": "Met een voorlopige aanslag spreidt u uw verwachte teruggaaf of betaling over het jaar, bijvoorbeeld voor hypotheekrente. Zo werkt het.",
+   "answer": "Met een voorlopige aanslag spreidt u uw verwachte teruggaaf of betaling over het jaar. Verwacht u geld terug, bijvoorbeeld door hypotheekrente, dan krijgt u dat elke maand in plaats van na de aangifte. De aangifte verrekent later het verschil.",
+   "body": [
+    "## Hoe het werkt",
+    "U schat uw inkomen en aftrekposten voor het jaar. De Belastingdienst berekent wat u waarschijnlijk moet betalen of terugkrijgt na de loonheffing die uw werkgever inhoudt. Een teruggaaf krijgt u in maandelijkse delen voor de rest van het jaar; een bedrag dat u moet betalen, betaalt u in maandelijkse termijnen.",
+    "Na afloop van het jaar doet u gewoon aangifte. De definitieve aanslag houdt rekening met de voorlopige bedragen, zodat u alleen het verschil betaalt of terugkrijgt.",
+    "## Wanneer het nuttig is",
+    "- U hebt een eigen woning met een hypotheek: de renteaftrek krijgt u elke maand terug.\n- U betaalt lijfrentepremie of hebt andere aftrekposten.\n- U hebt inkomen zonder loonheffing, zoals winst of buitenlands loon, en wilt achteraf geen grote rekening.\n- Uw situatie verandert, bijvoorbeeld omdat u naar het buitenland verhuist. Pas de voorlopige aanslag dan aan.",
+    "## Twee versies",
+    "Er is een formulier voor wie in Nederland woont en een voor wie in het buitenland woont en Nederlands inkomen heeft. Onze oefenformulieren gaan over 2025, 2026 en 2027, in beide versies.",
+    "## Houd hem bij",
+    "Verandert uw inkomen of situatie, pas de voorlopige aanslag dan aan. Anders moet u bij de definitieve aanslag misschien geld terugbetalen, mogelijk met belastingrente."
+   ],
+   "example": [
+    "Tom woont in Nederland en verdient € 60.000. In 2025 betaalt hij € 12.000 hypotheekrente voor zijn woning met een WOZ-waarde van € 400.000. Het eigenwoningforfait is 0,35% van € 400.000, dus € 1.400. Zijn aftrek is per saldo € 10.600.",
+    "Zijn inkomen valt in de tweede schijf, dus de aftrek levert 37,48% op: ongeveer € 3.973. Met een voorlopige aanslag die hij aan het begin van het jaar aanvraagt, is dat ongeveer € 331 per maand, in plaats van één bedrag nadat hij in 2026 aangifte doet."
+   ],
+   "fill": [
+    "In de oefenversie van de [voorlopige aanslag 2026](form:VA2026NL): uw verwachte loon bij Inkomsten uit loondienst, de woning bij Woningen en andere onroerende zaken, de lening en de rente bij Hypotheken en andere schulden, lijfrentepremie bij Uitgaven voor lijfrente. Het scherm Voorlopige aanslagen 2026 vraagt wat u al hebt. Woont u in het buitenland: [voorlopige aanslag 2026, buiten Nederland wonend](form:VA2026BTL)."
+   ],
+   "sources": [
+    "va",
+    "AWR 13",
+    "AWR 15",
+    "IB 3.112",
+    "IB 2.10"
+   ],
+   "related": [
+    "mortgage",
+    "lijfrente",
+    "leaving",
+    "late"
+   ],
+   "forms": [
+    "VA"
+   ]
+  },
+  {
+   "id": "late",
+   "slug": "te-laat-of-over-eerdere-jaren-aangifte-doen",
+   "title": "Te laat of over eerdere jaren aangifte doen",
+   "desc": "Termijn gemist of nooit aangifte gedaan over een eerder jaar? Hoe uitstel werkt, wat er na een herinnering gebeurt en hoe ver terug het kan.",
+   "answer": "De aangifte over 2025 moet binnen zijn vóór 1 mei 2026, het M-formulier vóór 1 juli 2026. U kunt vóór het einde van de termijn uitstel vragen. Bent u uitgenodigd en doet u geen aangifte, dan krijgt u een herinnering, daarna een aanmaning en dan mogelijk een boete. Bent u niet uitgenodigd, dan kunt u meestal nog aangifte doen over een eerder jaar om geld terug te krijgen.",
+   "body": [
+    "## Uitstel vragen",
+    "Lukt het niet op tijd, vraag dan uitstel aan vóór het einde van de termijn. Dat doet u met een formulier van de website van de Belastingdienst; online kan het niet. Krijgt u uitstel, dan hebt u 4 maanden extra. Meestal betaalt u dan wel belastingrente.",
+    "## Geen aangifte na een uitnodiging",
+    "Volgens de wet ligt de termijn minstens een maand na de uitnodiging. Mist u die, dan stuurt de Belastingdienst eerst een herinnering en daarna een aanmaning met een nieuwe termijn van 10 werkdagen. Verstrijkt ook die, dan kan hij een boete opleggen en uw inkomen zelf schatten. Over 2025 is die boete volgens de wet ten hoogste € 6.709. De Belastingdienst kan ook stoppen met het betalen van een voorlopige teruggaaf.",
+    "## Eerdere jaren",
+    "Bent u niet uitgenodigd, maar krijgt u over een eerder jaar geld terug? Dan kunt u nog aangifte doen, met het formulier en de regels van dat jaar. Voor het C-formulier zegt de Belastingdienst dat u tot 5 jaar terug aangifte kunt doen: over 2021 tot en met 31 december 2026, over 2025 tot en met 31 december 2030. Papieren M-formulieren over 2021 tot en met 2025 kunt u bij de Belastingdienst aanvragen.",
+    "Onze oefenformulieren volgen de regels van 2025, en de voorlopige aanslag over 2025 tot en met 2027.",
+    "## Hoe lang de Belastingdienst erover mag doen",
+    "De Belastingdienst heeft 3 jaar om de definitieve aanslag op te leggen: over 2025 tot en met 31 december 2028. Uitstel dat u had, komt daar bij.",
+    "## Kleine bedragen",
+    "Over 2025 krijgt u alleen een aanslag om te betalen als die meer is dan € 57, en alleen een teruggaaf als die meer is dan € 18."
+   ],
+   "example": [
+    "Ana woonde in Spanje en werkte in 2022 drie maanden in Nederland. Haar werkgever hield Nederlandse loonheffing in. Ze kreeg geen uitnodiging om aangifte te doen. Ze kan tot en met 31 december 2027 nog een C-formulier over 2022 indienen en de te veel ingehouden belasting terugkrijgen."
+   ],
+   "fill": [
+    "Wilt u zien welke vragen u krijgt, oefen dan met de [aangifte inkomstenbelasting 2025](form:2025), het [M-formulier](form:MIG2025) of het [C-formulier](form:CA2025). Voor een eerder jaar gebruikt u het formulier van dat jaar van de Belastingdienst; bedragen en regels verschillen per jaar."
+   ],
+   "sources": [
+    "uitstel",
+    "laat",
+    "c",
+    "m",
+    "AWR 9",
+    "AWR 67a",
+    "IB 9.4"
+   ],
+   "related": [
+    "which-return",
+    "va",
+    "arriving",
+    "c-form"
+   ],
+   "forms": [
+    "IH",
+    "MIG",
+    "CA"
+   ]
+  },
+  {
+   "id": "ruling",
+   "slug": "30-procentregeling-in-de-aangifte",
+   "title": "De 30%-regeling in uw aangifte",
+   "desc": "Met de 30%-regeling is een deel van uw loon onbelast. Wat u invult in de aangifte, de voorwaarden in 2025 en wat er in 2026 en 2027 verandert.",
+   "answer": "Met de 30%-regeling betaalt uw werkgever een deel van uw loon belastingvrij uit. Dat is al verwerkt in uw loonstroken en uw jaaropgaaf. In uw aangifte vult u het loon van de jaaropgaaf in en verder niets voor de regeling.",
+   "body": [
+    "## Wat de regeling is",
+    "Werknemers die uit het buitenland zijn aangeworven, kunnen een belastingvrije vergoeding krijgen voor de extra kosten van werken buiten hun land van herkomst. In plaats van de echte kosten aan te tonen, mag de werkgever een vaste vergoeding betalen van ten hoogste 30% van het loon. De werkgever vraagt de regeling aan bij de Belastingdienst.",
+    "## Voorwaarden in 2025",
+    "- U bent uit het buitenland aangeworven: in meer dan 16 van de 24 maanden voordat u begon, woonde u meer dan 150 km van de Nederlandse grens.\n- Uw belastbare loon, zonder het belastingvrije deel, is hoger dan € 46.660, of hoger dan € 35.468 als u jonger bent dan 30 en een masterdiploma hebt.\n- De regeling loopt ten hoogste 5 jaar.",
+    "## In de aangifte",
+    "Neem het loon over van de jaaropgaaf. De belastingvrije vergoeding is daar al uit gelaten. U geeft de vergoeding nergens anders op.",
+    "## Box 2 en box 3: de wijziging in 2025",
+    "Tot en met 2024 konden mensen met de regeling kiezen om voor box 2 en box 3 als buitenlands belastingplichtige te worden behandeld (partiële buitenlandse belastingplicht). Vanaf 2025 kan dat niet meer. Maakte u al vóór 2024 gebruik van de regeling, dan blijft de keuze door overgangsrecht open tot en met 2026, zolang uw regeling loopt. In de aangifte beantwoordt u de vragen over box 2 en box 3 dan alsof u buitenlands belastingplichtig bent. Er is geen apart formulier.",
+    "## Wat er verandert",
+    "- 2026: de loongrenzen stijgen naar € 48.013 en € 36.497. De belastingvrije vergoeding is dan ten hoogste € 78.600, bereikt bij een loon van € 262.000.\n- 2027: de vergoeding wordt ten hoogste 27%, behalve voor wie de regeling eind 2023 al had."
+   ],
+   "example": [
+    "Lena's werkgever betaalt haar in 2025 € 100.000 met de 30%-regeling. Het belastingvrije deel is € 30.000, dus op haar jaaropgaaf staat een loon van € 70.000, ruim boven de grens van € 46.660. Ze vult € 70.000 in bij Inkomsten uit loondienst, en verder niets voor de regeling."
+   ],
+   "fill": [
+    "In de [aangifte inkomstenbelasting 2025](form:2025): Inkomsten uit loondienst, het loon zoals op uw jaaropgaaf. In het jaar van aankomst gebruikt u het [M-formulier](form:MIG2025), met hetzelfde scherm; zie [naar Nederland verhuisd](guide:arriving)."
+   ],
+   "sources": [
+    "r30",
+    "part",
+    "rijks",
+    "LB 31a"
+   ],
+   "related": [
+    "arriving",
+    "two-countries",
+    "box3-move",
+    "which-return"
+   ],
+   "forms": [
+    "IH",
+    "MIG"
+   ]
+  },
+  {
+   "id": "two-countries",
+   "slug": "loon-uit-twee-landen-in-een-jaar",
+   "title": "Loon uit twee landen in één jaar",
+   "desc": "In 2025 loon verdiend in Nederland en in het buitenland? Het belastingverdrag beslist wie wat belast. Zo werkt de voorkoming van dubbele belasting.",
+   "answer": "Verdiende u in één jaar loon in Nederland en in het buitenland, dan beslist een belastingverdrag welk land welk loon mag belasten, meestal het land waar u het werk deed. Woonde u in Nederland, dan wordt de Nederlandse belasting berekend over al uw inkomen en daarna verminderd voor het deel dat het andere land mag belasten (voorkoming van dubbele belasting).",
+   "body": [
+    "## De hoofdregel",
+    "De meeste belastingverdragen geven het recht om loon te belasten aan het land waar het werk wordt gedaan. Er zijn uitzonderingen. Een bekende is kort werk in het buitenland: werkt u in 12 maanden minder dan 183 dagen in het andere land, voor een werkgever uit uw eigen land, dan houdt uw woonland vaak het heffingsrecht.",
+    "## Heel het jaar inwoner",
+    "Een inwoner van Nederland geeft zijn inkomen uit de hele wereld aan, ook buitenlands loon. Nederland geeft dan een vermindering voor het inkomen dat het verdrag aan het andere land toewijst. Die vermindering is evenredig: de Nederlandse inkomstenbelasting over box 1 gaat omlaag met het aandeel van het buitenlandse inkomen in uw totale box 1-inkomen. Uw buitenlandse inkomen drukt wel het tarief op uw Nederlandse inkomen omhoog. Deze methode heet vrijstelling met progressievoorbehoud.",
+    "## Het jaar van verhuizing",
+    "In het M-formulier telt inkomen uit de maanden dat u in het buitenland woonde alleen als het Nederlands inkomen is, zoals loon voor werk dat u in Nederland deed. Buitenlands loon van vóór uw aankomst of na uw vertrek wordt in Nederland niet belast.",
+    "## Sociale zekerheid is een aparte vraag",
+    "In welk land u sociaal verzekerd bent, volgt uit aparte regels; binnen de EU beslist een EU-verordening. U kunt over een loon Nederlandse inkomstenbelasting verschuldigd zijn zonder Nederlandse premie volksverzekeringen, of andersom. Zie [volksverzekeringen voor een deel van het jaar](guide:nic)."
+   ],
+   "example": [
+    "Pieter woont heel 2025 in Utrecht. Hij verdient € 30.000 in Nederland en € 20.000 voor werk in Duitsland dat het verdrag aan Duitsland toewijst. Zijn Nederlandse box 1-inkomen is € 50.000.",
+    "Belasting en premies over € 50.000 worden berekend met de tarieven van 2025: 35,82% over de eerste € 38.441 en 37,48% over de overige € 11.559. Het buitenlandse deel is € 20.000 van € 50.000, dus 40%. Daarom vervalt 40% van de Nederlandse inkomstenbelasting over box 1. Duitsland belast de € 20.000 volgens de eigen regels. Of over het Duitse loon Nederlandse premies verschuldigd zijn, hangt af van waar Pieter verzekerd is."
+   ],
+   "fill": [
+    "In de [aangifte inkomstenbelasting 2025](form:2025): Inkomsten uit loondienst voor het Nederlandse en het buitenlandse loon, daarna Aftrek voorkoming dubbele belasting voor het buitenlandse loon en het land. Het [M-formulier](form:MIG2025) heeft dezelfde schermen."
+   ],
+   "sources": [
+    "vdb",
+    "BVDB 10",
+    "be"
+   ],
+   "related": [
+    "border",
+    "arriving",
+    "leaving",
+    "nic"
+   ],
+   "forms": [
+    "IH",
+    "MIG"
+   ]
+  },
+  {
+   "id": "border",
+   "slug": "grensarbeiders-belgie-duitsland",
+   "title": "Grensarbeiders die in België of Duitsland wonen",
+   "desc": "Woont u in België of Duitsland en werkt u in Nederland? Waar uw loon wordt belast, het C-formulier en de Duitse thuiswerkregel vanaf 2026.",
+   "answer": "Woont u in België of Duitsland en werkt u in Nederland, dan wordt uw loon meestal in Nederland belast en doet u aangifte met het C-formulier. Is minstens 90% van uw inkomen hier belast, dan bent u kwalificerend buitenlands belastingplichtig. Vanaf 2026 belast Duitsland al uw thuiswerkdagen zodra u meer dan 34 dagen per jaar thuis in Duitsland werkt.",
+   "body": [
+    "## Waar uw loon wordt belast",
+    "De belastingverdragen met België en Duitsland volgen de hoofdregel: loon wordt belast in het land waar u werkt. Woont u in België of Duitsland en werkt u in Nederland voor een Nederlandse werkgever, dan belast Nederland het loon en houdt uw werkgever Nederlandse loonheffing in. Er zijn uitzonderingen, bijvoorbeeld voor overheidspersoneel, docenten en kort tijdelijk werk voor een buitenlandse werkgever (ten hoogste 183 dagen in 12 maanden).",
+    "## Thuiswerken",
+    "Volgens de hoofdregel is een dag waarop u thuis werkt een werkdag in uw woonland. Voor Duitsland geldt vanaf 2026 een nieuwe regel: werkt u ten hoogste 34 dagen per jaar thuis in Duitsland, dan blijft het loon voor die dagen in Nederland belast. Boven 34 dagen belast Duitsland het loon voor al uw thuiswerkdagen. Een thuiswerkdag is een dag waarop u meer dan 30 minuten thuis werkt voor uw werkgever.",
+    "## Welke aangiften",
+    "U doet in Nederland aangifte met het [C-formulier](form:CA2025) voor uw Nederlandse inkomen. Misschien moet u ook aangifte doen in uw woonland, dat volgens het verdrag dubbele belasting voorkomt.",
+    "## Kwalificerende status",
+    "De meeste grensarbeiders verdienen bijna al hun inkomen in Nederland. Zij halen de 90%-toets en zijn dan kwalificerend buitenlands belastingplichtig. Ze krijgen dan aftrekposten zoals hypotheekrente voor hun woning in België of Duitsland. U hebt een inkomensverklaring nodig die de Belgische of Duitse belastingdienst heeft ondertekend, tenzij u in 2024 al kwalificeerde. Zie [kwalificerende buitenlandse belastingplicht](guide:qualifying).",
+    "## Inwoners van België die niet kwalificeren",
+    "Het verdrag met België geeft inwoners van België ook zonder kwalificerende status een paar rechten: het belastingdeel van de algemene heffingskorting, en een deel van de persoonsgebonden aftrek naar verhouding van het Nederlandse deel van hun inkomen.",
+    "## Volksverzekeringen",
+    "In welk land u sociaal verzekerd bent, volgt uit EU-regels. Wie alleen in Nederland werkt, is meestal hier verzekerd. Het C-formulier vraagt of u verzekerd was; dat bepaalt het premiedeel van uw heffingskortingen."
+   ],
+   "example": [
+    "Nadia woont in Antwerpen en werkt voltijds in Rotterdam. Ze verdient daar € 42.000 en heeft geen Belgisch inkomen. Al haar inkomen is in Nederland belast, dus ze is kwalificerend buitenlands belastingplichtig. In haar Nederlandse C-formulier kan ze de hypotheekrente voor haar woning in Antwerpen aftrekken als eigen woning."
+   ],
+   "fill": [
+    "In het [C-formulier](form:CA2025): Persoonlijke gegevens voor de verzekering, de 90%-vraag en de inkomensverklaring; Inkomsten uit loondienst voor het Nederlandse loon; Woningen en andere onroerende zaken en Hypotheken en andere schulden voor uw woning in het buitenland als u kwalificeert. Voor maandelijkse teruggaaf in de loop van het jaar: [voorlopige aanslag 2026, buiten Nederland wonend](form:VA2026BTL)."
+   ],
+   "sources": [
+    "be",
+    "de",
+    "TRB 26",
+    "IB 7.8"
+   ],
+   "related": [
+    "c-form",
+    "qualifying",
+    "two-countries",
+    "mortgage"
+   ],
+   "forms": [
+    "CA",
+    "VA"
+   ]
+  },
+  {
+   "id": "box3-nonres",
+   "slug": "box-3-bij-buitenlandse-belastingplicht",
+   "title": "Box 3 bij buitenlandse belastingplicht: alleen Nederlandse onroerende zaken",
+   "desc": "In het buitenland wonen met een vakantiewoning in Nederland? U betaalt box 3 alleen over Nederlandse onroerende zaken, met het volle heffingvrije vermogen.",
+   "answer": "Een buitenlands belastingplichtige betaalt in Nederland alleen box 3 over onroerende zaken in Nederland en een paar rechten die daarmee samenhangen, zoals een vakantiewoning of een verhuurd appartement. Spaargeld en aandelen vallen niet in de Nederlandse box 3. U krijgt wel het volledige heffingvrije vermogen van € 57.684.",
+   "body": [
+    "## Wat telt",
+    "- Onroerende zaken in Nederland die niet uw eigen woning zijn, zoals een vakantiewoning of een appartement dat u verhuurt.\n- Rechten die direct of indirect betrekking hebben op onroerende zaken in Nederland.\n- Bepaalde winstrechten in een onderneming die vanuit Nederland wordt geleid, als die niet voortkomen uit aandelen of uit een dienstbetrekking.",
+    "Schulden tellen alleen als ze bij deze Nederlandse bezittingen horen, zoals een hypotheek op de vakantiewoning. Een Nederlandse bankrekening, aandelen of crypto tellen voor een buitenlands belastingplichtige niet mee.",
+    "## Hoe het wordt berekend in 2025",
+    "Box 3 belast niet uw werkelijke inkomen. Er wordt een rendement verondersteld op de waarde op 1 januari 2025: 1,37% op banktegoeden, 5,88% op overige bezittingen zoals onroerende zaken, en 2,70% op schulden. Het heffingvrije vermogen van € 57.684 gaat van de grondslag af, en het veronderstelde rendement over de rest wordt belast tegen 36%.",
+    "Voor een woning in Nederland is de waarde de WOZ-waarde met waardepeildatum 1 januari 2024.",
+    "## Hetzelfde heffingvrije vermogen als een inwoner",
+    "Een buitenlands belastingplichtige heeft hetzelfde heffingvrije vermogen als een inwoner: € 57.684 in 2025.",
+    "## Werkelijk rendement",
+    "Was uw werkelijke rendement lager dan het veronderstelde, dan kunt u dat aantonen en wordt u belast over het werkelijke rendement. De formulieren hebben daarvoor een scherm. Een nieuwe wet voor box 3 op basis van werkelijk rendement wordt verwacht vanaf ongeveer 2028.",
+    "## Een deel van het jaar",
+    "Krijgt of verliest u in de loop van het jaar een onroerende zaak in Nederland, dan blijft de waarde op 1 januari de grondslag, maar gaat de uitkomst naar verhouding van de betrokken maanden. Delen van maanden tellen niet. Zie [box 3 in het jaar van immigratie of emigratie](guide:box3-move)."
+   ],
+   "example": [
+    "Carlos woont in Spanje en heeft een vakantieappartement in Zeeland met een WOZ-waarde van € 250.000 (waardepeildatum 1 januari 2024). Er rust geen lening op. Het veronderstelde rendement is 5,88% van € 250.000, dus € 14.700.",
+    "Zijn grondslag na het heffingvrije vermogen is € 250.000 min € 57.684, dus € 192.316. Het belastbare voordeel is € 14.700 × 192.316 / 250.000 = € 11.308. Belasting tegen 36%: ongeveer € 4.071."
+   ],
+   "fill": [
+    "In het [C-formulier](form:CA2025): Woningen en andere onroerende zaken voor de onroerende zaak in Nederland, Winstrechten en andere bezittingen voor de andere posten, Hypotheken en andere schulden voor een lening op de onroerende zaak, en Werkelijk rendement als u een lager werkelijk rendement wilt aantonen."
+   ],
+   "sources": [
+    "IB 7.7",
+    "IB 5.2",
+    "IB 5.5",
+    "IB 2.13"
+   ],
+   "related": [
+    "box3-move",
+    "c-form",
+    "keep-home",
+    "qualifying"
+   ],
+   "forms": [
+    "CA"
+   ]
+  },
+  {
+   "id": "box3-move",
+   "slug": "box-3-in-het-jaar-van-immigratie-of-emigratie",
+   "title": "Box 3 in het jaar van immigratie of emigratie",
+   "desc": "In 2025 naar of uit Nederland verhuisd? Box 3 gaat uit van uw bezittingen op 1 januari, naar verhouding van de hele maanden dat u hier woonde.",
+   "answer": "In het jaar dat u komt of vertrekt, gaat box 3 uit van uw bezittingen en schulden op 1 januari 2025. Het voordeel dat daaruit volgt, gaat naar verhouding van de hele maanden dat u in Nederland woonde. Voor de maanden in het buitenland tellen alleen onroerende zaken in Nederland.",
+   "body": [
+    "## De regel",
+    "Voor wie in de loop van het jaar in Nederland gaat wonen of vertrekt, neemt de wet toch de waarde op 1 januari als grondslag. Het voordeel uit sparen en beleggen gaat dan naar verhouding van het deel van het jaar dat u hier woonde. Delen van maanden tellen niet.",
+    "Daar volgen twee dingen uit. Geld dat u meeneemt, telt voor 2025 niet mee als u het op 1 januari nog niet had. En bezittingen die u op 1 januari in het buitenland had, tellen wel mee voor de maanden dat u hier woonde, ook als u ze vóór uw aankomst verkocht.",
+    "## De maanden in het buitenland",
+    "Voor het deel van het jaar dat u in het buitenland woonde, was u buitenlands belastingplichtig. Dan tellen alleen onroerende zaken in Nederland en rechten die daarmee samenhangen, ook naar verhouding van de betrokken maanden. Zie [box 3 bij buitenlandse belastingplicht](guide:box3-nonres).",
+    "## De cijfers van 2025",
+    "Verondersteld rendement: 1,37% op banktegoeden, 5,88% op overige bezittingen, 2,70% op schulden. Heffingvrij vermogen € 57.684 per persoon. Tarief 36%.",
+    "## Partners",
+    "Fiscale partners delen box 3 en kunnen die onderling verdelen. In een jaar met een verhuizing kan dat voor de periode dat u allebei hier woonde. Zie [fiscaal partnerschap](guide:partners)."
+   ],
+   "example": [
+    "Mei komt op 15 maart 2025 naar Nederland. Op 1 januari 2025 had ze € 80.000 op een spaarrekening in Singapore en verder geen bezittingen. Het veronderstelde rendement is 1,37% van € 80.000, dus € 1.096.",
+    "Haar grondslag boven het heffingvrije vermogen is € 80.000 min € 57.684, dus € 22.316. Voor een heel jaar was het voordeel € 1.096 × 22.316 / 80.000 = € 306. Ze woont hier vanaf 15 maart: de hele maanden april tot en met december tellen, 9 van de 12. Haar voordeel is € 229, en de belasting tegen 36% ongeveer € 82."
+   ],
+   "fill": [
+    "In het [M-formulier](form:MIG2025) vraagt Bankrekeningen en andere bezittingen naar de waarde op 1 januari 2025, met aparte schermen voor Bank- en spaarrekeningen, Beleggingen, Cryptobezittingen en Overige bezittingen. Onroerende zaken vult u in bij Woningen en andere onroerende zaken."
+   ],
+   "sources": [
+    "IB 5.2",
+    "IB 7.7",
+    "IB 5.5"
+   ],
+   "related": [
+    "box3-nonres",
+    "arriving",
+    "leaving",
+    "partners"
+   ],
+   "forms": [
+    "MIG"
+   ]
+  },
+  {
+   "id": "keep-home",
+   "slug": "nederlandse-woning-aanhouden-na-vertrek",
+   "title": "Uw Nederlandse woning aanhouden na vertrek",
+   "desc": "Naar het buitenland, maar uw woning in Nederland houden? Wanneer die nog eigen woning is, wanneer hij naar box 3 gaat, en wat dat doet met de hypotheek.",
+   "answer": "Zodra u in het buitenland woont, is uw Nederlandse woning meestal geen eigen woning meer. Verhuurt u hem of houdt u hem voor vakanties, dan gaat hij naar box 3 en is de hypotheekrente niet meer aftrekbaar. Twee uitzonderingen: een woning die leeg staat en te koop is, en een tijdelijk verblijf in het buitenland waarvoor u vraagt de status te houden.",
+   "body": [
+    "## De hoofdregel",
+    "Een eigen woning is de woning die uw hoofdverblijf is. Verhuist u naar het buitenland, dan is uw Nederlandse woning dat niet meer. Verhuurt u hem of gebruikt u hem als vakantiewoning, dan is het een onroerende zaak in Nederland in box 3, en betaalt u daarover box 3 als buitenlands belastingplichtige. Zie [box 3 bij buitenlandse belastingplicht](guide:box3-nonres).",
+    "## Leeg en te koop",
+    "Een woning blijft eigen woning voor de periode dat hij leeg staat, als hij in dat jaar of in een van de drie jaren daarvoor uw eigen woning was en u aannemelijk maakt dat hij te koop staat. In de praktijk is dat het jaar van vertrek en de drie jaren daarna. De hypotheekrente blijft aftrekbaar. Zo kan een buitenlands belastingplichtige na vertrek nog rente aftrekken voor een vroegere Nederlandse woning.",
+    "## Tijdelijk afwezig",
+    "Gaat u tijdelijk naar het buitenland, bijvoorbeeld voor een uitzending, dan kunt u vragen de woning als eigen woning te houden. De voorwaarden: hij was minstens een jaar uw eigen woning, hij wordt tijdens uw afwezigheid niet aan anderen ter beschikking gesteld, en u en uw partner hebben geen andere eigen woning.",
+    "## Een nieuwe woning in het buitenland",
+    "Of een woning in het buitenland in Nederland meetelt, hangt af van kwalificerende buitenlandse belastingplicht. Zie [hypotheekrenteaftrek bij verhuizing naar het buitenland](guide:mortgage)."
+   ],
+   "example": [
+    "Joost en Emma verhuizen op 1 juni 2025 naar Canada. Hun woning in Haarlem staat leeg en te koop; in maart 2026 wordt hij verkocht. Tot de verkoop telt hij als hun eigen woning. Ze trekken de hypotheekrente af in hun M-formulier over 2025 en in hun C-formulier over 2026. Over januari tot en met mei 2025, toen ze er woonden, telt het eigenwoningforfait; over de lege maanden niet."
+   ],
+   "fill": [
+    "In het [M-formulier](form:MIG2025) en het [C-formulier](form:CA2025) vult u de woning in bij Woningen en andere onroerende zaken, en de lening en de rente bij Hypotheken en andere schulden."
+   ],
+   "sources": [
+    "IB 3.111",
+    "IB 3.112",
+    "IB 7.7",
+    "hyp"
+   ],
+   "related": [
+    "mortgage",
+    "leaving",
+    "box3-nonres",
+    "qualifying"
+   ],
+   "forms": [
+    "MIG",
+    "CA"
+   ]
+  },
+  {
+   "id": "mortgage",
+   "slug": "hypotheekrenteaftrek-bij-verhuizing-naar-buitenland",
+   "title": "Hypotheekrenteaftrek bij verhuizing naar het buitenland",
+   "desc": "Naar het buitenland met een Nederlandse hypotheek, of een woning kopen in het buitenland? Wanneer de rente in Nederland aftrekbaar blijft.",
+   "answer": "Na uw verhuizing naar het buitenland blijft de hypotheekrente voor uw Nederlandse woning alleen aftrekbaar zolang die nog eigen woning is, bijvoorbeeld zolang hij leeg staat en te koop is. Rente voor een woning in het buitenland is in Nederland alleen aftrekbaar als u kwalificerend buitenlands belastingplichtig bent.",
+   "body": [
+    "## De aftrek in het kort",
+    "Hypotheekrente voor een eigen woning is aftrekbaar in box 1. Daar komt het eigenwoningforfait bij: 0,35% van de WOZ-waarde voor woningen tussen € 75.000 en € 1.330.000 in 2025. In 2025 levert de aftrek ten hoogste 37,48% op, ook als een deel van uw inkomen tegen 49,50% wordt belast. Voor leningen vanaf 2013 moet de lening binnen 30 jaar helemaal worden afgelost, minstens annuïtair of lineair.",
+    "## Uw Nederlandse woning na vertrek",
+    "- Leeg en te koop: nog eigen woning tot drie jaar na het jaar waarin hij voor het laatst uw woning was. Zie [uw woning aanhouden na vertrek](guide:keep-home).\n- Verhuurd of als vakantiewoning: geen eigen woning meer. De rente is niet aftrekbaar; de woning gaat naar box 3, waar de lening de grondslag verlaagt.\n- Tijdelijk afwezig: op verzoek kan hij eigen woning blijven.",
+    "Rente die u vooruitbetaalt voor een periode nadat u niet meer in Nederland woont, is niet aftrekbaar.",
+    "## Een woning in het buitenland",
+    "Een woning in het buitenland is voor de Nederlandse belasting alleen een eigen woning als u kwalificerend buitenlands belastingplichtig bent. Dan gelden dezelfde voorwaarden als voor inwoners, ook de aflossingsregels voor leningen vanaf 2013. Kwalificeert u niet, dan speelt uw woning in het buitenland geen rol in uw Nederlandse aangifte. Zie [kwalificerende buitenlandse belastingplicht](guide:qualifying)."
+   ],
+   "example": [
+    "Lisa vertrekt op 1 juli 2025 naar Frankrijk en laat haar appartement in Leiden leeg en te koop staan. De WOZ-waarde is € 320.000 en ze betaalt in 2025 € 7.200 rente. Over januari tot en met juni, toen ze er woonde, is het eigenwoningforfait 0,35% × € 320.000 × 6/12 = € 560.",
+    "Haar aftrek is per saldo € 6.640, goed voor ten hoogste 37,48%: ongeveer € 2.489. In november koopt ze een woning in Lyon. Omdat ze niet kwalificerend buitenlands belastingplichtig is, telt de hypotheek in Lyon in Nederland niet mee."
+   ],
+   "fill": [
+    "In het [M-formulier](form:MIG2025) of het [C-formulier](form:CA2025): Woningen en andere onroerende zaken en Hypotheken en andere schulden. Voor maandelijkse teruggaaf in de loop van het jaar: [voorlopige aanslag 2026, buiten Nederland wonend](form:VA2026BTL), Hypotheken en andere schulden."
+   ],
+   "sources": [
+    "IB 3.111",
+    "IB 3.112",
+    "IB 3.120",
+    "IB 2.10",
+    "hyp"
+   ],
+   "related": [
+    "keep-home",
+    "qualifying",
+    "va",
+    "leaving"
+   ],
+   "forms": [
+    "MIG",
+    "CA",
+    "VA"
+   ]
+  },
+  {
+   "id": "lijfrente",
+   "slug": "lijfrentepremie-als-expat",
+   "title": "Lijfrentepremie als expat",
+   "desc": "Geen of weinig pensioen via een Nederlandse werkgever? Lijfrentepremie kan aftrekbaar zijn binnen uw jaarruimte. De berekening voor 2025.",
+   "answer": "Premie voor een lijfrente is aftrekbaar voor zover u ruimte hebt in uw jaarruimte. Dat geldt voor inwoners en voor kwalificerende buitenlandse belastingplichtigen. In 2025 is de jaarruimte 30% van uw inkomen over 2024 boven € 18.475, met inkomen tot ten hoogste € 137.800, min een vermindering voor pensioen dat u via uw werk opbouwt.",
+   "body": [
+    "## Waarom het voor expats telt",
+    "Veel expats hebben geen pensioen via een Nederlandse werkgever, of maar een korte opbouw. Met de jaarruimte spaart u met belastingvoordeel voor later: u trekt de premie nu af en betaalt later belasting over de lijfrente-uitkeringen.",
+    "## De jaarruimte",
+    "De ruimte voor 2025 hangt af van uw inkomen over 2024: 30% van het inkomen boven € 18.475, met inkomen tot ten hoogste € 137.800. Daar gaat een vermindering af voor pensioen dat u in 2024 via uw werk hebt opgebouwd. De Belastingdienst heeft een hulpmiddel dat de berekening maakt.",
+    "Ruimte die u in de vorige 10 jaar niet hebt gebruikt, kunt u ook benutten (reserveringsruimte), tot € 42.108 in 2025.",
+    "## Wie mag aftrekken",
+    "- Inwoners van Nederland.\n- Kwalificerende buitenlandse belastingplichtigen. Zie [kwalificerende buitenlandse belastingplicht](guide:qualifying).",
+    "Buitenlands belastingplichtigen die niet kwalificeren, kunnen lijfrentepremie in Nederland niet aftrekken.",
+    "## Het product",
+    "Voor de aftrek is een erkend lijfrenteproduct nodig: een lijfrenteverzekering, een lijfrentespaarrekening of een lijfrentebeleggingsrecht.",
+    "## Als u later vertrekt",
+    "Afgetrokken premie reist met u mee. Als u emigreert, kan de waarde van het product op een conserverende aanslag komen. Zie [pensioen en lijfrente bij emigratie](guide:pension-emig).",
+    "Arktos AI Lab heeft ook een aparte gids over Nederlands pensioen en lijfrente voor expats, met meer detail."
+   ],
+   "example": [
+    "Sara verdiende in 2024 € 70.000 en bouwde via haar werk geen pensioen op. Haar ruimte voor 2025 is 30% × (€ 70.000 min € 18.475) = € 15.457,50. Ze betaalt in 2025 € 10.000 lijfrentepremie en trekt de volle € 10.000 af.",
+    "Haar inkomen valt in de tweede schijf, belast tegen 37,48%, dus de aftrek levert ongeveer € 3.748 op."
+   ],
+   "fill": [
+    "In de [aangifte inkomstenbelasting 2025](form:2025), het [M-formulier](form:MIG2025) of het [C-formulier](form:CA2025): Uitgaven voor lijfrente. Voor maandelijkse teruggaaf in de loop van het jaar: [voorlopige aanslag 2026](form:VA2026NL), Uitgaven voor lijfrente."
+   ],
+   "sources": [
+    "IB 3.124",
+    "IB 3.127",
+    "lijf",
+    "IB 7.8"
+   ],
+   "related": [
+    "pension-emig",
+    "qualifying",
+    "va",
+    "leaving"
+   ],
+   "forms": [
+    "IH",
+    "MIG",
+    "CA",
+    "VA"
+   ]
+  },
+  {
+   "id": "pension-emig",
+   "slug": "pensioen-en-lijfrente-bij-emigratie",
+   "title": "Pensioen of lijfrente meenemen als u emigreert",
+   "desc": "Emigreren met Nederlands pensioen of een lijfrente? Hoe de conserverende aanslag werkt en waar de uitkeringen later worden belast.",
+   "answer": "Als u emigreert, kan de Belastingdienst de belasting over de waarde van uw Nederlandse pensioen en lijfrenteproducten vastleggen in een conserverende aanslag. U betaalt niets zolang u ze laat zoals ze zijn. Koopt u ze af, of draagt u ze over op een manier die de regels niet toestaan, dan moet u de vastgelegde belasting betalen.",
+   "body": [
+    "## Waar de conserverende aanslag over gaat",
+    "- Pensioen dat u in Nederland met belastingvoordeel hebt opgebouwd. Bij emigratie telt de waarde ervan als loon.\n- Lijfrenteproducten waarvan u de premie hebt afgetrokken. Bij emigratie telt de waarde als negatieve uitgaven, waarmee de aftrek wordt teruggedraaid.\n- Een aanmerkelijk belang van 5% of meer in een vennootschap.",
+    "Dit inkomen wordt belast tegen het hoogste tarief, maar de aanslag is conserverend: de Belastingdienst legt het bedrag vast en int het niet.",
+    "## Wanneer u betaalt",
+    "U betaalt de aanslag helemaal of voor een deel als u in de jaren na vertrek bijvoorbeeld het pensioen of de lijfrente afkoopt, of overdraagt aan een buitenlandse verzekeraar die de Belastingdienst niet erkent. Voor pensioen en lijfrente kunt u na 10 jaar meestal vragen het restant kwijt te schelden. Voor een aanmerkelijk belang vervalt de aanslag niet.",
+    "Afkoop van een lijfrente kan ook leiden tot revisierente van 20% van de waarde.",
+    "## Verhuizen binnen de EU of EER",
+    "Verhuist u naar een ander land van de EU of de EER, dan krijgt u automatisch uitstel van betaling van de conserverende aanslag.",
+    "## Belasting over de uitkeringen later",
+    "Waar de pensioen- en lijfrente-uitkeringen zelf worden belast, hangt af van het belastingverdrag met uw nieuwe land; vaak is dat het land waar u woont. Met Duitsland bijvoorbeeld belast Nederland zulke uitkeringen alleen als de pensioenen en lijfrenten uit Nederland, AOW en Anw meegerekend, samen meer zijn dan € 15.000 per jaar.",
+    "Arktos AI Lab heeft ook een aparte gids over Nederlands pensioen en lijfrente voor expats, met meer detail."
+   ],
+   "example": [
+    "Henk stopt vroeg met werken en verhuist op 1 april 2025 naar Spanje. Hij heeft een Nederlandse lijfrenteverzekering met een waarde van € 60.000 waarvan hij de premie heeft afgetrokken. In zijn M-formulier is de € 60.000 te conserveren inkomen, en de Belastingdienst legt de belasting daarover vast tegen het hoogste tarief, 49,50%. Zolang Henk de lijfrente-uitkeringen ontvangt zoals afgesproken, betaalt hij niets op de conserverende aanslag. Koopt hij de verzekering in 2027 af, dan moet hij de vastgelegde belasting betalen."
+   ],
+   "fill": [
+    "In het [M-formulier](form:MIG2025): Te conserveren inkomen. De [aangifte inkomstenbelasting 2025](form:2025) heeft hetzelfde scherm."
+   ],
+   "sources": [
+    "cons",
+    "IB 2.8",
+    "IB 3.83",
+    "IB 3.136",
+    "AWR 30i",
+    "de"
+   ],
+   "related": [
+    "leaving",
+    "lijfrente",
+    "nic",
+    "which-return"
+   ],
+   "forms": [
+    "MIG",
+    "IH"
+   ]
+  },
+  {
+   "id": "nic",
+   "slug": "volksverzekeringen-deel-van-het-jaar-verzekerd",
+   "title": "Premie volksverzekeringen als u een deel van het jaar verzekerd was",
+   "desc": "Maar een deel van 2025 verzekerd voor de volksverzekeringen? Hoe het premie-inkomen wordt verminderd, met de tarieven van 2025 en een voorbeeld.",
+   "answer": "De premie volksverzekeringen (AOW, Anw en Wlz) is in 2025 27,65% van uw inkomen tot € 38.441. Was u maar een deel van het jaar verzekerd, dan betaalt u premie over het inkomen uit de verzekerde periode, en nooit over meer dan € 38.441 maal het aantal verzekerde dagen gedeeld door 360.",
+   "body": [
+    "## Wat de premies zijn",
+    "De premie volksverzekeringen betaalt de AOW (17,90%), de regeling voor nabestaanden (Anw, 0,10%) en de langdurige zorg (Wlz, 9,65%). Samen is dat 27,65%, geheven samen met de inkomstenbelasting over de eerste € 38.441 van het inkomen in box 1. Wie de AOW-leeftijd heeft bereikt, in 2025 67 jaar, betaalt geen AOW-premie.",
+    "## Wie verzekerd is",
+    "In principe is iedereen verzekerd die in Nederland woont, en ook wie hier werkt en over dat werk loonheffing betaalt. Binnen de EU beslissen EU-regels in welk land u verzekerd bent, steeds één land; met andere landen kan een verdrag beslissen.",
+    "## Een deel van het jaar",
+    "Komt of vertrekt u, dan bent u meestal maar een deel van 2025 verzekerd. Het premie-inkomen is dan het laagste van twee bedragen:",
+    "- uw inkomen min het inkomen uit de periode dat u niet verzekerd was;\n- € 38.441 maal het aantal verzekerde dagen, gedeeld door 360. Elke maand telt als 30 dagen.",
+    "## Gevolg voor de heffingskortingen",
+    "Heffingskortingen hebben een belastingdeel en een premiedeel. Voor de periode dat u niet verzekerd was, vervalt het premiedeel naar verhouding, zodat uw kortingen lager zijn. Zie [heffingskortingen voor een deel van het jaar](guide:credits)."
+   ],
+   "example": [
+    "Yusuf woont heel 2025 in Nederland, maar van januari tot en met mei werkt hij in België en is hij daar volgens de EU-regels verzekerd. Vanaf 1 juni is hij in Nederland verzekerd: 210 dagen van het jaar van 360 dagen. Zijn inkomen over 2025 is € 40.000, waarvan € 25.000 uit de Belgische baan.",
+    "Eerste bedrag: € 40.000 min € 25.000 = € 15.000. Tweede bedrag: € 38.441 × 210 / 360 = € 22.423. Het laagste bedrag, € 15.000, is het premie-inkomen. Zijn premie is 27,65% van € 15.000 = € 4.147,50."
+   ],
+   "fill": [
+    "In het [M-formulier](form:MIG2025), het [C-formulier](form:CA2025) en de [aangifte inkomstenbelasting 2025](form:2025): Niet verzekerd voor volksverzekeringen, met de periode dat u verzekerd was en het inkomen uit de periode dat u niet verzekerd was."
+   ],
+   "sources": [
+    "vvemi",
+    "WFSV 8",
+    "WFSV 10",
+    "IB 2.10"
+   ],
+   "related": [
+    "credits",
+    "arriving",
+    "leaving",
+    "two-countries"
+   ],
+   "forms": [
+    "MIG",
+    "CA",
+    "IH"
+   ]
+  },
+  {
+   "id": "partners",
+   "slug": "fiscaal-partner-in-het-buitenland",
+   "title": "Fiscale partners als een van u in het buitenland woont",
+   "desc": "Getrouwd of geregistreerd, met een partner in het buitenland? Wanneer u fiscale partners bent, de keuze voor het hele jaar en het verdelen.",
+   "answer": "Echtgenoten en geregistreerde partners zijn fiscale partners. Woont een van u in het buitenland, dan bent u alleen fiscale partners voor de tijd dat u allebei in Nederland woonde, tenzij de partner in het buitenland kwalificerend buitenlands belastingplichtig is. Fiscale partners kunnen gezamenlijk inkomen en aftrekposten verdelen, zoals box 3 en de eigen woning.",
+   "body": [
+    "## Wie fiscale partner is",
+    "Uw fiscale partner is uw echtgenoot of geregistreerde partner. Ongehuwd samenwonenden kunnen ook fiscale partners zijn, als ze op hetzelfde adres staan ingeschreven en aan een extra voorwaarde voldoen, bijvoorbeeld een kind samen of een woning die ze samen bezitten.",
+    "## Een partner in het buitenland",
+    "Woont uw partner in het buitenland en is die niet kwalificerend buitenlands belastingplichtig, dan is uw partner voor die periode niet uw fiscale partner. U doet dan ieder apart aangifte, en u kunt geen inkomen of aftrekposten verdelen. Zie [kwalificerende buitenlandse belastingplicht](guide:qualifying).",
+    "## Een jaar met een verhuizing",
+    "Verhuist een van u in de loop van het jaar, dan bent u fiscale partners voor de periode dat u allebei in Nederland woonde. Wie een deel van het jaar partner is, kan normaal kiezen om het hele jaar als partners te worden behandeld. Die keuze kan niet als een van u door emigratie of immigratie niet het hele jaar inwoner was en ook geen kwalificerende buitenlandse belastingplichtige was. Verdelen kan dan wel voor de periode dat u allebei hier woonde.",
+    "## Wat verdelen oplevert",
+    "Fiscale partners kunnen bepaalde gezamenlijke posten verdelen zoals ze willen: bezittingen en schulden in box 3, de inkomsten en aftrekposten van de eigen woning, en persoonsgebonden aftrekposten zoals giften. Leggen ze die bij de partner bij wie ze het meeste opleveren, dan betalen ze samen minder belasting."
+   ],
+   "example": [
+    "Ahmed verhuist op 1 maart 2025 voor zijn werk naar Eindhoven. Zijn vrouw Leila komt op 1 september. Vanaf 1 september zijn ze fiscale partners. Leila had vóór september geen Nederlands inkomen en was over januari tot en met augustus geen kwalificerende buitenlandse belastingplichtige, dus ze kunnen niet kiezen om het hele jaar partners te zijn. Gezamenlijke posten verdelen kan alleen voor de periode vanaf 1 september."
+   ],
+   "fill": [
+    "In het [M-formulier](form:MIG2025): het scherm Partner vraagt naar uw partner en de periode; Verdelen verdeelt de gezamenlijke posten tussen u beiden. In het [C-formulier](form:CA2025) volgen de partnervragen uit de kwalificerende status."
+   ],
+   "sources": [
+    "IB 1.2",
+    "IB 2.17",
+    "IB 7.8"
+   ],
+   "related": [
+    "qualifying",
+    "arriving",
+    "box3-move",
+    "c-form"
+   ],
+   "forms": [
+    "MIG",
+    "CA"
+   ]
+  },
+  {
+   "id": "credits",
+   "slug": "heffingskortingen-voor-een-deel-van-het-jaar",
+   "title": "Heffingskortingen voor een deel van het jaar",
+   "desc": "Maar een deel van 2025 in Nederland gewoond? De algemene heffingskorting gaat naar verhouding omlaag, de arbeidskorting niet.",
+   "answer": "Heffingskortingen verlagen de belasting die u betaalt. Woonde u maar een deel van 2025 in Nederland, dan gaan de algemene heffingskorting en de meeste andere kortingen naar verhouding van dat deel omlaag. De arbeidskorting niet: die volgt uw werkelijke inkomen uit werk.",
+   "body": [
+    "## De belangrijkste kortingen in 2025",
+    "- Algemene heffingskorting: ten hoogste € 3.068. Die daalt met 6,337% van het inkomen boven € 28.406 en is nihil vanaf € 76.817.\n- Arbeidskorting: ten hoogste € 5.599, voor inkomen uit werk. Die daalt met 6,51% van het arbeidsinkomen boven € 43.071.",
+    "## Een deel van het jaar",
+    "Was u maar een deel van het jaar binnenlands of kwalificerend buitenlands belastingplichtig, anders dan door overlijden, dan gaan uw kortingen naar verhouding van dat deel omlaag. De arbeidskorting en de inkomensafhankelijke combinatiekorting gaan niet zo omlaag. De arbeidskorting wordt berekend over het inkomen uit werk dat u verdiende terwijl u hier belastingplichtig was.",
+    "## Belastingdeel en premiedeel",
+    "Elke korting heeft een belastingdeel en een premiedeel. In de eerste schijf is het belastingdeel 8,17/35,82 van de korting en het premiedeel 27,65/35,82. Het premiedeel krijgt u alleen voor de periode dat u verzekerd was voor de Nederlandse volksverzekeringen. Zie [volksverzekeringen voor een deel van het jaar](guide:nic).",
+    "## Buitenlands belastingplichtigen",
+    "Een kwalificerende buitenlandse belastingplichtige krijgt het belastingdeel van alle kortingen. Een buitenlands belastingplichtige die niet kwalificeert maar in de EU, de EER, Zwitserland of op de BES-eilanden woont, krijgt alleen het belastingdeel van de arbeidskorting en de inkomensafhankelijke combinatiekorting.",
+    "## Toeslagen zijn iets anders",
+    "Toeslagen, zoals zorgtoeslag en huurtoeslag, worden betaald door Dienst Toeslagen, niet via de aangifte. Ze hebben eigen regels voor wie in de loop van het jaar komt of vertrekt."
+   ],
+   "example": [
+    "Chiara komt op 1 juli 2025 en woont hier het halve jaar. De algemene heffingskorting van ten hoogste € 3.068 wordt voor haar ten hoogste ongeveer € 1.534. Haar arbeidskorting wordt niet gehalveerd: die hangt af van het inkomen uit werk dat ze van juli tot en met december in Nederland verdient."
+   ],
+   "fill": [
+    "De kortingen vult u niet zelf in; u vult data en inkomen in. De oefenversies van de [aangifte inkomstenbelasting 2025](form:2025) en het [C-formulier](form:CA2025) tonen de kortingen in de berekening aan het eind. Het oefen-[M-formulier](form:MIG2025) toont alleen het verzamelinkomen, net als het oefenformulier M van de Belastingdienst."
+   ],
+   "sources": [
+    "IB 2.7",
+    "IB 8.10",
+    "IB 8.11",
+    "vvemi"
+   ],
+   "related": [
+    "arriving",
+    "leaving",
+    "nic",
+    "c-form"
+   ],
+   "forms": [
+    "MIG",
+    "CA",
+    "IH"
+   ]
+  },
+  {
+   "id": "phishing",
+   "slug": "valse-berichten-belastingdienst-herkennen",
+   "title": "Valse berichten uit naam van de Belastingdienst herkennen",
+   "desc": "Een sms, mail of telefoontje over belasting met een link om te betalen of in te loggen? Zo herkent u een vals bericht van de Belastingdienst.",
+   "answer": "De Belastingdienst vraagt u niet via WhatsApp, sms, e-mail of telefoon om via een link te betalen of persoonlijke of bankgegevens te geven. Controleer een bericht door zelf in te loggen op Mijn Belastingdienst. Hebt u een vals verzoek betaald, neem dan meteen contact op met uw bank.",
+   "body": [
+    "## Wat de Belastingdienst niet doet",
+    "- Hij stuurt geen WhatsApp-berichten of e-mails over belasting die u nog moet betalen.\n- Hij vraagt niet via WhatsApp, sms, e-mail of telefoon om persoonlijke of bankgegevens.\n- Hij stuurt geen links waarmee u betaalt.\n- Hij stuurt geen directe betaalverzoeken.",
+    "## Zo controleert u het",
+    "Klik niet op links in het bericht. Ga zelf naar de website van de Belastingdienst en log in op Mijn Belastingdienst, of op Mijn toeslagen voor toeslagen. Een echte brief of een echt bericht staat daar ook. Betaal alleen op het rekeningnummer dat in de eigen brieven van de Belastingdienst of in Mijn Belastingdienst staat.",
+    "## Tekenen van een vals bericht",
+    "- Haast: vandaag betalen, anders een boete of beslag.\n- Een teruggaaf die u via een link moet aanvragen.\n- Een verzoek om uw DigiD of bankgegevens te bevestigen.",
+    "## Als u erin bent getrapt",
+    "- Hebt u betaald: neem meteen contact op met uw bank.\n- Meld het bericht bij de Belastingdienst. Op de pagina over valse berichten staat hoe.",
+    "De Belastingdienst houdt een overzicht bij van actuele valse berichten op zijn [pagina over valse berichten](phish)."
+   ],
+   "example": [
+    "U krijgt een sms: uw belastingteruggaaf van € 412 staat klaar, bevestig uw bankgegevens via een link. Zulke berichten stuurt de Belastingdienst niet. U logt zelf in op Mijn Belastingdienst, vindt geen bericht over een teruggaaf, verwijdert de sms en meldt hem."
+   ],
+   "fill": [
+    "De oefenformulieren op deze site zijn niet verbonden met de Belastingdienst. U kunt er geen aangifte mee doen en niet mee betalen, en uw antwoorden blijven op uw eigen apparaat. Zie bijvoorbeeld de [aangifte inkomstenbelasting 2025](form:2025)."
+   ],
+   "sources": [
+    "phish"
+   ],
+   "related": [
+    "which-return",
+    "late",
+    "va",
+    "c-form"
+   ],
+   "forms": []
+  }
+ ]
+}
