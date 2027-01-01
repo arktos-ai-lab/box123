@@ -2,7 +2,8 @@
 // engine's figures (r, per person) and from the answers (names of employers, the house, bank accounts, debts). Nothing is calculated here
 // except the bases shown beside a rate and the shares shown as a percentage. Where the engine gives no figure, the line is left out.
 // Rates printed beside the amounts come from the laws, as figures of the engine (tarief_*, percentage_*), so a new year needs no edit here.
-const P = (v, min = 0) => ((v || 0) * 100).toLocaleString('nl-NL', { minimumFractionDigits: min, maximumFractionDigits: 2 });
+import { numLocale } from './lang.js';
+const P = (v, min = 0) => ((v || 0) * 100).toLocaleString(numLocale(), { minimumFractionDigits: min, maximumFractionDigits: 2 });
 
 // ctx: { el, T, L, eur(no sign form), r (people), who ['a','p'], name(w), answers (list), num(text) }
 export function calcPrint({ el, T, L, r, who, name, answers, num, euro }) {
@@ -143,8 +144,8 @@ export function calcPrint({ el, T, L, r, who, name, answers, num, euro }) {
       if (n(x, 'rendement_afgerond')) out.push(row(T('Grondslag rendementsberekening'), rg, { sign: '+' }), row('', n(x, 'rendement_afgerond'), { sign: '+' }));
       out.push(row(`${T('Grondslag sparen en beleggen')} (${m(rg)} - ${m(n(x, 'heffingvrij_vermogen'))})`, n(x, 'gezamenlijke_grondslag_sparen_en_beleggen')));
       out.push(row(w === 'a' || !two ? T('Uw grondslag sparen en beleggen') : L`Grondslag ${nm} sparen en beleggen`, n(x, 'grondslag_sparen_en_beleggen')));
-      out.push(el('div', { class: 'cl' }, el('span', { class: 'l' }, `${w === 'a' || !two ? T('Uw aandeel') : `${T('Aandeel')} ${nm}`} (${m(n(x, 'grondslag_sparen_en_beleggen'))} / ${m(rg)})`), el('span', { class: 's' }), el('span', { class: 'a' }, `${(Math.floor(n(x, 'grondslag_sparen_en_beleggen') / (rg || 1) * 10000) / 100).toLocaleString('nl-NL', { minimumFractionDigits: 0, maximumFractionDigits: 2 })} %`)));
-      if (n(x, 'rendement_afgerond')) out.push(row(`${T('Voordeel sparen en beleggen')} (${(Math.floor(n(x, 'grondslag_sparen_en_beleggen') / (rg || 1) * 10000) / 100).toLocaleString('nl-NL', { minimumFractionDigits: 1, maximumFractionDigits: 2 })}% x ${m(n(x, 'rendement_afgerond'))})`, n(x, 'voordeel_box3')));
+      out.push(el('div', { class: 'cl' }, el('span', { class: 'l' }, `${w === 'a' || !two ? T('Uw aandeel') : `${T('Aandeel')} ${nm}`} (${m(n(x, 'grondslag_sparen_en_beleggen'))} / ${m(rg)})`), el('span', { class: 's' }), el('span', { class: 'a' }, `${(Math.floor(n(x, 'grondslag_sparen_en_beleggen') / (rg || 1) * 10000) / 100).toLocaleString(numLocale(), { minimumFractionDigits: 0, maximumFractionDigits: 2 })} %`)));
+      if (n(x, 'rendement_afgerond')) out.push(row(`${T('Voordeel sparen en beleggen')} (${(Math.floor(n(x, 'grondslag_sparen_en_beleggen') / (rg || 1) * 10000) / 100).toLocaleString(numLocale(), { minimumFractionDigits: 1, maximumFractionDigits: 2 })}% x ${m(n(x, 'rendement_afgerond'))})`, n(x, 'voordeel_box3')));
       out.push(row(T('Voordeel sparen en beleggen'), n(x, 'voordeel_box3')));
       // actual return: only the bank interest (typed in) and the totals are known; the other categories need a calculation the laws do not make
       const gw = n(x, 'gezamenlijk_werkelijk_rendement');
